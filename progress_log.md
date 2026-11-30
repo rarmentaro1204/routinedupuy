@@ -428,3 +428,4 @@
 | 2026-10-12 05:10 | Serbia | Zaječarski | Metalworking / Lavorazioni Metalliche | 5 | 0 | 5 |
 | 2026-10-12 06:05 | Serbia | Zlatiborski | Cleaning | 4 | 0 | 4 |
 | 2026-11-23 08:46 | Serbia | Zlatiborski | Depolverazione / Trattamento aria | 6 | 0 | 6 |
+| 2026-11-30 07:57 | Romania | Alba | Cleaning | 6 | 2 | 4 |
