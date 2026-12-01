@@ -434,3 +434,4 @@
 | 2026-12-01 16:17 | Romania | Alba | Componentistica / Ventilazione industriale | 8 | 1 | 7 |
 | 2026-12-01 18:12 | Romania | Alba | ATEX Equipment/Services | 5 | 0 | 5 |
 | 2026-12-01 19:12 | Romania | Alba | Utensilerie e Macchine Utensili | 7 | 5 | 2 |
+| 2026-12-01 19:55 | Romania | Alba | Metalworking / Lavorazioni Metalliche | 7 | 3 | 4 |
