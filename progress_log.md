@@ -436,3 +436,4 @@
 | 2026-12-01 19:12 | Romania | Alba | Utensilerie e Macchine Utensili | 7 | 5 | 2 |
 | 2026-12-01 19:55 | Romania | Alba | Metalworking / Lavorazioni Metalliche | 7 | 3 | 4 |
 | 2026-12-01 21:12 | Romania | Arad | Cleaning | 7 | 0 | 7 |
+| 2026-12-01 22:16 | Romania | Arad | Depolverazione / Trattamento aria | 7 | 1 | 6 |
