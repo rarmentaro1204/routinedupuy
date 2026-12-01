@@ -430,3 +430,4 @@
 | 2026-11-23 08:46 | Serbia | Zlatiborski | Depolverazione / Trattamento aria | 6 | 0 | 6 |
 | 2026-11-30 07:57 | Romania | Alba | Cleaning | 6 | 2 | 4 |
 | 2026-12-01 08:25 | Romania | Alba | Depolverazione / Trattamento aria | 6 | 1 | 5 |
+| 2026-12-01 15:09 | Romania | Alba | Impiantistica aspirazione industriale | 3 | 1 | 2 |
