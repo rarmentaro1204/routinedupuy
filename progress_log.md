@@ -431,3 +431,4 @@
 | 2026-11-30 07:57 | Romania | Alba | Cleaning | 6 | 2 | 4 |
 | 2026-12-01 08:25 | Romania | Alba | Depolverazione / Trattamento aria | 6 | 1 | 5 |
 | 2026-12-01 15:09 | Romania | Alba | Impiantistica aspirazione industriale | 3 | 1 | 2 |
+| 2026-12-01 16:17 | Romania | Alba | Componentistica / Ventilazione industriale | 8 | 1 | 7 |
