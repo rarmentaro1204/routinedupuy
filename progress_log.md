@@ -450,3 +450,4 @@
 | 2026-12-02 19:13 | Romania | Argeș | Utensilerie e Macchine Utensili | 5 | 5 | 0 |
 | 2026-12-02 20:13 | Romania | Argeș | Metalworking / Lavorazioni Metalliche | 5 | 4 | 1 |
 | 2026-12-02 21:13 | Romania | Bacău | Cleaning | 5 | 1 | 4 |
+| 2026-12-02 21:14 | Romania | Bacău | Depolverazione / Trattamento aria | 11 | 1 | 10 |
