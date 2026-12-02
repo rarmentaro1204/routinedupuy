@@ -449,3 +449,4 @@
 | 2026-12-02 18:13 | Romania | Argeș | ATEX Equipment/Services | 6 | 4 | 2 |
 | 2026-12-02 19:13 | Romania | Argeș | Utensilerie e Macchine Utensili | 5 | 5 | 0 |
 | 2026-12-02 20:13 | Romania | Argeș | Metalworking / Lavorazioni Metalliche | 5 | 4 | 1 |
+| 2026-12-02 21:13 | Romania | Bacău | Cleaning | 5 | 1 | 4 |
