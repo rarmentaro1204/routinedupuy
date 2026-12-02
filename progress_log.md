@@ -444,3 +444,4 @@
 | 2026-12-02 02:19 | Romania | Arad | Metalworking / Lavorazioni Metalliche | 14 | 8 | 6 |
 | 2026-12-02 04:11 | Romania | Argeș | Cleaning | 16 | 1 | 15 |
 | 2026-12-02 04:10 | Romania | Argeș | Depolverazione / Trattamento aria | 4 | 0 | 4 |
+| 2026-12-02 16:16 | Romania | Argeș | Impiantistica aspirazione industriale | 6 | 0 | 6 |
