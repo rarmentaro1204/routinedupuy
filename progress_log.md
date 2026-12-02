@@ -439,3 +439,4 @@
 | 2026-12-01 22:16 | Romania | Arad | Depolverazione / Trattamento aria | 7 | 1 | 6 |
 | 2026-12-01 23:15 | Romania | Arad | Impiantistica aspirazione industriale | 6 | 0 | 6 |
 | 2026-12-02 00:11 | Romania | Arad | Componentistica / Ventilazione industriale | 7 | 1 | 6 |
+| 2026-12-02 01:13 | Romania | Arad | ATEX Equipment/Services | 12 | 10 | 2 |
