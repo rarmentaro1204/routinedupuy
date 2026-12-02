@@ -446,3 +446,4 @@
 | 2026-12-02 04:10 | Romania | Argeș | Depolverazione / Trattamento aria | 4 | 0 | 4 |
 | 2026-12-02 16:16 | Romania | Argeș | Impiantistica aspirazione industriale | 6 | 0 | 6 |
 | 2026-12-02 16:11 | Romania | Argeș | Componentistica / Ventilazione industriale | 3 | 0 | 3 |
+| 2026-12-02 18:13 | Romania | Argeș | ATEX Equipment/Services | 6 | 4 | 2 |
