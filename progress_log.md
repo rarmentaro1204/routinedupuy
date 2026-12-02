@@ -442,3 +442,4 @@
 | 2026-12-02 01:13 | Romania | Arad | ATEX Equipment/Services | 12 | 10 | 2 |
 | 2026-12-02 02:14 | Romania | Arad | Utensilerie e Macchine Utensili | 8 | 6 | 2 |
 | 2026-12-02 02:19 | Romania | Arad | Metalworking / Lavorazioni Metalliche | 14 | 8 | 6 |
+| 2026-12-02 04:11 | Romania | Argeș | Cleaning | 16 | 1 | 15 |
