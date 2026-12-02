@@ -451,3 +451,4 @@
 | 2026-12-02 20:13 | Romania | Argeș | Metalworking / Lavorazioni Metalliche | 5 | 4 | 1 |
 | 2026-12-02 21:13 | Romania | Bacău | Cleaning | 5 | 1 | 4 |
 | 2026-12-02 21:14 | Romania | Bacău | Depolverazione / Trattamento aria | 11 | 1 | 10 |
+| 2026-12-02 23:12 | Romania | Bacău | Impiantistica aspirazione industriale | 16 | 1 | 15 |
