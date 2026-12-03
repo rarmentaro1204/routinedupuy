@@ -466,3 +466,4 @@
 | 2026-12-03 20:35 | Romania | Bistrița-Năsăud | Cleaning | 6 | 1 | 5 |
 | 2026-12-03 22:13 | Romania | Bistrița-Năsăud | Depolverazione / Trattamento aria | 10 | 5 | 5 |
 | 2026-12-03 23:14 | Romania | Bistrița-Năsăud | Impiantistica aspirazione industriale | 11 | 4 | 7 |
+| 2026-12-03 23:29 | Romania | Bistrița-Năsăud | Componentistica / Ventilazione industriale | 4 | 2 | 2 |
