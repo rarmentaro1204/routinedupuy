@@ -453,3 +453,4 @@
 | 2026-12-02 21:14 | Romania | Bacău | Depolverazione / Trattamento aria | 11 | 1 | 10 |
 | 2026-12-02 23:12 | Romania | Bacău | Impiantistica aspirazione industriale | 16 | 1 | 15 |
 | 2026-12-03 00:12 | Romania | Bacău | Componentistica / Ventilazione industriale | 8 | 4 | 4 |
+| 2026-12-03 01:10 | Romania | Bacău | ATEX Equipment/Services | 7 | 0 | 7 |
