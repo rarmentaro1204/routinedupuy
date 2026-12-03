@@ -459,3 +459,4 @@
 | 2026-12-03 04:12 | Romania | Bihor | Cleaning | 7 | 1 | 6 |
 | 2026-12-03 05:11 | Romania | Bihor | Depolverazione / Trattamento aria | 9 | 0 | 9 |
 | 2026-12-03 15:13 | Romania | Bihor | Impiantistica aspirazione industriale | 14 | 0 | 14 |
+| 2026-12-03 16:12 | Romania | Bihor | Componentistica / Ventilazione industriale | 12 | 1 | 11 |
