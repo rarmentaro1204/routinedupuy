@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-01T07:23:55Z",
+  "last_run_at": "2026-12-03T05:17:26Z",
   "processed_files": [
     "2026-11-23_08_Serbia_Zlatiborski_Depolverazione_Trattamento_aria.xlsx",
     "2026-11-30_07_Romania_Alba_Cleaning.xlsx",
@@ -423,6 +423,35 @@
     "2026-10-12_03_Serbia_Zajecarski_ATEX_Equipment-Services.xlsx",
     "2026-10-12_04_Serbia_Zajecarski_Utensilerie_e_Macchine_Utensili.xlsx",
     "2026-10-12_05_Serbia_Zajecarski_Metalworking_Lavorazioni_Metalliche.xlsx",
-    "2026-10-12_06_Serbia_Zlatiborski_Cleaning.xlsx"
+    "2026-10-12_06_Serbia_Zlatiborski_Cleaning.xlsx",
+    "2026-12-01_08_Romania_Alba_Depolverazione_Trattamento_aria.xlsx",
+    "2026-12-01_15_Romania_Alba_Impiantistica_aspirazione_industriale.xlsx",
+    "2026-12-01_16_Romania_Alba_Componentistica_Ventilazione_industriale.xlsx",
+    "2026-12-01_18_Romania_Alba_ATEX_Equipment-Services.xlsx",
+    "2026-12-01_19_Romania_Alba_Metalworking_Lavorazioni_Metalliche.xlsx",
+    "2026-12-01_19_Romania_Alba_Utensilerie_e_Macchine_Utensili.xlsx",
+    "2026-12-01_21_Romania_Arad_Cleaning.xlsx",
+    "2026-12-01_22_Romania_Arad_Depolverazione_Trattamento_aria.xlsx",
+    "2026-12-01_23_Romania_Arad_Impiantistica_aspirazione_industriale.xlsx",
+    "2026-12-02_00_Romania_Arad_Componentistica_Ventilazione_industriale.xlsx",
+    "2026-12-02_01_Romania_Arad_ATEX_Equipment-Services.xlsx",
+    "2026-12-02_02_Romania_Arad_Utensilerie_e_Macchine_Utensili.xlsx",
+    "2026-12-02_02_Romania_Arad_Metalworking_Lavorazioni_Metalliche.xlsx",
+    "2026-12-02_04_Romania_Arges_Depolverazione_Trattamento_aria.xlsx",
+    "2026-12-02_04_Romania_Argeș_Cleaning.xlsx",
+    "2026-12-02_16_Romania_Arges_Impiantistica_aspirazione_industriale.xlsx",
+    "2026-12-02_16_Romania_Arges_Componentistica_Ventilazione_industriale.xlsx",
+    "2026-12-02_17_Romania_Arges_ATEX_Equipment-Services.xlsx",
+    "2026-12-02_19_Romania_Argeș_Utensilerie_e_Macchine_Utensili.xlsx",
+    "2026-12-02_20_Romania_Arges_Metalworking_Lavorazioni_Metalliche.xlsx",
+    "2026-12-02_21_Romania_Bacau_Depolverazione_Trattamento_aria.xlsx",
+    "2026-12-02_21_Romania_Bacau_Cleaning.xlsx",
+    "2026-12-02_23_Romania_Bacau_Impiantistica_aspirazione_industriale.xlsx",
+    "2026-12-03_00_Romania_Bacau_Componentistica_Ventilazione_industriale.xlsx",
+    "2026-12-03_01_Romania_Bacau_ATEX_Equipment-Services.xlsx",
+    "2026-12-03_01_Romania_Bacau_Utensilerie_e_Macchine_Utensili.xlsx",
+    "2026-12-03_03_Romania_Bacau_Metalworking_Lavorazioni_Metalliche.xlsx",
+    "2026-12-03_04_Romania_Bihor_Cleaning.xlsx",
+    "2026-12-03_05_Romania_Bihor_Depolverazione_Trattamento_aria.xlsx"
   ]
 }
