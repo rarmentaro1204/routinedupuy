@@ -463,3 +463,4 @@
 | 2026-12-03 18:11 | Romania | Bihor | ATEX Equipment/Services | 6 | 3 | 3 |
 | 2026-12-03 19:14 | Romania | Bihor | Utensilerie e Macchine Utensili | 14 | 6 | 8 |
 | 2026-12-03 19:20 | Romania | Bihor | Metalworking / Lavorazioni Metalliche | 11 | 5 | 6 |
+| 2026-12-03 20:35 | Romania | Bistrița-Năsăud | Cleaning | 6 | 1 | 5 |
