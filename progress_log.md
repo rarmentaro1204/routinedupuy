@@ -455,3 +455,4 @@
 | 2026-12-03 00:12 | Romania | Bacău | Componentistica / Ventilazione industriale | 8 | 4 | 4 |
 | 2026-12-03 01:10 | Romania | Bacău | ATEX Equipment/Services | 7 | 0 | 7 |
 | 2026-12-03 01:12 | Romania | Bacău | Utensilerie e Macchine Utensili | 12 | 5 | 7 |
+| 2026-12-03 03:12 | Romania | Bacău | Metalworking / Lavorazioni Metalliche | 8 | 4 | 4 |
