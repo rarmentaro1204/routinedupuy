@@ -475,3 +475,4 @@
 | 2026-12-04 04:09 | Romania | Botoșani | Cleaning | 0 | 0 | 0 |
 | 2026-12-04 16:10 | Romania | Botoșani | Impiantistica aspirazione industriale | 1 | 0 | 1 |
 | 2026-12-04 17:11 | Romania | Botoșani | ATEX Equipment/Services | 4 | 2 | 2 |
+| 2026-12-04 19:13 | Romania | Botoșani | Utensilerie e Macchine Utensili | 5 | 3 | 2 |
