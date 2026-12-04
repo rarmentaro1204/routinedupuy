@@ -478,3 +478,4 @@
 | 2026-12-04 19:13 | Romania | Botoșani | Utensilerie e Macchine Utensili | 5 | 3 | 2 |
 | 2026-12-04 19:30 | Romania | Botoșani | Metalworking / Lavorazioni Metalliche | 11 | 1 | 10 |
 | 2026-12-04 20:11 | Romania | Brăila | Cleaning | 7 | 0 | 7 |
+| 2026-12-04 22:10 | Romania | Brăila | Depolverazione / Trattamento aria | 8 | 0 | 8 |
