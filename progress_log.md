@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-04 17:14 | Romania | Botoșani | Componentistica / Ventilazione industriale | 6 | 1 | 5 |
 | 2026-12-04 04:10 | Romania | Botoșani | Depolverazione / Trattamento aria | 7 | 0 | 7 |
 | 2026-10-11 13:12 | Serbia | Pomoravski | ATEX Equipment/Services | 11 | 4 | 7 |
 | 2026-10-11 10:06 | Serbia | Pomoravski | Depolverazione / Trattamento aria | 8 | 0 | 8 |
