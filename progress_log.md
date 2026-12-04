@@ -477,3 +477,4 @@
 | 2026-12-04 17:11 | Romania | Botoșani | ATEX Equipment/Services | 4 | 2 | 2 |
 | 2026-12-04 19:13 | Romania | Botoșani | Utensilerie e Macchine Utensili | 5 | 3 | 2 |
 | 2026-12-04 19:30 | Romania | Botoșani | Metalworking / Lavorazioni Metalliche | 11 | 1 | 10 |
+| 2026-12-04 20:11 | Romania | Brăila | Cleaning | 7 | 0 | 7 |
