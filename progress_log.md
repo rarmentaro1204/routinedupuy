@@ -472,3 +472,4 @@
 | 2026-12-04 02:13 | Romania | Bistrița-Năsăud | Utensilerie e Macchine Utensili | 7 | 4 | 3 |
 | 2026-12-04 03:10 | Romania | Bistrița-Năsăud | Metalworking / Lavorazioni Metalliche | 3 | 0 | 3 |
 | 2026-12-04 04:09 | Romania | Botoșani | Cleaning | 0 | 0 | 0 |
+| 2026-12-04 16:10 | Romania | Botoșani | Impiantistica aspirazione industriale | 1 | 0 | 1 |
