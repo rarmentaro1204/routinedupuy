@@ -469,3 +469,4 @@
 | 2026-12-03 23:29 | Romania | Bistrița-Năsăud | Componentistica / Ventilazione industriale | 4 | 2 | 2 |
 | 2026-12-04 01:10 | Romania | Bistrița-Năsăud | ATEX Equipment/Services | 8 | 4 | 4 |
 | 2026-12-04 02:13 | Romania | Bistrița-Năsăud | Utensilerie e Macchine Utensili | 7 | 4 | 3 |
+| 2026-12-04 03:10 | Romania | Bistrița-Năsăud | Metalworking / Lavorazioni Metalliche | 3 | 0 | 3 |
