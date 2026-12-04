@@ -480,3 +480,4 @@
 | 2026-12-04 20:11 | Romania | Brăila | Cleaning | 7 | 0 | 7 |
 | 2026-12-04 22:10 | Romania | Brăila | Depolverazione / Trattamento aria | 8 | 0 | 8 |
 | 2026-12-04 23:12 | Romania | Brăila | Impiantistica aspirazione industriale | 10 | 0 | 10 |
+| 2026-12-04 23:50 | Romania | Brăila | Componentistica / Ventilazione industriale | 8 | 4 | 4 |
