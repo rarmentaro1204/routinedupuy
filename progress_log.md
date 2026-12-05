@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-05 05:13 | Romania | Brașov | Depolverazione / Trattamento aria | 10 | 2 | 8 |
 | 2026-12-05 04:12 | Romania | Brașov | Cleaning | 12 | 3 | 9 |
 | 2026-12-04 17:14 | Romania | Botoșani | Componentistica / Ventilazione industriale | 6 | 1 | 5 |
 | 2026-12-04 04:10 | Romania | Botoșani | Depolverazione / Trattamento aria | 7 | 0 | 7 |
