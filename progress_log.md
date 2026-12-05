@@ -501,3 +501,4 @@
 | 2026-12-05 17:10 | Romania | Caraș-Severin | Cleaning | 7 | 1 | 6 |
 | 2026-12-05 18:10 | Romania | Caraș-Severin | Depolverazione / Trattamento aria | 3 | 0 | 3 |
 | 2026-12-05 19:11 | Romania | Caraș-Severin | Impiantistica aspirazione industriale | 5 | 0 | 5 |
+| 2026-12-05 20:14 | Romania | Caraș-Severin | Componentistica / Ventilazione industriale | 14 | 5 | 8 |
