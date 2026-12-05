@@ -493,3 +493,4 @@
 | 2026-12-05 07:12 | Romania | Brașov | ATEX Equipment/Services | 3 | 1 | 2 |
 | 2026-12-05 09:10 | Romania | Brașov | Metalworking / Lavorazioni Metalliche | 10 | 1 | 9 |
 | 2026-12-05 11:08 | Romania | Buzău | Cleaning | 5 | 0 | 5 |
+| 2026-12-05 13:04 | Romania | Buzău | Impiantistica aspirazione industriale | 6 | 0 | 6 |
