@@ -499,3 +499,4 @@
 | 2026-12-05 16:12 | Romania | Buzău | Utensilerie e Macchine Utensili | 4 | 1 | 3 |
 | 2026-12-05 17:00 | Romania | Buzău | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
 | 2026-12-05 17:10 | Romania | Caraș-Severin | Cleaning | 7 | 1 | 6 |
+| 2026-12-05 18:10 | Romania | Caraș-Severin | Depolverazione / Trattamento aria | 3 | 0 | 3 |
