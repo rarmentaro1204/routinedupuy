@@ -497,3 +497,4 @@
 | 2026-12-05 13:04 | Romania | Buzău | Impiantistica aspirazione industriale | 6 | 0 | 6 |
 | 2026-12-05 14:08 | Romania | Buzău | ATEX Equipment/Services | 7 | 3 | 4 |
 | 2026-12-05 16:12 | Romania | Buzău | Utensilerie e Macchine Utensili | 4 | 1 | 3 |
+| 2026-12-05 17:00 | Romania | Buzău | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
