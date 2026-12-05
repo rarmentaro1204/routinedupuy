@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-05 09:11 | Romania | Brașov | Utensilerie e Macchine Utensili | 18 | 15 | 3 |
 | 2026-12-05 07:14 | Romania | Brașov | Componentistica / Ventilazione industriale | 9 | 2 | 7 |
 | 2026-12-05 06:12 | Romania | Brașov | Impiantistica aspirazione industriale | 9 | 2 | 7 |
 | 2026-12-05 05:13 | Romania | Brașov | Depolverazione / Trattamento aria | 10 | 2 | 8 |
