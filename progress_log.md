@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-05 23:11 | Romania | Caraș-Severin | Utensilerie e Macchine Utensili | 5 | 1 | 4 |
 | 2026-12-05 14:06 | Romania | Buzău | Componentistica / Ventilazione industriale | 7 | 0 | 7 |
 | 2026-12-05 12:16 | Romania | Buzău | Depolverazione / Trattamento aria | 7 | 4 | 3 |
 | 2026-12-05 09:11 | Romania | Brașov | Utensilerie e Macchine Utensili | 18 | 15 | 3 |
