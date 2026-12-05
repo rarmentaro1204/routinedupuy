@@ -482,3 +482,4 @@
 | 2026-12-04 23:12 | Romania | Brăila | Impiantistica aspirazione industriale | 10 | 0 | 10 |
 | 2026-12-04 23:50 | Romania | Brăila | Componentistica / Ventilazione industriale | 8 | 4 | 4 |
 | 2026-12-05 01:11 | Romania | Brăila | ATEX Equipment/Services | 9 | 5 | 4 |
+| 2026-12-05 02:12 | Romania | Brăila | Utensilerie e Macchine Utensili | 8 | 2 | 6 |
