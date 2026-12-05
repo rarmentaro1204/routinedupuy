@@ -490,3 +490,4 @@
 | 2026-12-05 02:12 | Romania | Brăila | Utensilerie e Macchine Utensili | 8 | 2 | 6 |
 | 2026-12-05 03:13 | Romania | Brăila | Metalworking / Lavorazioni Metalliche | 8 | 0 | 8 |
 | 2026-12-05 07:12 | Romania | Brașov | ATEX Equipment/Services | 3 | 1 | 2 |
+| 2026-12-05 09:10 | Romania | Brașov | Metalworking / Lavorazioni Metalliche | 10 | 1 | 9 |
