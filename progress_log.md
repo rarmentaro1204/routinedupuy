@@ -511,3 +511,4 @@
 | 2026-12-06 20:12 | Romania | Călărași | Componentistica / Ventilazione industriale | 16 | 15 | 1 |
 | 2026-12-06 21:15 | Romania | Călărași | ATEX Equipment/Services | 12 | 5 | 7 |
 | 2026-12-06 06:15 | Romania | Călărași | Utensilerie e Macchine Utensili | 6 | 3 | 3 |
+| 2026-12-06 07:15 | Romania | Călărași | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
