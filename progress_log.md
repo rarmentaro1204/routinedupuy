@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-06 01:11 | Romania | Călărași | Cleaning | 2 | 0 | 2 |
 | 2026-12-06 00:14 | Romania | Caraș-Severin | Metalworking / Lavorazioni Metalliche | 5 | 0 | 5 |
 | 2026-12-05 23:11 | Romania | Caraș-Severin | Utensilerie e Macchine Utensili | 5 | 1 | 4 |
 | 2026-12-05 14:06 | Romania | Buzău | Componentistica / Ventilazione industriale | 7 | 0 | 7 |
