@@ -517,3 +517,4 @@
 | 2026-12-06 08:11 | Romania | Cluj | Depolverazione / Trattamento aria | 11 | 0 | 11 |
 | 2026-12-06 10:11 | Romania | Cluj | Impiantistica aspirazione industriale | 11 | 0 | 11 |
 | 2026-12-06 13:09 | Romania | Cluj | ATEX Equipment/Services | 9 | 4 | 5 |
+| 2026-12-06 13:08 | Romania | Cluj | Utensilerie e Macchine Utensili | 12 | 6 | 6 |
