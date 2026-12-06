@@ -526,3 +526,4 @@
 | 2026-12-06 19:12 | Romania | Constanța | ATEX Equipment/Services | 5 | 0 | 5 |
 | 2026-12-06 20:12 | Romania | Constanța | Utensilerie e Macchine Utensili | 7 | 2 | 5 |
 | 2026-12-06 21:11 | Romania | Constanța | Metalworking / Lavorazioni Metalliche | 13 | 2 | 11 |
+| 2026-12-06 22:16 | Romania | Covasna | Cleaning | 7 | 1 | 6 |
