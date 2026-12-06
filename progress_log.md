@@ -524,3 +524,4 @@
 | 2026-12-06 17:13 | Romania | Constanța | Impiantistica aspirazione industriale | 10 | 0 | 10 |
 | 2026-12-06 18:13 | Romania | Constanța | Componentistica / Ventilazione industriale | 11 | 0 | 11 |
 | 2026-12-06 19:12 | Romania | Constanța | ATEX Equipment/Services | 5 | 0 | 5 |
+| 2026-12-06 20:12 | Romania | Constanța | Utensilerie e Macchine Utensili | 7 | 2 | 5 |
