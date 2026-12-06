@@ -521,3 +521,4 @@
 | 2026-12-06 13:09 | Romania | Cluj | ATEX Equipment/Services | 9 | 4 | 5 |
 | 2026-12-06 13:08 | Romania | Cluj | Utensilerie e Macchine Utensili | 12 | 6 | 6 |
 | 2026-12-06 13:11 | Romania | Cluj | Metalworking / Lavorazioni Metalliche | 16 | 7 | 9 |
+| 2026-12-06 17:13 | Romania | Constanța | Impiantistica aspirazione industriale | 10 | 0 | 10 |
