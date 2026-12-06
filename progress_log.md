@@ -523,3 +523,4 @@
 | 2026-12-06 13:11 | Romania | Cluj | Metalworking / Lavorazioni Metalliche | 16 | 7 | 9 |
 | 2026-12-06 17:13 | Romania | Constanța | Impiantistica aspirazione industriale | 10 | 0 | 10 |
 | 2026-12-06 18:13 | Romania | Constanța | Componentistica / Ventilazione industriale | 11 | 0 | 11 |
+| 2026-12-06 19:12 | Romania | Constanța | ATEX Equipment/Services | 5 | 0 | 5 |
