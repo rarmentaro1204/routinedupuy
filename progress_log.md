@@ -513,3 +513,4 @@
 | 2026-12-06 06:15 | Romania | Călărași | Utensilerie e Macchine Utensili | 6 | 3 | 3 |
 | 2026-12-06 07:15 | Romania | Călărași | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
 | 2026-12-06 22:16 | Romania | Cluj | Cleaning | 9 | 1 | 8 |
+| 2026-12-06 08:11 | Romania | Cluj | Depolverazione / Trattamento aria | 11 | 0 | 11 |
