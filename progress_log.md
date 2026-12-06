@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-06 15:09 | Romania | Constanța | Cleaning | 6 | 1 | 5 |
 | 2026-12-06 11:12 | Romania | Cluj | Componentistica / Ventilazione industriale | 13 | 7 | 6 |
 | 2026-12-06 01:11 | Romania | Călărași | Cleaning | 2 | 0 | 2 |
 | 2026-12-06 00:14 | Romania | Caraș-Severin | Metalworking / Lavorazioni Metalliche | 5 | 0 | 5 |
