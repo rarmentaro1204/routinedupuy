@@ -506,3 +506,4 @@
 | 2026-12-05 19:11 | Romania | Caraș-Severin | Impiantistica aspirazione industriale | 5 | 0 | 5 |
 | 2026-12-05 20:14 | Romania | Caraș-Severin | Componentistica / Ventilazione industriale | 14 | 5 | 8 |
 | 2026-12-05 21:11 | Romania | Caraș-Severin | ATEX Equipment/Services | 7 | 0 | 7 |
+| 2026-12-06 18:13 | Romania | Călărași | Depolverazione / Trattamento aria | 8 | 4 | 4 |
