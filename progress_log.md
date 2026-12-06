@@ -528,3 +528,4 @@
 | 2026-12-06 21:11 | Romania | Constanța | Metalworking / Lavorazioni Metalliche | 13 | 2 | 11 |
 | 2026-12-06 22:16 | Romania | Covasna | Cleaning | 7 | 1 | 6 |
 | 2026-12-06 23:22 | Romania | Covasna | Depolverazione / Trattamento aria | 3 | 0 | 3 |
+| 2026-12-07 00:13 | Romania | Covasna | Impiantistica aspirazione industriale | 9 | 6 | 3 |
