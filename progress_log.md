@@ -536,3 +536,4 @@
 | 2026-12-07 05:11 | Romania | Dâmbovița | Cleaning | 3 | 0 | 3 |
 | 2026-12-07 15:11 | Romania | Dâmbovița | Depolverazione / Trattamento aria | 6 | 5 | 1 |
 | 2026-12-07 17:13 | Romania | Dâmbovița | Impiantistica aspirazione industriale | 8 | 1 | 7 |
+| 2026-12-07 18:11 | Romania | Dâmbovița | Componentistica / Ventilazione industriale | 7 | 1 | 6 |
