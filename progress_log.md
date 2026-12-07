@@ -532,3 +532,4 @@
 | 2026-12-07 01:11 | Romania | Covasna | Componentistica / Ventilazione industriale | 5 | 1 | 4 |
 | 2026-12-07 02:19 | Romania | Covasna | ATEX Equipment/Services | 12 | 6 | 6 |
 | 2026-12-07 03:12 | Romania | Covasna | Utensilerie e Macchine Utensili | 7 | 1 | 6 |
+| 2026-12-07 04:11 | Romania | Covasna | Metalworking / Lavorazioni Metalliche | 8 | 6 | 2 |
