@@ -534,3 +534,4 @@
 | 2026-12-07 03:12 | Romania | Covasna | Utensilerie e Macchine Utensili | 7 | 1 | 6 |
 | 2026-12-07 04:11 | Romania | Covasna | Metalworking / Lavorazioni Metalliche | 8 | 6 | 2 |
 | 2026-12-07 05:11 | Romania | Dâmbovița | Cleaning | 3 | 0 | 3 |
+| 2026-12-07 15:11 | Romania | Dâmbovița | Depolverazione / Trattamento aria | 6 | 5 | 1 |
