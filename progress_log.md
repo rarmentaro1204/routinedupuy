@@ -537,3 +537,4 @@
 | 2026-12-07 15:11 | Romania | Dâmbovița | Depolverazione / Trattamento aria | 6 | 5 | 1 |
 | 2026-12-07 17:13 | Romania | Dâmbovița | Impiantistica aspirazione industriale | 8 | 1 | 7 |
 | 2026-12-07 18:11 | Romania | Dâmbovița | Componentistica / Ventilazione industriale | 7 | 1 | 6 |
+| 2026-12-07 18:10 | Romania | Dâmbovița | ATEX Equipment/Services | 6 | 5 | 1 |
