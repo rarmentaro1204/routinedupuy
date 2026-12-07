@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-07 19:15 | Romania | Dâmbovița | Utensilerie e Macchine Utensili | 17 | 15 | 2 |
 | 2026-12-06 16:12 | Romania | Constanța | Depolverazione / Trattamento aria | 9 | 1 | 8 |
 | 2026-12-06 15:09 | Romania | Constanța | Cleaning | 6 | 1 | 5 |
 | 2026-12-06 11:12 | Romania | Cluj | Componentistica / Ventilazione industriale | 13 | 7 | 6 |
