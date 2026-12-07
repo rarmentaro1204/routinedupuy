@@ -530,3 +530,4 @@
 | 2026-12-06 23:22 | Romania | Covasna | Depolverazione / Trattamento aria | 3 | 0 | 3 |
 | 2026-12-07 00:13 | Romania | Covasna | Impiantistica aspirazione industriale | 9 | 6 | 3 |
 | 2026-12-07 01:11 | Romania | Covasna | Componentistica / Ventilazione industriale | 5 | 1 | 4 |
+| 2026-12-07 02:19 | Romania | Covasna | ATEX Equipment/Services | 12 | 6 | 6 |
