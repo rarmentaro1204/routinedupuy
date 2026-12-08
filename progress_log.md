@@ -543,3 +543,4 @@
 | 2026-12-07 21:11 | Romania | Dâmbovița | Metalworking / Lavorazioni Metalliche | 6 | 1 | 5 |
 | 2026-12-07 22:10 | Romania | Dolj | Cleaning | 5 | 1 | 4 |
 | 2026-12-07 23:10 | Romania | Dolj | Impiantistica aspirazione industriale | 6 | 1 | 5 |
+| 2026-12-08 00:22 | Romania | Dolj | Componentistica / Ventilazione industriale | 4 | 1 | 3 |
