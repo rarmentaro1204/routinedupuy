@@ -553,3 +553,4 @@
 | 2026-12-08 04:20 | Romania | Galați | Cleaning | 5 | 0 | 5 |
 | 2026-12-08 19:10 | Romania | Galați | ATEX Equipment/Services | 6 | 0 | 6 |
 | 2026-12-08 20:11 | Romania | Galați | Utensilerie e Macchine Utensili | 9 | 3 | 6 |
+| 2026-12-08 21:00 | Romania | Galați | Metalworking / Lavorazioni Metalliche | 6 | 1 | 5 |
