@@ -551,3 +551,4 @@
 | 2026-12-08 03:09 | Romania | Dolj | Utensilerie e Macchine Utensili | 5 | 2 | 3 |
 | 2026-12-08 03:52 | Romania | Dolj | Metalworking / Lavorazioni Metalliche | 9 | 1 | 8 |
 | 2026-12-08 04:20 | Romania | Galați | Cleaning | 5 | 0 | 5 |
+| 2026-12-08 19:10 | Romania | Galați | ATEX Equipment/Services | 6 | 0 | 6 |
