@@ -546,3 +546,4 @@
 | 2026-12-08 00:22 | Romania | Dolj | Componentistica / Ventilazione industriale | 4 | 1 | 3 |
 | 2026-12-08 01:10 | Romania | Dolj | ATEX Equipment/Services | 7 | 0 | 7 |
 | 2026-12-08 03:09 | Romania | Dolj | Utensilerie e Macchine Utensili | 5 | 2 | 3 |
+| 2026-12-08 03:52 | Romania | Dolj | Metalworking / Lavorazioni Metalliche | 9 | 1 | 8 |
