@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-08 17:11 | Romania | Galați | Impiantistica aspirazione industriale | 7 | 0 | 7 |
 | 2026-12-08 16:10 | Romania | Galați | Depolverazione / Trattamento aria | 7 | 1 | 6 |
 | 2026-12-07 23:12 | Romania | Dolj | Depolverazione / Trattamento aria | 6 | 2 | 4 |
 | 2026-12-07 19:15 | Romania | Dâmbovița | Utensilerie e Macchine Utensili | 17 | 15 | 2 |
