@@ -564,3 +564,4 @@
 | 2026-12-09 04:10 | Romania | Giurgiu | Metalworking / Lavorazioni Metalliche | 7 | 4 | 3 |
 | 2026-12-09 04:11 | Romania | Gorj | Cleaning | 6 | 0 | 6 |
 | 2026-12-09 18:12 | Romania | Gorj | Impiantistica aspirazione industriale | 10 | 3 | 7 |
+| 2026-12-09 17:12 | Romania | Gorj | Componentistica / Ventilazione industriale | 11 | 1 | 10 |
