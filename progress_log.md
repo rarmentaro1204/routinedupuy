@@ -566,3 +566,4 @@
 | 2026-12-09 18:12 | Romania | Gorj | Impiantistica aspirazione industriale | 10 | 3 | 7 |
 | 2026-12-09 17:12 | Romania | Gorj | Componentistica / Ventilazione industriale | 11 | 1 | 10 |
 | 2026-12-09 19:12 | Romania | Gorj | ATEX Equipment/Services | 8 | 5 | 3 |
+| 2026-12-09 19:50 | Romania | Gorj | Utensilerie e Macchine Utensili | 9 | 3 | 6 |
