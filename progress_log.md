@@ -557,3 +557,4 @@
 | 2026-12-08 21:00 | Romania | Galați | Metalworking / Lavorazioni Metalliche | 6 | 1 | 5 |
 | 2026-12-08 22:10 | Romania | Giurgiu | Cleaning | 7 | 0 | 7 |
 | 2026-12-08 23:50 | Romania | Giurgiu | Impiantistica aspirazione industriale | 11 | 6 | 5 |
+| 2026-12-09 01:10 | Romania | Giurgiu | Componentistica / Ventilazione industriale | 4 | 0 | 4 |
