@@ -569,3 +569,4 @@
 | 2026-12-09 19:50 | Romania | Gorj | Utensilerie e Macchine Utensili | 9 | 3 | 6 |
 | 2026-12-09 21:00 | Romania | Gorj | Metalworking / Lavorazioni Metalliche | 5 | 0 | 5 |
 | 2026-12-09 21:10 | Romania | Harghita | Cleaning | 4 | 1 | 3 |
+| 2026-12-09 22:11 | Romania | Harghita | Depolverazione / Trattamento aria | 7 | 2 | 5 |
