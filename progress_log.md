@@ -561,3 +561,4 @@
 | 2026-12-09 01:10 | Romania | Giurgiu | Componentistica / Ventilazione industriale | 4 | 0 | 4 |
 | 2026-12-09 01:10 | Romania | Giurgiu | ATEX Equipment/Services | 8 | 7 | 1 |
 | 2026-12-09 04:10 | Romania | Giurgiu | Metalworking / Lavorazioni Metalliche | 7 | 4 | 3 |
+| 2026-12-09 04:11 | Romania | Gorj | Cleaning | 6 | 0 | 6 |
