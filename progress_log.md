@@ -570,3 +570,4 @@
 | 2026-12-09 21:00 | Romania | Gorj | Metalworking / Lavorazioni Metalliche | 5 | 0 | 5 |
 | 2026-12-09 21:10 | Romania | Harghita | Cleaning | 4 | 1 | 3 |
 | 2026-12-09 22:11 | Romania | Harghita | Depolverazione / Trattamento aria | 7 | 2 | 5 |
+| 2026-12-09 23:11 | Romania | Harghita | Impiantistica aspirazione industriale | 5 | 0 | 5 |
