@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-09 17:09 | Romania | Gorj | Depolverazione / Trattamento aria | 4 | 0 | 4 |
 | 2026-12-09 03:15 | Romania | Giurgiu | Utensilerie e Macchine Utensili | 6 | 2 | 4 |
 | 2026-12-08 23:11 | Romania | Giurgiu | Depolverazione / Trattamento aria | 9 | 1 | 8 |
 | 2026-12-08 18:11 | Romania | Galați | Componentistica / Ventilazione industriale | 8 | 6 | 2 |
