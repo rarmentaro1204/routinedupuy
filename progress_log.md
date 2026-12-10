@@ -578,3 +578,4 @@
 | 2026-12-10 04:10 | Romania | Harghita | Metalworking / Lavorazioni Metalliche | 8 | 3 | 5 |
 | 2026-12-10 05:11 | Romania | Hunedoara | Cleaning | 6 | 1 | 5 |
 | 2026-12-10 17:10 | Romania | Hunedoara | Impiantistica aspirazione industriale | 6 | 0 | 6 |
+| 2026-12-10 17:10 | Romania | Hunedoara | Componentistica / Ventilazione industriale | 5 | 0 | 5 |
