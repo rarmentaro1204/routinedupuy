@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-10 21:09 | Romania | Hunedoara | Metalworking / Lavorazioni Metalliche | 6 | 2 | 4 |
 | 2026-12-10 16:09 | Romania | Hunedoara | Depolverazione / Trattamento aria | 5 | 0 | 5 |
 | 2026-12-09 17:09 | Romania | Gorj | Depolverazione / Trattamento aria | 4 | 0 | 4 |
 | 2026-12-09 03:15 | Romania | Giurgiu | Utensilerie e Macchine Utensili | 6 | 2 | 4 |
