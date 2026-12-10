@@ -584,3 +584,4 @@
 | 2026-12-10 19:11 | Romania | Hunedoara | Utensilerie e Macchine Utensili | 7 | 3 | 4 |
 | 2026-12-10 22:10 | Romania | Ialomița | Cleaning | 7 | 3 | 4 |
 | 2026-12-10 23:11 | Romania | Ialomița | Depolverazione / Trattamento aria | 8 | 4 | 4 |
+| 2026-12-10 23:59 | Romania | Ialomița | Impiantistica aspirazione industriale | 9 | 4 | 5 |
