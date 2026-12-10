@@ -572,3 +572,4 @@
 | 2026-12-09 22:11 | Romania | Harghita | Depolverazione / Trattamento aria | 7 | 2 | 5 |
 | 2026-12-09 23:11 | Romania | Harghita | Impiantistica aspirazione industriale | 5 | 0 | 5 |
 | 2026-12-10 17:11 | Romania | Harghita | Componentistica / Ventilazione industriale | 9 | 1 | 8 |
+| 2026-12-10 01:11 | Romania | Harghita | ATEX Equipment/Services | 4 | 0 | 4 |
