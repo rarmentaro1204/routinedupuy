@@ -580,3 +580,4 @@
 | 2026-12-10 17:10 | Romania | Hunedoara | Impiantistica aspirazione industriale | 6 | 0 | 6 |
 | 2026-12-10 17:10 | Romania | Hunedoara | Componentistica / Ventilazione industriale | 5 | 0 | 5 |
 | 2026-12-10 18:10 | Romania | Hunedoara | ATEX Equipment/Services | 2 | 0 | 2 |
+| 2026-12-10 19:11 | Romania | Hunedoara | Utensilerie e Macchine Utensili | 7 | 3 | 4 |
