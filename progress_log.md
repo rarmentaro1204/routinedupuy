@@ -575,3 +575,4 @@
 | 2026-12-10 01:11 | Romania | Harghita | ATEX Equipment/Services | 4 | 0 | 4 |
 | 2026-12-10 02:09 | Romania | Harghita | Utensilerie e Macchine Utensili | 5 | 2 | 3 |
 | 2026-12-10 04:10 | Romania | Harghita | Metalworking / Lavorazioni Metalliche | 8 | 3 | 5 |
+| 2026-12-10 05:11 | Romania | Hunedoara | Cleaning | 6 | 1 | 5 |
