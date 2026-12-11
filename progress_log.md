@@ -591,3 +591,4 @@
 | 2026-12-11 03:10 | Romania | Ialomița | Metalworking / Lavorazioni Metalliche | 6 | 0 | 6 |
 | 2026-12-11 05:12 | Romania | Iași | Cleaning | 11 | 2 | 9 |
 | 2026-12-11 16:11 | Romania | Iași | Depolverazione / Trattamento aria | 5 | 0 | 5 |
+| 2026-12-11 17:10 | Romania | Iași | Impiantistica aspirazione industriale | 9 | 1 | 8 |
