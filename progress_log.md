@@ -597,3 +597,4 @@
 | 2026-12-11 19:13 | Romania | Iași | Utensilerie e Macchine Utensili | 13 | 8 | 5 |
 | 2026-12-11 21:14 | Romania | Iași | Metalworking / Lavorazioni Metalliche | 11 | 6 | 5 |
 | 2026-12-11 22:06 | Romania | Ilfov | Cleaning | 15 | 0 | 15 |
+| 2026-12-11 23:15 | Romania | Ilfov | Depolverazione / Trattamento aria | 16 | 7 | 9 |
