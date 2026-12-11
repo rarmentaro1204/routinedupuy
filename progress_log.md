@@ -589,3 +589,4 @@
 | 2026-12-11 00:18 | Romania | Ialomița | Componentistica / Ventilazione industriale | 12 | 0 | 12 |
 | 2026-12-11 01:06 | Romania | Ialomița | ATEX Equipment/Services | 13 | 11 | 2 |
 | 2026-12-11 03:10 | Romania | Ialomița | Metalworking / Lavorazioni Metalliche | 6 | 0 | 6 |
+| 2026-12-11 05:12 | Romania | Iași | Cleaning | 11 | 2 | 9 |
