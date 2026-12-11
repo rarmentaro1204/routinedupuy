@@ -586,3 +586,4 @@
 | 2026-12-10 23:11 | Romania | Ialomița | Depolverazione / Trattamento aria | 8 | 4 | 4 |
 | 2026-12-10 23:59 | Romania | Ialomița | Impiantistica aspirazione industriale | 9 | 4 | 5 |
 | 2026-12-11 00:18 | Romania | Ialomița | Componentistica / Ventilazione industriale | 12 | 0 | 12 |
+| 2026-12-11 01:06 | Romania | Ialomița | ATEX Equipment/Services | 13 | 11 | 2 |
