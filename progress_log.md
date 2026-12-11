@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-11 17:14 | Romania | Iași | Componentistica / Ventilazione industriale | 4 | 1 | 3 |
 | 2026-12-11 02:09 | Romania | Ialomița | Utensilerie e Macchine Utensili | 5 | 0 | 5 |
 | 2026-12-10 21:09 | Romania | Hunedoara | Metalworking / Lavorazioni Metalliche | 6 | 2 | 4 |
 | 2026-12-10 16:09 | Romania | Hunedoara | Depolverazione / Trattamento aria | 5 | 0 | 5 |
