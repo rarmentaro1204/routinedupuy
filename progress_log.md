@@ -593,3 +593,4 @@
 | 2026-12-11 05:12 | Romania | Iași | Cleaning | 11 | 2 | 9 |
 | 2026-12-11 16:11 | Romania | Iași | Depolverazione / Trattamento aria | 5 | 0 | 5 |
 | 2026-12-11 17:10 | Romania | Iași | Impiantistica aspirazione industriale | 9 | 1 | 8 |
+| 2026-12-11 18:12 | Romania | Iași | ATEX Equipment/Services | 12 | 3 | 9 |
