@@ -606,3 +606,4 @@
 | 2026-12-12 04:11 | Romania | Maramures | Cleaning | 9 | 3 | 6 |
 | 2026-12-12 05:10 | Romania | Maramures | Depolverazione / Trattamento aria | 12 | 2 | 10 |
 | 2026-12-12 07:04 | Romania | Maramureș | Impiantistica aspirazione industriale | 8 | 1 | 7 |
+| 2026-12-12 08:09 | Romania | Maramureș | Componentistica / Ventilazione industriale | 11 | 0 | 11 |
