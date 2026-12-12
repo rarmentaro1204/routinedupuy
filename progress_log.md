@@ -602,3 +602,4 @@
 | 2026-12-11 23:23 | Romania | Ilfov | Impiantistica aspirazione industriale | 18 | 5 | 13 |
 | 2026-12-12 01:13 | Romania | Ilfov | Componentistica / Ventilazione industriale | 12 | 7 | 5 |
 | 2026-12-12 01:14 | Romania | Ilfov | ATEX Equipment/Services | 6 | 2 | 4 |
+| 2026-12-12 04:11 | Romania | Ilfov | Metalworking / Lavorazioni Metalliche | 6 | 5 | 1 |
