@@ -611,3 +611,4 @@
 | 2026-12-12 09:09 | Romania | Maramureș | ATEX Equipment/Services | 7 | 4 | 3 |
 | 2026-12-12 14:09 | Romania | Maramureș | Utensilerie e Macchine Utensili | 6 | 2 | 4 |
 | 2026-12-12 16:06 | Romania | Mehedinți | Cleaning | 12 | 3 | 9 |
+| 2026-12-12 17:06 | Romania | Mehedinți | Depolverazione / Trattamento aria | 8 | 2 | 6 |
