@@ -599,3 +599,4 @@
 | 2026-12-11 22:06 | Romania | Ilfov | Cleaning | 15 | 0 | 15 |
 | 2026-12-11 23:15 | Romania | Ilfov | Depolverazione / Trattamento aria | 16 | 7 | 9 |
 | 2026-12-11 23:23 | Romania | Ilfov | Impiantistica aspirazione industriale | 18 | 5 | 13 |
+| 2026-12-12 01:13 | Romania | Ilfov | Componentistica / Ventilazione industriale | 12 | 7 | 5 |
