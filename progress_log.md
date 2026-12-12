@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-12 21:06 | Romania | Mehedinți | ATEX Equipment/Services | 4 | 2 (nessuna copertura Mehedinți confermata, da verificare umanamente) | 2 |
 | 2026-12-12 16:06 | Romania | Maramureș | Metalworking / Lavorazioni Metalliche | 10 | 6 | 4 |
 | 2026-12-12 03:12 | Romania | Ilfov | Utensilerie e Macchine Utensili | 10 | 5 | 5 |
 | 2026-12-11 17:14 | Romania | Iași | Componentistica / Ventilazione industriale | 4 | 1 | 3 |
