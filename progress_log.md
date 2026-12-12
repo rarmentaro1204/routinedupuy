@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-12 16:06 | Romania | Maramureș | Metalworking / Lavorazioni Metalliche | 10 | 6 | 4 |
 | 2026-12-12 03:12 | Romania | Ilfov | Utensilerie e Macchine Utensili | 10 | 5 | 5 |
 | 2026-12-11 17:14 | Romania | Iași | Componentistica / Ventilazione industriale | 4 | 1 | 3 |
 | 2026-12-11 02:09 | Romania | Ialomița | Utensilerie e Macchine Utensili | 5 | 0 | 5 |
