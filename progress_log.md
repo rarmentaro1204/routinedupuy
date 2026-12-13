@@ -637,3 +637,4 @@
 | 2026-12-13 17:11 | Romania | Olt | Componentistica / Ventilazione industriale | 7 | 1 | 6 |
 | 2026-12-13 17:06 | Romania | Olt | ATEX Equipment/Services | 5 | 0 | 5 |
 | 2026-12-13 18:10 | Romania | Olt | Utensilerie e Macchine Utensili | 2 | 1 | 1 |
+| 2026-12-13 19:11 | Romania | Olt | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
