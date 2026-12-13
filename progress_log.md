@@ -628,3 +628,4 @@
 | 2026-12-13 07:08 | Romania | Neamț | Depolverazione / Trattamento aria | 9 | 3 | 6 |
 | 2026-12-13 09:03 | Romania | Neamț | Impiantistica aspirazione industriale | 11 | 2 (entrambe DA VERIFICARE UMANAMENTE) | 9 |
 | 2026-12-13 10:08 | Romania | Neamț | Componentistica / Ventilazione industriale | 7 | 1 | 6 |
+| 2026-12-13 10:12 | Romania | Neamț | ATEX Equipment/Services | 8 | 5 | 3 |
