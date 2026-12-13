@@ -621,3 +621,4 @@
 | 2026-12-13 00:13 | Romania | Mureș | Depolverazione / Trattamento aria | 9 | 1 | 8 |
 | 2026-12-13 01:10 | Romania | Mureș | Impiantistica aspirazione industriale | 3 | 1 | 2 |
 | 2026-12-13 03:10 | Romania | Mureș | Componentistica / Ventilazione industriale | 5 | 0 | 5 |
+| 2026-12-13 03:06 | Romania | Mureș | ATEX Equipment/Services | 5 | 1 | 4 |
