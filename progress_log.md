@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-13 15:03 | Romania | Olt | Cleaning | 4 | 2 | 2 |
 | 2026-12-12 21:19 | Romania | Mehedinți | Utensilerie e Macchine Utensili | 4 | 0 | 4 |
 | 2026-12-12 22:06 | Romania | Mehedinți | Metalworking / Lavorazioni Metalliche | 2 | 1 (copertura regionale Oltenia, non sede propria in Mehedinți, da verificare umanamente) | 1 |
 | 2026-12-12 21:06 | Romania | Mehedinți | ATEX Equipment/Services | 4 | 2 (nessuna copertura Mehedinți confermata, da verificare umanamente) | 2 |
