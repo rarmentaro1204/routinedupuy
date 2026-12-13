@@ -626,3 +626,4 @@
 | 2026-12-13 06:10 | Romania | Mureș | Metalworking / Lavorazioni Metalliche | 5 | 3 | 2 |
 | 2026-12-13 06:09 | Romania | Neamț | Cleaning | 11 | 4 | 7 |
 | 2026-12-13 07:08 | Romania | Neamț | Depolverazione / Trattamento aria | 9 | 3 | 6 |
+| 2026-12-13 09:03 | Romania | Neamț | Impiantistica aspirazione industriale | 11 | 2 (entrambe DA VERIFICARE UMANAMENTE) | 9 |
