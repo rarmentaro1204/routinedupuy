@@ -640,3 +640,4 @@
 | 2026-12-13 19:11 | Romania | Olt | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
 | 2026-12-13 21:06 | Romania | Prahova | Cleaning | 14 | 1 | 13 |
 | 2026-12-13 21:11 | Romania | Prahova | Depolverazione / Trattamento aria | 6 | 0 | 6 |
+| 2026-12-13 23:06 | Romania | Prahova | Impiantistica aspirazione industriale | 9 | 1 | 8 |
