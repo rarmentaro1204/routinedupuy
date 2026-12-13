@@ -633,3 +633,4 @@
 | 2026-12-13 10:12 | Romania | Neamț | ATEX Equipment/Services | 8 | 5 | 3 |
 | 2026-12-13 12:09 | Romania | Neamț | Utensilerie e Macchine Utensili | 8 | 2 | 6 |
 | 2026-12-13 13:10 | Romania | Neamț | Metalworking / Lavorazioni Metalliche | 7 | 1 | 6 |
+| 2026-12-13 16:12 | Romania | Olt | Impiantistica aspirazione industriale | 10 | 0 | 10 |
