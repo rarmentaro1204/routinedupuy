@@ -639,3 +639,4 @@
 | 2026-12-13 18:10 | Romania | Olt | Utensilerie e Macchine Utensili | 2 | 1 | 1 |
 | 2026-12-13 19:11 | Romania | Olt | Metalworking / Lavorazioni Metalliche | 4 | 1 | 3 |
 | 2026-12-13 21:06 | Romania | Prahova | Cleaning | 14 | 1 | 13 |
+| 2026-12-13 21:11 | Romania | Prahova | Depolverazione / Trattamento aria | 6 | 0 | 6 |
