@@ -618,3 +618,4 @@
 | 2026-12-12 18:06 | Romania | Mehedinți | Impiantistica aspirazione industriale | 4 | 2 | 2 |
 | 2026-12-12 19:06 | Romania | Mehedinți | Componentistica / Ventilazione industriale | 11 | 4 | 7 |
 | 2026-12-13 00:06 | Romania | Mureș | Cleaning | 4 | 2 | 2 |
+| 2026-12-13 00:13 | Romania | Mureș | Depolverazione / Trattamento aria | 9 | 1 | 8 |
