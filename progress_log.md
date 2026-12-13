@@ -629,3 +629,4 @@
 | 2026-12-13 09:03 | Romania | Neamț | Impiantistica aspirazione industriale | 11 | 2 (entrambe DA VERIFICARE UMANAMENTE) | 9 |
 | 2026-12-13 10:08 | Romania | Neamț | Componentistica / Ventilazione industriale | 7 | 1 | 6 |
 | 2026-12-13 10:12 | Romania | Neamț | ATEX Equipment/Services | 8 | 5 | 3 |
+| 2026-12-13 12:09 | Romania | Neamț | Utensilerie e Macchine Utensili | 8 | 2 | 6 |
