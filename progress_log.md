@@ -625,3 +625,4 @@
 | 2026-12-13 04:14 | Romania | Mureș | Utensilerie e Macchine Utensili | 9 | 3 | 6 |
 | 2026-12-13 06:10 | Romania | Mureș | Metalworking / Lavorazioni Metalliche | 5 | 3 | 2 |
 | 2026-12-13 06:09 | Romania | Neamț | Cleaning | 11 | 4 | 7 |
+| 2026-12-13 07:08 | Romania | Neamț | Depolverazione / Trattamento aria | 9 | 3 | 6 |
