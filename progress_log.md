@@ -646,3 +646,4 @@
 | 2026-12-14 00:12 | Romania | Prahova | ATEX Equipment/Services | 2 | 1 | 1 |
 | 2026-12-14 02:06 | Romania | Prahova | Metalworking / Lavorazioni Metalliche | 7 | 3 | 4 |
 | 2026-12-14 03:13 | Romania | Satu Mare | Cleaning | 16 | 1 | 15 |
+| 2026-12-14 04:13 | Romania | Satu Mare | Depolverazione / Trattamento aria | 7 | 1 | 6 |
