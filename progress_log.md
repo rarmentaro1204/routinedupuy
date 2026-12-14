@@ -650,3 +650,4 @@
 | 2026-12-14 15:11 | Romania | Satu Mare | Impiantistica aspirazione industriale | 11 | 7 | 4 |
 | 2026-12-14 16:06 | Romania | Satu Mare | Componentistica / Ventilazione industriale | 9 | 1 | 8 |
 | 2026-12-14 17:13 | Romania | Satu Mare | ATEX Equipment/Services | 7 | 5 | 2 |
+| 2026-12-14 19:11 | Romania | Satu Mare | Utensilerie e Macchine Utensili | 12 | 4 | 8 |
