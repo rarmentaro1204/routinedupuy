@@ -644,3 +644,4 @@
 | 2026-12-13 23:06 | Romania | Prahova | Impiantistica aspirazione industriale | 9 | 1 | 8 |
 | 2026-12-13 23:13 | Romania | Prahova | Componentistica / Ventilazione industriale | 12 | 1 | 11 |
 | 2026-12-14 00:12 | Romania | Prahova | ATEX Equipment/Services | 2 | 1 | 1 |
+| 2026-12-14 02:06 | Romania | Prahova | Metalworking / Lavorazioni Metalliche | 7 | 3 | 4 |
