@@ -652,3 +652,4 @@
 | 2026-12-14 17:13 | Romania | Satu Mare | ATEX Equipment/Services | 7 | 5 | 2 |
 | 2026-12-14 19:11 | Romania | Satu Mare | Utensilerie e Macchine Utensili | 12 | 4 | 8 |
 | 2026-12-14 20:13 | Romania | Satu Mare | Metalworking / Lavorazioni Metalliche | 6 | 3 | 3 |
+| 2026-12-14 21:09 | Romania | Sălaj | Cleaning | 4 | 0 | 4 |
