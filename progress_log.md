@@ -649,3 +649,4 @@
 | 2026-12-14 04:13 | Romania | Satu Mare | Depolverazione / Trattamento aria | 7 | 1 | 6 |
 | 2026-12-14 15:11 | Romania | Satu Mare | Impiantistica aspirazione industriale | 11 | 7 | 4 |
 | 2026-12-14 16:06 | Romania | Satu Mare | Componentistica / Ventilazione industriale | 9 | 1 | 8 |
+| 2026-12-14 17:13 | Romania | Satu Mare | ATEX Equipment/Services | 7 | 5 | 2 |
