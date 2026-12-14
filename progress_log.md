@@ -654,3 +654,4 @@
 | 2026-12-14 20:13 | Romania | Satu Mare | Metalworking / Lavorazioni Metalliche | 6 | 3 | 3 |
 | 2026-12-14 21:09 | Romania | Sălaj | Cleaning | 4 | 0 | 4 |
 | 2026-12-14 21:11 | Romania | Sălaj | Depolverazione / Trattamento aria | 3 | 1 | 2 |
+| 2026-12-14 23:06 | Romania | Sălaj | Impiantistica aspirazione industriale | 8 | 1 (sede fisica non confermata in Sălaj, copertura Romania generale) | 7 |
