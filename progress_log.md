@@ -4,6 +4,7 @@
 
 | Data/Ora (Europe/Rome) | Nazione | Area | Settore | Grezzi | Verificati | Scartati |
 |---|---|---|---|---|---|---|
+| 2026-12-14 02:06 | Romania | Prahova | Utensilerie e Macchine Utensili | 6 | 4 (1 BASSO FIT, da valutare) | 2 |
 | 2026-12-13 15:07 | Romania | Olt | Depolverazione / Trattamento aria | 4 | 0 | 4 |
 | 2026-12-13 15:03 | Romania | Olt | Cleaning | 4 | 2 | 2 |
 | 2026-12-12 21:19 | Romania | Mehedinți | Utensilerie e Macchine Utensili | 4 | 0 | 4 |
