@@ -661,3 +661,4 @@
 | 2026-12-15 02:12 | Romania | Sălaj | Metalworking / Lavorazioni Metalliche | 12 | 8 | 4 |
 | 2026-12-15 03:11 | Romania | Sibiu | Cleaning | 5 | 0 | 20 (inclusi 15 scartati pre-verifica) |
 | 2026-12-15 04:06 | Romania | Sibiu | Depolverazione / Trattamento aria | 12 | 1 | 11 |
+| 2026-12-15 15:11 | Romania | Sibiu | Impiantistica aspirazione industriale | 7 | 2 | 5 |
