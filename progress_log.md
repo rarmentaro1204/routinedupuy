@@ -665,3 +665,4 @@
 | 2026-12-15 17:06 | Romania | Sibiu | Componentistica / Ventilazione industriale | 8 | 0 | 8 |
 | 2026-12-15 17:11 | Romania | Sibiu | ATEX Equipment/Services | 12 | 3 | 9 |
 | 2026-12-15 18:13 | Romania | Sibiu | Utensilerie e Macchine Utensili | 13 | 4 | 9 |
+| 2026-12-15 19:06 | Romania | Sibiu | Metalworking / Lavorazioni Metalliche | 13 | 9 | 4 |
