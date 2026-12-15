@@ -669,3 +669,4 @@
 | 2026-12-15 20:11 | Romania | Suceava | Cleaning | 7 | 4 | 3 |
 | 2026-12-15 21:06 | Romania | Suceava | Depolverazione / Trattamento aria | 10 | 5 | 5 |
 | 2026-12-15 22:13 | Romania | Suceava | Impiantistica aspirazione industriale | 15 | 5 (nessuna sede fisica confermata esattamente a Suceava, copertura nazionale/regionale) | 10 |
+| 2026-12-15 23:13 | Romania | Suceava | Componentistica / Ventilazione industriale | 9 | 3 | 6 |
