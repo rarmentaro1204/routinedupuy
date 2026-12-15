@@ -667,3 +667,4 @@
 | 2026-12-15 18:13 | Romania | Sibiu | Utensilerie e Macchine Utensili | 13 | 4 | 9 |
 | 2026-12-15 19:06 | Romania | Sibiu | Metalworking / Lavorazioni Metalliche | 13 | 9 | 4 |
 | 2026-12-15 20:11 | Romania | Suceava | Cleaning | 7 | 4 | 3 |
+| 2026-12-15 21:06 | Romania | Suceava | Depolverazione / Trattamento aria | 10 | 5 | 5 |
