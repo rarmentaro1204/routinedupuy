@@ -666,3 +666,4 @@
 | 2026-12-15 17:11 | Romania | Sibiu | ATEX Equipment/Services | 12 | 3 | 9 |
 | 2026-12-15 18:13 | Romania | Sibiu | Utensilerie e Macchine Utensili | 13 | 4 | 9 |
 | 2026-12-15 19:06 | Romania | Sibiu | Metalworking / Lavorazioni Metalliche | 13 | 9 | 4 |
+| 2026-12-15 20:11 | Romania | Suceava | Cleaning | 7 | 4 | 3 |
