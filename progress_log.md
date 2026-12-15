@@ -664,3 +664,4 @@
 | 2026-12-15 15:11 | Romania | Sibiu | Impiantistica aspirazione industriale | 7 | 2 | 5 |
 | 2026-12-15 17:06 | Romania | Sibiu | Componentistica / Ventilazione industriale | 8 | 0 | 8 |
 | 2026-12-15 17:11 | Romania | Sibiu | ATEX Equipment/Services | 12 | 3 | 9 |
+| 2026-12-15 18:13 | Romania | Sibiu | Utensilerie e Macchine Utensili | 13 | 4 | 9 |
