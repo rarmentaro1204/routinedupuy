@@ -659,3 +659,4 @@
 | 2026-12-15 00:06 | Romania | Sălaj | ATEX Equipment/Services | 7 | 2 (fallback nazionale/regionale, nessuna sede confermata in Sălaj) | 5 |
 | 2026-12-15 02:13 | Romania | Sălaj | Utensilerie e Macchine Utensili | 6 | 3 | 3 |
 | 2026-12-15 02:12 | Romania | Sălaj | Metalworking / Lavorazioni Metalliche | 12 | 8 | 4 |
+| 2026-12-15 03:11 | Romania | Sibiu | Cleaning | 5 | 0 | 20 (inclusi 15 scartati pre-verifica) |
