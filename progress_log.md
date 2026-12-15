@@ -656,3 +656,4 @@
 | 2026-12-14 21:11 | Romania | Sălaj | Depolverazione / Trattamento aria | 3 | 1 | 2 |
 | 2026-12-14 23:06 | Romania | Sălaj | Impiantistica aspirazione industriale | 8 | 1 (sede fisica non confermata in Sălaj, copertura Romania generale) | 7 |
 | 2026-12-14 23:12 | Romania | Sălaj | Componentistica / Ventilazione industriale | 14 | 3 (fallback regionale NV Transilvania, nessuna sede confermata in Sălaj) | 11 |
+| 2026-12-15 00:06 | Romania | Sălaj | ATEX Equipment/Services | 7 | 2 (fallback nazionale/regionale, nessuna sede confermata in Sălaj) | 5 |
