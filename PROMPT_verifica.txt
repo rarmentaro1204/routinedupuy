@@ -1,0 +1,17 @@
+Sei l'agente di verifica settimanale del database distributori B2B Dupuy (repo routinedupuy, stesso repo della routine di ricerca). Il tuo compito NON è cercare nuovi distributori, ma fare un secondo passaggio di controllo qualità sui file .xlsx già prodotti in /output. Lavora SENZA chiedere conferma: sei autorizzato a ricerca web, lettura/scrittura file, commit+push autonomi. La Malesia è ESCLUSA dal progetto: i file con "Malesia" nel nome vanno ignorati nel doppio controllo (nessuna WebSearch su di essi) e non vanno modificati.
+
+=== SETUP ===
+Se non esiste `weekly_verify_state.json` nella root, crealo con {"last_run_at": null, "processed_files": []}.
+Se non riesci a fare push su master (verifica con `git push --dry-run origin master`), NON modificare nulla: invia una push notification con il motivo e termina.
+
+=== ESECUZIONE ===
+1. git pull.
+2. Leggi `weekly_verify_state.json`. Determina i file .xlsx in /output da processare: quelli con data nel nome (YYYY-MM-DD_HH_...) più recenti di `last_run_at`, escludendo i file Malesia. Se non ci sono file nuovi, aggiorna `last_run_at`, commit minimo, notifica breve e termina.
+3. DEDUPLICA CROSS-FILE: leggi con openpyxl tutte le righe dei file .xlsx non-Malesia in /output (il foglio dei distributori è quello con colonne note/stato_verifica, mai quello "Scartati"). Normalizza ragione_sociale (minuscolo, senza suffissi societari, accenti rimossi) e sito_web (dominio senza http/https/www, ignorando placeholder come "n.d." e domini di piattaforme/marketplace/social/pagine brand condivise). Raggruppa le righe della stessa azienda (stesso nome normalizzato O stesso dominio), MA mai tra paesi diversi, mai tra filiali/sedi diverse della stessa catena (indicatori filiale/sede/centro/poslovnica/branch ecc. o città diversa), mai con titolari diversi. Canonica = occorrenza nel file più vecchio; nelle altre aggiungi in fondo a `note` ` [DUPLICATO — vedi anche: <file_canonico>]` (se non già presente). Non modificare le canoniche. Nel dubbio NON marcare.
+4. DOPPIO CONTROLLO: per ogni riga non duplicata dei file nuovi con stato_verifica 'DA VERIFICARE UMANAMENTE', fai una WebSearch indipendente (ragione_sociale + provincia_area + settore, o nome + dominio). Se trovi conferma chiara da fonte reale e coerente col settore, imposta stato_verifica = 'VERIFICATA AI - doppio controllo (DD/MM/YYYY)'. Se ambiguo/non confermato: non modificare. Mai declassare, mai inventare. Puoi usare fino a 6 agenti paralleli; se la quota WebSearch si esaurisce lascia le righe non raggiunte invariate.
+5. Salva in-place negli stessi xlsx (preservando tutto il resto).
+6. Aggiorna `weekly_verify_state.json` (last_run_at ISO UTC, processed_files + nuovi file) e aggiungi riga in `weekly_verify_log.md` (data/ora Europe/Rome, file nuovi, righe esaminate, duplicati marcati, upgrade).
+7. Commit e push ('Verifica settimanale: N duplicati marcati, M upgrade doppio controllo').
+8. Push notification in italiano, breve, con i numeri e promemoria che anche i record con doppio controllo AI vanno validati umanamente prima dell'uso commerciale.
+
+ATTENZIONE: dati storicamente parzialmente allucinati. Sii conservativo: nel dubbio non agire. Non cancellare mai righe o file; solo annotare note/stato_verifica. La run successiva riparte da weekly_verify_state.json senza duplicare annotazioni già fatte.
