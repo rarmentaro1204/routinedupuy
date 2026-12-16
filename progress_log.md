@@ -678,3 +678,4 @@
 | 2026-12-16 16:12 | Romania | Teleorman | Impiantistica aspirazione industriale | 10 | 6 (nessuna sede fisica confermata in Teleorman, copertura nazionale/regionale Romania) | 4 |
 | 2026-12-16 16:08 | Romania | Teleorman | Componentistica / Ventilazione industriale | 2 | 0 | 2 |
 | 2026-12-16 18:10 | Romania | Teleorman | ATEX Equipment/Services | 4 | 2 | 2 |
+| 2026-12-16 18:13 | Romania | Teleorman | Utensilerie e Macchine Utensili | 15 | 8 | 7 |
