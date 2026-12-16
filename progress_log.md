@@ -682,3 +682,4 @@
 | 2026-12-16 19:12 | Romania | Teleorman | Metalworking / Lavorazioni Metalliche | 4 | 2 (1 con riserva, azienda di recentissima costituzione) | 2 |
 | 2026-12-16 20:13 | Romania | Timiș | Cleaning | 10 | 2 | 8 |
 | 2026-12-16 22:11 | Romania | Timiș | Depolverazione / Trattamento aria | 7 | 2 | 5 |
+| 2026-12-16 22:13 | Romania | Timiș | Impiantistica aspirazione industriale | 10 | 2 | 8 |
