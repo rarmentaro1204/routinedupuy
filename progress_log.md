@@ -675,3 +675,4 @@
 | 2026-12-16 03:13 | Romania | Suceava | Metalworking / Lavorazioni Metalliche | 5 | 1 | 4 |
 | 2026-12-16 04:06 | Romania | Teleorman | Cleaning | 5 | 0 (nessuna azienda con portfolio cleaning/aspirazione confermato, solo distributori generici agricoli/costruzioni/automazione) | 5 |
 | 2026-12-16 04:14 | Romania | Teleorman | Depolverazione / Trattamento aria | 9 | 4 (nessuna sede fisica confermata in Teleorman, copertura nazionale/regionale Romania) | 5 |
+| 2026-12-16 16:12 | Romania | Teleorman | Impiantistica aspirazione industriale | 10 | 6 (nessuna sede fisica confermata in Teleorman, copertura nazionale/regionale Romania) | 4 |
