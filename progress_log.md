@@ -679,3 +679,4 @@
 | 2026-12-16 16:08 | Romania | Teleorman | Componentistica / Ventilazione industriale | 2 | 0 | 2 |
 | 2026-12-16 18:10 | Romania | Teleorman | ATEX Equipment/Services | 4 | 2 | 2 |
 | 2026-12-16 18:13 | Romania | Teleorman | Utensilerie e Macchine Utensili | 15 | 8 | 7 |
+| 2026-12-16 19:12 | Romania | Teleorman | Metalworking / Lavorazioni Metalliche | 4 | 2 (1 con riserva, azienda di recentissima costituzione) | 2 |
