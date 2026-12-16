@@ -683,3 +683,4 @@
 | 2026-12-16 20:13 | Romania | Timiș | Cleaning | 10 | 2 | 8 |
 | 2026-12-16 22:11 | Romania | Timiș | Depolverazione / Trattamento aria | 7 | 2 | 5 |
 | 2026-12-16 22:13 | Romania | Timiș | Impiantistica aspirazione industriale | 10 | 2 | 8 |
+| 2026-12-17 00:12 | Romania | Timiș | Componentistica / Ventilazione industriale | 11 | 2 | 9 |
