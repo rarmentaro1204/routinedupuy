@@ -671,3 +671,4 @@
 | 2026-12-15 22:13 | Romania | Suceava | Impiantistica aspirazione industriale | 15 | 5 (nessuna sede fisica confermata esattamente a Suceava, copertura nazionale/regionale) | 10 |
 | 2026-12-15 23:13 | Romania | Suceava | Componentistica / Ventilazione industriale | 9 | 3 | 6 |
 | 2026-12-16 00:06 | Romania | Suceava | ATEX Equipment/Services | 13 | 6 (tutti fallback nazionale/regionale, nessuna sede fisica a Suceava) | 7 |
+| 2026-12-16 02:12 | Romania | Suceava | Utensilerie e Macchine Utensili | 7 | 2 (1 con contatti completi, 1 con riserva su operatività/fatturato) | 5 |
