@@ -686,3 +686,4 @@
 | 2026-12-17 00:12 | Romania | Timiș | Componentistica / Ventilazione industriale | 11 | 2 | 9 |
 | 2026-12-17 01:06 | Romania | Timiș | ATEX Equipment/Services | 12 | 5 | 7 |
 | 2026-12-17 01:13 | Romania | Timiș | Utensilerie e Macchine Utensili | 13 | 7 | 6 |
+| 2026-12-17 03:10 | Romania | Timiș | Metalworking / Lavorazioni Metalliche | 6 | 1 | 5 |
