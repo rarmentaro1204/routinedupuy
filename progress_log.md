@@ -687,3 +687,4 @@
 | 2026-12-17 01:06 | Romania | Timiș | ATEX Equipment/Services | 12 | 5 | 7 |
 | 2026-12-17 01:13 | Romania | Timiș | Utensilerie e Macchine Utensili | 13 | 7 | 6 |
 | 2026-12-17 03:10 | Romania | Timiș | Metalworking / Lavorazioni Metalliche | 6 | 1 | 5 |
+| 2026-12-17 03:11 | Romania | Tulcea | Cleaning | 5 | 0 | 5 |
