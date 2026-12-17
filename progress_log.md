@@ -691,3 +691,4 @@
 | 2026-12-17 04:09 | Romania | Tulcea | Depolverazione / Trattamento aria | 5 | 0 | 5 |
 | 2026-12-17 05:10 | Romania | Tulcea | Impiantistica aspirazione industriale | 6 | 0 | 6 |
 | 2026-12-17 16:12 | Romania | Tulcea | Componentistica / Ventilazione industriale | 12 | 7 (EM-TEK/Filtrade senza sede locale RO, copertura da Ungheria) | 5 |
+| 2026-12-17 17:12 | Romania | Tulcea | ATEX Equipment/Services | 6 | 4 | 2 (Safety Grup-Ro: solo PPE generico, no ATEX; Dacpol: no distribuzione reale in RO) |
