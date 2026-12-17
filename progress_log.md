@@ -689,3 +689,4 @@
 | 2026-12-17 03:10 | Romania | Timiș | Metalworking / Lavorazioni Metalliche | 6 | 1 | 5 |
 | 2026-12-17 03:11 | Romania | Tulcea | Cleaning | 5 | 0 | 5 |
 | 2026-12-17 04:09 | Romania | Tulcea | Depolverazione / Trattamento aria | 5 | 0 | 5 |
+| 2026-12-17 05:10 | Romania | Tulcea | Impiantistica aspirazione industriale | 6 | 0 | 6 |
