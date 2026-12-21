@@ -738,3 +738,4 @@
 - 2026-12-21 04:06 UTC | Serbia | Raški | Depolverazione / Trattamento aria | grezzi: 8 | verificati: 5 | scartati: 3
 - 2026-12-21 15:10 UTC | Serbia | Raški | Impiantistica aspirazione industriale | grezzi: 4 | verificati: 0 | scartati: 4
 - 2026-12-21 16:06 UTC | Serbia | Raški | Componentistica / Ventilazione industriale | grezzi: 7 | verificati: 2 | scartati: 2 (Interklima d.o.o.: installatore, non distributore; Marko Term: installatore, non distributore)
+- 2026-12-21 17:06 UTC | Serbia | Raški | ATEX Equipment/Services | grezzi: 3 | verificati: 0 | scartati: 3 (Elektromontaža d.o.o. Kraljevo: installatore impianti elettrici, non distributore ATEX; Rasel protivpožarna oprema: antincendio, categoria adiacente non ATEX; NIK-Produkt d.o.o.: rivendita macchinari generici, fuori target)
