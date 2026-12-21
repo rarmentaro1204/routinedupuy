@@ -736,3 +736,4 @@
 - 2026-12-21 02:13 UTC | Serbia | Moravički | Metalworking / Lavorazioni Metalliche | grezzi: 7 | verificati: 4 | scartati: 27
 - 2026-12-21 03:06 UTC | Serbia | Raški | Cleaning | grezzi: 5 | verificati: 1 | scartati: 4
 - 2026-12-21 04:06 UTC | Serbia | Raški | Depolverazione / Trattamento aria | grezzi: 8 | verificati: 5 | scartati: 3
+- 2026-12-21 15:10 UTC | Serbia | Raški | Impiantistica aspirazione industriale | grezzi: 4 | verificati: 0 | scartati: 4
