@@ -737,3 +737,4 @@
 - 2026-12-21 03:06 UTC | Serbia | Raški | Cleaning | grezzi: 5 | verificati: 1 | scartati: 4
 - 2026-12-21 04:06 UTC | Serbia | Raški | Depolverazione / Trattamento aria | grezzi: 8 | verificati: 5 | scartati: 3
 - 2026-12-21 15:10 UTC | Serbia | Raški | Impiantistica aspirazione industriale | grezzi: 4 | verificati: 0 | scartati: 4
+- 2026-12-21 16:06 UTC | Serbia | Raški | Componentistica / Ventilazione industriale | grezzi: 7 | verificati: 2 | scartati: 2 (Interklima d.o.o.: installatore, non distributore; Marko Term: installatore, non distributore)
