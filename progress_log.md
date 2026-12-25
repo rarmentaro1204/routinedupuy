@@ -875,3 +875,7 @@
   - Verificati (fuori distretto, Belgrado): BSM (gia' noto positivo, macchine lavapavimenti/aspiratori idro-industriali)
   - Scartati: Kosmar Sombor (nessun riscontro); Sulex Sombor (incoerenza settore, legname/materiali edili); Grutini Press (falso positivo, edicole); Intercom d.o.o. Subotica (scarto confermato, cleaning solo voce generica catalogo); Eco SM Team (scarto confermato per la 7a volta); Eco Steam (nessun riscontro, variante non verificabile); Karcher Centar Beograd/Novi Sad (mono-brand confermati); Impuls-Hemija Novi Sad (produttore proprio, non distributore)
   - Zero candidati verificati dentro il distretto esatto Zapadnobacki/Sombor
+- 2026-12-25 14:00 UTC | Serbia | Zapadnobacki | Depolverazione / Trattamento aria | grezzi: 8 | verificati: 2 | scartati: 6
+  - Verificati (fuori distretto): Industrijska Oprema d.o.o. (gia' nota positiva, nuovi dati contatto corretti via sito ufficiale indoprema.rs), Bibus Industry d.o.o. (gia' nota positiva, Filtration Group Premium Partner)
+  - Scartati: Ecotip Tedex (filtri civili, scarto confermato); TRM Filter d.o.o. (nessuna entita' distributiva indipendente in Serbia, probabile mono-brand produttore sloveno); Tehnix (fonti contrastanti, scarto confermato); Tehnocon Filter (filtri alimentari/farmaceutici, incoerenza settore); Elit Impex (directory generica, non verificabile); Korus (directory generica, non verificabile)
+  - Zero candidati nel distretto esatto Zapadnobacki/Sombor
