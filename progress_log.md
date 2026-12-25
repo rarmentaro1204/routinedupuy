@@ -863,3 +863,7 @@
   - Scartati: Sobel d.o.o. (nessuna menzione ATEX sul sito ufficiale, scarto confermato); TUV Rheinland Intercert Beograd (notified body internazionale ma nessuna evidenza locale di servizi ATEX); Bureau Veritas d.o.o. Beograd (nessun riscontro primario, ATEX non confermato per l'entita' serba); Drager Tehnika d.o.o. (filiale diretta mono-brand)
   - NOTA DI SICUREZZA: durante il fetch di elexgarant.co.rs e tipteh.rs l'agente di verifica ha rilevato testo rivolto a un "assistente" in italiano (probabile tentativo di prompt injection nella pagina web), correttamente trattato come semplice contenuto di pagina e ignorato ai fini dell'analisi
   - Zero candidati nel distretto esatto Juznobanatski/Pancevo-Vrsac
+- 2026-12-25 11:00 UTC | Serbia | Juznobanatski | Utensilerie e Macchine Utensili | grezzi: 14 | verificati: 11 | scartati: 3
+  - Verificati: Woby Haus e Altes Pancevo (dentro distretto), Stridon Group DOO (verifica forte, multi-brand 30+ marchi, sito ufficiale), Centum, Geser, Demax, D&S profi alati, ITH Trading, Simet, Interlignum-NS, HFO Teximp/Haas (tutti regione allargata Belgrado)
+  - Scartati: Delmax Vrsac (attrezzature autofficine/automotive, scarto confermato storico); Iskra Servis (mono-brand Makita, scarto confermato); Dinako (ambiguita' persistente distributore vs produttore, non confermato)
+  - 2 verificati dentro il distretto esatto (Pancevo), 9 in regione allargata (Belgrado)
