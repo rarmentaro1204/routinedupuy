@@ -834,3 +834,7 @@
   - Verificati (fuori distretto, Belgrado): EL-EX Garant d.o.o. (specialista zona Ex, multi-brand, gia' nota positiva), EXPRO (partner ABB, linea Ex non confermata specificamente, gia' nota con riserva), SGS Beograd d.o.o. (servizi certificazione ATEX/IECEx/DSEAR, gia' nota positiva)
   - Scartati: Sobel d.o.o. (riscaldamento elettrico generico, nessuna evidenza ATEX, scarto confermato run precedenti); Comel d.o.o. (distributore elettromateriale generico, scarto confermato run precedenti); ICM Electronics d.o.o. (distributore ABB azionamenti/drive, nessuna evidenza ATEX)
   - Zero candidati nel distretto esatto Severnobanatski/Kikinda
+- 2026-12-25 04:00 UTC | Serbia | Severnobanatski | Utensilerie e Macchine Utensili | grezzi: 18 | verificati: 8 | scartati: 5
+  - Verificati: Alatmania doo Senta (DENTRO distretto, multi-brand gia' noto), Nikolic Sistem, Fin Import (gia' noto), Eph Fero, Centum, Multipartner Sistem, Woby Haus Borca (gia' noto), Sualati Subotica (tutti regione allargata)
+  - Scartati: Delmax (tutti 4 punti vendita: specializzazione attrezzature autofficine/automotive, fuori target utensileria generale); Metalotehnika Group (ricambi agricoli, incoerenza settore); Senta Promet/Messer Tehnogas (mono-brand gas industriali); Iskra Servis (mono-brand Makita, scarto confermato); Wurth Pick & Go Subotica (mono-brand, scarto confermato)
+  - 1 verificato dentro il distretto esatto (Senta), 7 in regione allargata (Belgrado/Subotica)
