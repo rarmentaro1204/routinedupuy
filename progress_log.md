@@ -903,3 +903,7 @@
   - Verificati (fuori distretto, Belgrado): BSM (gia' noto positivo)
   - Scartati: Pak Sistemi Novi Sad (scarto confermato, categoria generica); Diveras Novi Sad (categoria generica, nessuna conferma pertinenza); Karcher Centar Novi Sad e Karcher d.o.o. Beograd (mono-brand); Eco SM Team (scarto confermato per l'8a volta); Tim Higijena, Dubinsko pranje Eko Tim, Hemijsko ciscenje Etilen NS (clienti finali, servizi pulizia); Jakov Sistem (bassa pertinenza B2B); Tehnobiro inzenjering (attrezzature ristorazione, fuori settore)
   - Zero candidati verificati dentro il distretto esatto Juznobacki/Novi Sad
+- 2026-12-25 21:00 UTC | Serbia | Juznobacki | Depolverazione / Trattamento aria | grezzi: 7 | verificati: 2 | scartati: 10
+  - Verificati (fuori distretto): Industrijska Oprema DOO (gia' nota positiva), Bibus Industry DOO (gia' nota positiva, Filtration Group Premium Partner)
+  - Scartati: Stil M, Pak Sistemi, TS Group Novi Sad (categorie generiche, scarti confermati); Tehnix (fonti contrastanti, scarto confermato); Ecotip Tedex (nessun riscontro, scarto confermato); OC IMP Klima (filiale mono-brand captive della casa madre slovena, focus HVAC/comfort non depolverazione industriale); Karcher Serbia, Termovent/Termovent Komerc, TRM Filter, Tehnocon Filter (esclusioni a priori riconfermate)
+  - Zero candidati nel distretto esatto Juznobacki/Novi Sad
