@@ -997,3 +997,8 @@
   - Clienti finali riconfermati: Sinecs d.o.o. (produttore proprio con CNC/saldatura in-house), Autokomerc Latic (veicoli, fuori target), Unimatrix (IT, fuori target)
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Unsko-sanski per questo settore
   - CON QUESTA RUN SI COMPLETA IL CANTONE UNSKO-SANSKI: 7/7 settori completati (Cleaning, Depolverazione, Impiantistica, Componentistica/Ventilazione, ATEX, Utensilerie, Metalworking)
+- 2026-12-26 17:00 UTC | Bosnia Erzegovina | Posavski Kanton | Cleaning | grezzi: 5 | verificati: 3 | scartati: 2
+  - NUOVO CANTONE avviato: Posavski (il piu' piccolo della Federazione di BiH: Orasje, Domaljevac-Samac, Odzak)
+  - Verificati (tutti fuori cantone, riserva regionale Sarajevo/Banja Luka): Prox d.o.o. (riconfermato da Unsko-sanski), Unior Tehna/Proficentar.ba (riconfermato da Unsko-sanski), Secut Hygiene (con riserva, solo annunci OLX propri, consigliata verifica diretta)
+  - Scartati: DHMA (Orasje, dentro il cantone ma trader generico di usato, non distributore di settore), Tippo Primat K (Banja Luka, lavanderia industriale, settore adiacente non pertinente)
+  - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Posavski - nessuna offerta locale confermata, cantone molto piccolo
