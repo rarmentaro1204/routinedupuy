@@ -965,3 +965,8 @@
   - Scartati: Mont Inzenjering (profilo generico non verificabile), 4M Specijalni Alati (produttore di nicchia automotive, cliente finale), Sumaprom (dealer STIHL, fuori target), Vector Electric (dealer STIHL, fuori target), Metal Inzenjering (troppo lontano, area Kragujevac)
   - 5 verificati su 13 (38%) direttamente dentro il distretto Sremski
   - CON QUESTA RUN SI COMPLETA IL DISTRETTO SREMSKI: 7/7 settori completati (Cleaning, Depolverazione, Impiantistica, Componentistica/Ventilazione, ATEX, Utensilerie, Metalworking)
+- 2026-12-26 10:00 UTC | Bosnia Erzegovina | Unsko-sanski Kanton | Cleaning | grezzi: 10 | verificati: 2 | scartati: 8
+  - NUOVO PAESE avviato: Bosnia Erzegovina (prima ricerca del progetto per questo paese). Nuovo cantone: Unsko-sanski/Una-Sana (Bihac, Cazin, Bosanska Krupa, Velika Kladusa, Sanski Most, Kljuc, Bosanski Petrovac, Buzim)
+  - Verificati (entrambi fuori cantone, regione allargata Sarajevo): Prox d.o.o. (distributore multi-brand 180+ marchi, categoria cleaning confermata: Makita/Oleo-Mac/IPC/Karcher), Unior Tehna d.o.o./Proficentar.ba (Lavor+Karcher confermati, operativa dal 1996)
+  - Scartati: Centrodom d.o.o. (Bihac/Cazin, categoria troppo generica, nessuna conferma cleaning), UNA-PROMET (Cazin, materiali edili, fuori target), masineialati.ba/PIK SHOP (mono-brand Karcher captive), MANKO velemotor (mono-brand Karcher captive), MK NOVA (nessun riscontro), Tippo Primat (lavanderia industriale, settore adiacente), ASdetailing (car detailing, fuori target/cantone), Secut Hygiene (nessun riscontro)
+  - 0 verificati su 2 (0%) direttamente dentro il cantone esatto di Unsko-sanski - zero distributori multi-brand confermati nel cantone target
