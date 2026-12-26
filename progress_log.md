@@ -1006,3 +1006,7 @@
   - Verificati (tutti fuori cantone, riserva regionale Banja Luka/Sarajevo): Airco B d.o.o. (riconfermato, Systemair), Ponjevic d.o.o. (riconfermato, Atlas Copco Compressor+Power Technique), OC IMP Klima d.o.o. (riconfermato con riserva, Orange Climate)
   - Scartati: Glas-Komerc d.o.o. (dentro il cantone, Odzak/Orasje, ma generalista edilizia/arredamento senza prodotti depolverazione), AM-Pneumatik d.o.o. (Tuzla, distributore SMC ma solo componenti pneumatici/FRL, non sistemi dust collection), Jasmin M d.o.o. (Sarajevo, solo Power Technique Atlas Copco, coerenza con scarto precedente)
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Posavski
+- 2026-12-26 19:00 UTC | Bosnia Erzegovina | Posavski Kanton | Impiantistica aspirazione industriale | grezzi: 2 | verificati: 0 | scartati: 2
+  - Nessun candidato verificato (pattern strutturale noto, confermato anche in Posavski)
+  - Scartati: Elektro-Vukojevic S.P. (Banja Luka, materiale elettrico generale con ventilazione solo linea accessoria, nessun sistema completo aspirazione), Alatnica Brcko (venditore privato non registrato, profilo installatore HoReCa, coerenza con scarto precedente in Unsko-sanski)
+  - File Excel generato solo con intestazione (nessuna riga dati) per convenzione zero-risultati
