@@ -974,3 +974,7 @@
   - Verificati (tutti fuori cantone, regione allargata): Airco B d.o.o. (Banja Luka, distributore ufficiale Systemair BiH dal 2002), Ponjevic d.o.o. (Banja Luka, distributore autorizzato Atlas Copco Compressor Technique + Power Technique), OC IMP Klima d.o.o. (Sarajevo, gruppo Orange Climate, AHU/filtri HEPA, fit parziale HVAC)
   - Scartati: Jasmin M d.o.o. (solo Power Technique Atlas Copco, non Compressor Technique/filtri aria compressa), Prox d.o.o. (solo purificatori ambiente domestici, nessun sistema depolverazione industriale), Unior Tehna/Proficentar.ba (solo aspiratori HEPA generici, non idonei a polveri industriali)
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Unsko-sanski
+- 2026-12-26 12:00 UTC | Bosnia Erzegovina | Unsko-sanski Kanton | Impiantistica aspirazione industriale | grezzi: 3 | verificati: 0 | scartati: 3
+  - Nessun candidato verificato (pattern strutturale noto, confermato anche in Bosnia): settore sottile/concentrato nelle capitali
+  - Scartati: AirVent d.o.o. (Velika Kladusa, produttore captive export-oriented verso Pichler Holding Austria, non distributore + fit di settore debole), Airco B d.o.o. (Banja Luka, distributore Systemair ma solo HVAC/ventilazione civile, nessuna linea aspirazione industriale confermata), Alatnica Brcko (venditore privato non registrato, fuori anche dall'espansione geografica)
+  - File Excel generato solo con intestazione (nessuna riga dati) per convenzione zero-risultati
