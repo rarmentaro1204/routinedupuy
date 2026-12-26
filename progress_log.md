@@ -1002,3 +1002,7 @@
   - Verificati (tutti fuori cantone, riserva regionale Sarajevo/Banja Luka): Prox d.o.o. (riconfermato da Unsko-sanski), Unior Tehna/Proficentar.ba (riconfermato da Unsko-sanski), Secut Hygiene (con riserva, solo annunci OLX propri, consigliata verifica diretta)
   - Scartati: DHMA (Orasje, dentro il cantone ma trader generico di usato, non distributore di settore), Tippo Primat K (Banja Luka, lavanderia industriale, settore adiacente non pertinente)
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Posavski - nessuna offerta locale confermata, cantone molto piccolo
+- 2026-12-26 18:00 UTC | Bosnia Erzegovina | Posavski Kanton | Depolverazione / Trattamento aria | grezzi: 6 | verificati: 3 | scartati: 3
+  - Verificati (tutti fuori cantone, riserva regionale Banja Luka/Sarajevo): Airco B d.o.o. (riconfermato, Systemair), Ponjevic d.o.o. (riconfermato, Atlas Copco Compressor+Power Technique), OC IMP Klima d.o.o. (riconfermato con riserva, Orange Climate)
+  - Scartati: Glas-Komerc d.o.o. (dentro il cantone, Odzak/Orasje, ma generalista edilizia/arredamento senza prodotti depolverazione), AM-Pneumatik d.o.o. (Tuzla, distributore SMC ma solo componenti pneumatici/FRL, non sistemi dust collection), Jasmin M d.o.o. (Sarajevo, solo Power Technique Atlas Copco, coerenza con scarto precedente)
+  - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Posavski
