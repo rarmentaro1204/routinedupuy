@@ -954,3 +954,8 @@
   - Scartati: ICM Electronics (partner ABB reale ma nessuna pertinenza ATEX), Multi Tec d.o.o. (componenti meccanici generici, profilo inattivo), Karcher d.o.o. (mono-brand captive, coerenza, scartato anche con linea ATEX specifica), Sintermetal-EC (attivita' reale ma saldatura/taglio gas, non ATEX)
   - 0 verificati su 4 (0%) direttamente dentro il distretto esatto di Sremski
   - Nessun tentativo di prompt injection rilevato in questa run (verificato re-fetch di elexgarant.co.rs e tipteh.rs, contenuto normale)
+- 2026-12-26 08:00 UTC | Serbia | Sremski | Utensilerie e Macchine Utensili | grezzi: 25 | verificati: 16 | scartati: 9
+  - Verificati (7 dentro il distretto): Woby Haus Indjija/Stara Pazova/Nova Pazova (3 sedi, riconfermate), ToolMax Sremska Mitrovica (con riserva), Delmax Sremska Mitrovica/Stara Pazova (2 sedi, con riserva di fit - focus autofficine), Metal-Flex d.o.o. (con riserva, solo fonte marketplace)
+  - Verificati (9 fuori distretto, regione allargata): Stridon Group (riconfermato, contatti discordanti da riconfermare), Geser (riconfermato), Fin Import (riconfermato, telefono non confermabile), Interlignum-NS (nuova evidenza solida, upgrade da scarto precedente), A.P. Sidro (riconfermato, indirizzo corretto a Rakovica), Teximp/HFO Beograd (riconfermato, Haas CNC), Veltool, D&S profi alati, BTS company
+  - Scartati: Vector Electric/Sumaprom x2/Lopex (dealer STIHL, focus giardinaggio a motore non utensileria industriale), PC Panex (localizzazione nel distretto non confermata), Masinotehna (nessun riscontro), Eph Fero (nessun riscontro con questo nome), Demax (solo omonimia agricola non pertinente)
+  - 7 verificati su 16 (44%) direttamente dentro il distretto Sremski - miglior risultato finora per questo distretto
