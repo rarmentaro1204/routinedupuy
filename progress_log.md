@@ -1014,3 +1014,7 @@
   - Verificati (tutti fuori cantone, regione allargata): Airco B d.o.o. (Banja Luka, riconfermato, fit forte Systemair), OC IMP Klima d.o.o. (Sarajevo, riconfermato con riserva, Orange Climate), Elektro-Vukojevic S.P. (Banja Luka, nuovo, componentistica ventilazione di terzi - ventilatori RFVN/BOX-S/aeroventil, fit adeguato per questo settore meno esigente)
   - Scartati: Alatnica Brcko (profilo installatore/contractor conto proprio, non distributore B2B, coerenza con scarto precedente), EDOS d.o.o. (Tuzla, nessun riscontro ventilazione, solo riscaldamento/idraulica)
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Posavski
+- 2026-12-26 21:00 UTC | Bosnia Erzegovina | Posavski Kanton | ATEX Equipment/Services | grezzi: 15 | verificati: 2 | scartati: 13
+  - Verificati (entrambi fuori cantone, riserva regionale Republika Srpska): ElektroEnergetik-Ex/EE_Ex (Banja Luka, riconfermato), Bibus d.o.o. (Dvorovi/Bijeljina, riconfermato)
+  - Scartati: PIMS Elektro Oprema d.o.o. (dentro il cantone, Odzak, azienda reale ma produttore/subfornitore quadri elettrici generici, nessuna linea ATEX confermata), 12 partner generici Schneider Electric BiH (DELING, ELNOS BL, ELECTRA, ENERGOINVEST, INELEX, KLAUS LEHMANN, RS-ELECTRONIC, SPARK, TING, VALTER ELEKTRO, TIROL, AUTOMATIKA - nessuno con offerta ATEX confermata, stesso principio gia' applicato in Unsko-sanski)
+  - 0 verificati su 2 (0%) direttamente dentro il cantone esatto di Posavski
