@@ -1010,3 +1010,7 @@
   - Nessun candidato verificato (pattern strutturale noto, confermato anche in Posavski)
   - Scartati: Elektro-Vukojevic S.P. (Banja Luka, materiale elettrico generale con ventilazione solo linea accessoria, nessun sistema completo aspirazione), Alatnica Brcko (venditore privato non registrato, profilo installatore HoReCa, coerenza con scarto precedente in Unsko-sanski)
   - File Excel generato solo con intestazione (nessuna riga dati) per convenzione zero-risultati
+- 2026-12-26 20:00 UTC | Bosnia Erzegovina | Posavski Kanton | Componentistica / Ventilazione industriale | grezzi: 5 | verificati: 3 | scartati: 2
+  - Verificati (tutti fuori cantone, regione allargata): Airco B d.o.o. (Banja Luka, riconfermato, fit forte Systemair), OC IMP Klima d.o.o. (Sarajevo, riconfermato con riserva, Orange Climate), Elektro-Vukojevic S.P. (Banja Luka, nuovo, componentistica ventilazione di terzi - ventilatori RFVN/BOX-S/aeroventil, fit adeguato per questo settore meno esigente)
+  - Scartati: Alatnica Brcko (profilo installatore/contractor conto proprio, non distributore B2B, coerenza con scarto precedente), EDOS d.o.o. (Tuzla, nessun riscontro ventilazione, solo riscaldamento/idraulica)
+  - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Posavski
