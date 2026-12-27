@@ -1064,3 +1064,9 @@
   - Clienti finali riconfermati: Promachining d.o.o., ACT Technology d.o.o. (CNC conto terzi), Deling d.o.o. (produttore quadri), Remex d.o.o. (concessionaria auto)
   - 2 verificati su 6 (33%) direttamente dentro il cantone esatto di Tuzlanski
   - CON QUESTA RUN SI COMPLETA IL CANTONE TUZLANSKI: 7/7 settori completati (Cleaning, Depolverazione, Impiantistica, Componentistica/Ventilazione, ATEX, Utensilerie, Metalworking)
+- 2026-12-27 07:00 UTC | Bosnia Erzegovina | Zenicko-dobojski Kanton | Cleaning | grezzi: 8 | verificati: 3 | scartati: 5
+  - NUOVO CANTONE avviato: Zenicko-dobojski (Zenica capoluogo/centro siderurgico ArcelorMittal, Doboj Jug, Kakanj, Maglaj, Olovo, Tesanj, Usora, Vares, Visoko, Zavidovici, Zepce, Breza)
+  - Verificato (1 dentro il cantone, confidenza media): Condor d.o.o./SuperShop (Zenica, idropulitrici Karcher, piu' orientato a retail/B2C)
+  - Verificati (2 fuori cantone, riserva regionale Sarajevo): Prox d.o.o. (riconfermato), Unior Tehna/Proficentar.ba (riconfermato)
+  - Scartati: ELVO d.o.o. (Zenica, materiale elettrico generico, no cleaning), ProComp d.o.o. (Zenica, elettronica consumer), R-produkt d.o.o. (Visoko/Kakanj, elettrodomestici generalisti), KM Trade d.o.o. (Visoko/Kakanj, articoli sportivi/armi, fuori target), ITC Zenica (agricoltura/informatica, non pertinente)
+  - 1 verificato su 3 (33%) direttamente dentro il cantone esatto di Zenicko-dobojski
