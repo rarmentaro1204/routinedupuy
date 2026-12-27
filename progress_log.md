@@ -1028,3 +1028,9 @@
   - Scartati: DHMA (rivenditore informale non registrato, fuori target), Grubin Export-Import (Brcko, catalogo abbigliamento da lavoro/DPI, non metalworking), DM-Hebo/DEAAM Shop (catalogo merce generale/casalinghi, non pertinente a questo settore pur verificato per Utensilerie)
   - 1 verificato su 9 (11%) direttamente dentro il cantone esatto di Posavski
   - CON QUESTA RUN SI COMPLETA IL CANTONE POSAVSKI: 7/7 settori completati (Cleaning, Depolverazione, Impiantistica, Componentistica/Ventilazione, ATEX, Utensilerie, Metalworking)
+- 2026-12-27 00:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | Cleaning | grezzi: 6 | verificati: 3 | scartati: 3
+  - NUOVO CANTONE avviato: Tuzlanski (Tuzla, Lukavac, Gracanica, Zivinice, Gradacac, Srebrenik, Kalesija, Banovici)
+  - Verificato (1 dentro il cantone): Air Tools d.o.o. (Zivinice/Djurdjevik, idropulitrici/aspirapolvere Karcher/Lavor/Wap/Bosch, dettaglio+ingrosso ma non distributore ufficiale di alcun brand)
+  - Verificati (2 fuori cantone, riserva regionale Sarajevo): Prox d.o.o. (riconfermato), Unior Tehna/Proficentar.ba (riconfermato)
+  - Scartati: Glas-Komerc d.o.o. (Gradacac, assortimento edilizia/fai-da-te, nessuna macchina professionale per pulizia industriale - nota: era verificato positivo per Metalworking in altro cantone, qui fit diverso non regge), PC Prime/PIK SHOP (Tuzla, cliente finale/rivenditore elettrodomestici al dettaglio), AM-Pneumatik (Tuzla, specialista pneumatica/automazione SMC, nessuna offerta cleaning)
+  - 1 verificato su 3 (33%) direttamente dentro il cantone esatto di Tuzlanski - primo risultato diretto trovato gia' al primo settore di questo nuovo cantone
