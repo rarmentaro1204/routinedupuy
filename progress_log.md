@@ -1112,3 +1112,7 @@
   - Verificati: OC IMP Klima d.o.o. (Sarajevo, fuori cantone/regione allargata, con riserva - core business soluzioni complete HVAC, verdetto storico confermato)
   - Scartati: HVAClab d.o.o. (nessuna fonte ufficiale conferma attività distributore B2B, probabile studio progettazione/consulenza), Airco B d.o.o./AirVent/Steelsoft/Alatnica Brčko (tutti scartati per distanza eccessiva o fuori BiH, già esclusi in fase di ricerca)
   - Confermato pattern: zero candidati dentro il cantone per il 4° settore consecutivo
+- 2026-12-27 18:26 UTC | Bosnia Erzegovina | Bosansko-podrinjski Kanton | ATEX Equipment/Services | grezzi: 3 | verificati: 0 | scartati: 3
+  - Verificati: nessuno (0/3)
+  - Scartati: ElektroEnergetik-Ex/EE_Ex (Banja Luka, conferma ATEX esplicita ma distanza ~188-220km da Goražde eccessiva per questo cantone, coerenza con scarto Bibus nell'entry 745), SOS Electronic (nessuna conferma ATEX/Ex esplicita in pagina BiH, sede fisica locale non confermata), Tipteh d.o.o. (sede solo Slovenia, nessuna presenza commerciale diretta confermata in BiH)
+  - Confermato pattern: zero candidati idonei per il 5° settore consecutivo in questo cantone (nessuno dentro raggio regionale ~70-90km accettato finora)
