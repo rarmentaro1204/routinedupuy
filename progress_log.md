@@ -1056,3 +1056,11 @@
   - Verificati (5 fuori cantone): MMD Prom d.o.o. (Brcko confinante, riconfermato), Prox d.o.o., Proficentar.ba/Unior Tehna, ERGO Gradiska, Centar Alata d.o.o. (tutti riconfermati, riserva regionale)
   - Scartati: Techmann d.o.o. (Tuzla, cambiato attivita' - oggi tappezzeria/decorazione, non piu' utensili), SimplexProm (Tuzla, solo profilo OLX marketplace, non verificabile come distributore B2B), Djulir Company d.o.o. (Tuzla, rivenditore al dettaglio consumer, non ingrosso verificabile)
   - 4 verificati su 9 (44%) direttamente dentro il cantone esatto di Tuzlanski - ottimo risultato per questo cantone
+- 2026-12-27 06:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | Metalworking / Lavorazioni Metalliche | grezzi: 11 | verificati: 6 | scartati: 5 (+ 4 clienti finali riconfermati)
+  - Verificati (2 dentro il cantone): Air Tools d.o.o. (Zivinice, riconfermato, fit parziale abrasivi), Glas-Komerc d.o.o. (Gradacac/Srebrenik/Gracanica, riconfermato, abrasivi/saldatura/utensili)
+  - Verificato (1 area limitrofa, Brcko Distrikt - non amministrativamente nel cantone): MMD Prom d.o.o. (riconfermato)
+  - Verificati (3 fuori cantone, riserva regionale): HFO Teximp SA d.o.o. (Zenica, CNC Haas), Proficentar.ba/Unior Tehna (Sarajevo), Centar Alata d.o.o. (Sarajevo)
+  - Scartati: Techmann d.o.o. (coerenza, attivita' cambiata), AM-Pneumatik d.o.o. (automazione/pneumatica, non metalworking), Doo RULEX (Gracanica, probabile chiusura/liquidazione stock), SimplexProm (fuori target, giardinaggio), Univerzalno/USS Shop (elettronica consumer, fuori target)
+  - Clienti finali riconfermati: Promachining d.o.o., ACT Technology d.o.o. (CNC conto terzi), Deling d.o.o. (produttore quadri), Remex d.o.o. (concessionaria auto)
+  - 2 verificati su 6 (33%) direttamente dentro il cantone esatto di Tuzlanski
+  - CON QUESTA RUN SI COMPLETA IL CANTONE TUZLANSKI: 7/7 settori completati (Cleaning, Depolverazione, Impiantistica, Componentistica/Ventilazione, ATEX, Utensilerie, Metalworking)
