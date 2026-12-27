@@ -1047,3 +1047,7 @@
   - Verificati (tutti fuori cantone, riserva regionale Banja Luka/Sarajevo): Airco B d.o.o. (riconfermato, fit forte Systemair), OC IMP Klima d.o.o. (riconfermato con riserva), Elektro-Vukojevic S.P. (riconfermato con riserva)
   - Scartati: AM-Pneumatik (coerenza, settore non pertinente), Borplastika Eko (Tuzla, profilo inaffidabile, nessun riscontro ventilazione), PC Prime/PIK Shop (Tuzla, cliente finale/retail elettronica), ELVO d.o.o. (Zenica, fuori cantone + nessuna conferma prodotto), INALelectric (Tuzla, nessun riscontro verificabile su gamma prodotti), Klimaoprema d.o.o. filiale Bosnia (sede/contatti BiH non confermati pubblicamente, solo dietro paywall EMIS)
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Tuzlanski
+- 2026-12-27 04:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | ATEX Equipment/Services | grezzi: 7 | verificati: 2 | scartati: 5
+  - Verificati (entrambi fuori cantone, riserva regionale): ElektroEnergetik-Ex (Banja Luka, riconfermato), Bibus d.o.o. (Dvorovi/Bijeljina, riconfermato)
+  - Scartati: AM-Pneumatik (Tuzla, verificato via fetch diretto, nessuna menzione ATEX nonostante brand SMC), Deling d.o.o. (Tuzla, panel builder quadri elettrici generici, nessuna offerta ATEX confermata), CONNECT-EL (Tuzla, dati contatto non verificabili), ELECO (Tuzla, attivita' non determinata), ELWORK (Tuzla, nessun riscontro trovato, possibile indirizzo obsoleto)
+  - 0 verificati su 2 (0%) direttamente dentro il cantone esatto di Tuzlanski
