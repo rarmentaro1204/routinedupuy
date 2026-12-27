@@ -1051,3 +1051,8 @@
   - Verificati (entrambi fuori cantone, riserva regionale): ElektroEnergetik-Ex (Banja Luka, riconfermato), Bibus d.o.o. (Dvorovi/Bijeljina, riconfermato)
   - Scartati: AM-Pneumatik (Tuzla, verificato via fetch diretto, nessuna menzione ATEX nonostante brand SMC), Deling d.o.o. (Tuzla, panel builder quadri elettrici generici, nessuna offerta ATEX confermata), CONNECT-EL (Tuzla, dati contatto non verificabili), ELECO (Tuzla, attivita' non determinata), ELWORK (Tuzla, nessun riscontro trovato, possibile indirizzo obsoleto)
   - 0 verificati su 2 (0%) direttamente dentro il cantone esatto di Tuzlanski
+- 2026-12-27 05:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | Utensilerie e Macchine Utensili | grezzi: 10 | verificati: 9 | scartati: 3
+  - Verificati (4 dentro il cantone): Glas-Komerc d.o.o. (3 punti vendita: Gradacac, Srebrenik, Gracanica - utensili elettrici/manuali, macchine utensili Bosch/DeWalt/Makita/Scheppach), Air Tools d.o.o. (Zivinice, confermato via fetch diretto: Alati/Elektricni Alati/Kompresori/Pneumatika/Varenje, fit confermato anche per questo settore oltre a Cleaning)
+  - Verificati (5 fuori cantone): MMD Prom d.o.o. (Brcko confinante, riconfermato), Prox d.o.o., Proficentar.ba/Unior Tehna, ERGO Gradiska, Centar Alata d.o.o. (tutti riconfermati, riserva regionale)
+  - Scartati: Techmann d.o.o. (Tuzla, cambiato attivita' - oggi tappezzeria/decorazione, non piu' utensili), SimplexProm (Tuzla, solo profilo OLX marketplace, non verificabile come distributore B2B), Djulir Company d.o.o. (Tuzla, rivenditore al dettaglio consumer, non ingrosso verificabile)
+  - 4 verificati su 9 (44%) direttamente dentro il cantone esatto di Tuzlanski - ottimo risultato per questo cantone
