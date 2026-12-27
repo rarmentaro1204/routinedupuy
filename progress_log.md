@@ -1070,3 +1070,7 @@
   - Verificati (2 fuori cantone, riserva regionale Sarajevo): Prox d.o.o. (riconfermato), Unior Tehna/Proficentar.ba (riconfermato)
   - Scartati: ELVO d.o.o. (Zenica, materiale elettrico generico, no cleaning), ProComp d.o.o. (Zenica, elettronica consumer), R-produkt d.o.o. (Visoko/Kakanj, elettrodomestici generalisti), KM Trade d.o.o. (Visoko/Kakanj, articoli sportivi/armi, fuori target), ITC Zenica (agricoltura/informatica, non pertinente)
   - 1 verificato su 3 (33%) direttamente dentro il cantone esatto di Zenicko-dobojski
+- 2026-12-27 08:00 UTC | Bosnia Erzegovina | Zenicko-dobojski Kanton | Depolverazione / Trattamento aria | grezzi: 6 | verificati: 5 | scartati: 3
+  - Verificati (tutti fuori cantone, riserva regionale): Airco B d.o.o. (riconfermato), Ponjevic d.o.o. (riconfermato), Atlas Air d.o.o. (riconfermato), OC IMP Klima d.o.o. (riconfermato con riserva), BIBUS d.o.o. (Dvorovi/Bijeljina, nuovo per questo settore - stessa azienda gia' verificata per ATEX, Filtration Group linea Luftreinhaltung/trattamento aria, fit parziale con riserva)
+  - Scartati: BIBUS Industry doo (Sabac, Serbia - fuori perimetro paese, entita' distinta), ELVO d.o.o. Zenica (materiale elettrico, fuori target), ITC d.o.o. Zenica (produttore strutture metalliche, cliente finale)
+  - 0 verificati su 5 (0%) direttamente dentro il cantone esatto di Zenicko-dobojski, nonostante il forte tessuto industriale/siderurgico locale
