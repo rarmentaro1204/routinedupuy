@@ -1083,3 +1083,7 @@
   - Scartati: AirVent Tesanj (venditore privato non registrato, identita' societaria non verificabile, distinto da omonimo produttore Velika Kladusa), ELVO d.o.o. (elettrico generico), TOPLOTA/PERO/IGM/TERMOHOLDING/SING (5 partner Bosch Homecomfort a Zenica/Visoko, tutti riscaldamento domestico, fuori target ventilazione industriale), Klimaoprema d.o.o. (nessuna rappresentanza BiH verificabile)
   - SEM Soluzioni d.o.o. valutata ma mantenuta solo nella categoria Impiantistica aspirazione (gia' assegnata), non duplicata qui per mancanza di evidenza specifica su componentistica ventilazione generica
   - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Zenicko-dobojski
+- 2026-12-27 11:00 UTC | Bosnia Erzegovina | Zenicko-dobojski Kanton | ATEX Equipment/Services | grezzi: 5 | verificati: 2 | scartati: 3
+  - Verificati (entrambi fuori cantone, riserva regionale): ElektroEnergetik-Ex (Banja Luka, riconfermato), Bibus d.o.o. (Dvorovi/Bijeljina, riconfermato)
+  - Scartati: ELVO d.o.o. (Zenica, distributore elettrico generico, nessuna offerta ATEX confermata), ITC d.o.o. Zenica (produttore carpenteria metallica/attrezzature per miniere sotterranee, cliente finale/produttore captive non distributore), AirVent Tesanj (coerenza, venditore privato non registrato)
+  - 0 verificati su 2 (0%) direttamente dentro il cantone esatto di Zenicko-dobojski, nonostante presenza mineraria/siderurgica locale
