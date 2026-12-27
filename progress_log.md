@@ -1039,3 +1039,7 @@
   - Verificati (3 fuori cantone, riserva regionale): Airco B d.o.o. (riconfermato, Systemair), Ponjevic d.o.o. (riconfermato, Atlas Copco), Atlas Air d.o.o. (Sarajevo, nuovo, distributore Atlas Copco Compressor Technique Federazione BiH)
   - Scartati: Remex d.o.o. (Tuzla, oggi concessionaria auto, filtri storici per macchine non per trattamento aria), Borplastika Eko d.o.o. (Tuzla, trattamento acque reflue non aria), Jasmin M (riconfermato scarto, solo Power Technique)
   - 1 verificato su 4 (25%, con riserva) direttamente dentro il cantone esatto di Tuzlanski
+- 2026-12-27 02:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | Impiantistica aspirazione industriale | grezzi: 5 | verificati: 0 | scartati: 5
+  - Nessun candidato verificato (pattern strutturale noto, confermato anche a Tuzla nonostante tessuto industriale locale - TE Tuzla, miniere)
+  - Scartati: AM-Pneumatik d.o.o. (Tuzla, core business automazione/pneumatica aria compressa, nessun riscontro dust collection), Borplastika Eko d.o.o. (Tuzla, trattamento acque reflue, coerenza con scarto precedente), Airco B d.o.o. (coerenza, solo HVAC generico), Elektro Vukojevic (rivenditore elettrico generico), Unior Tehna/Proficentar.ba (utensileria generica con aspiratori portatili, non impiantistica fissa)
+  - File Excel generato solo con intestazione (nessuna riga dati) per convenzione zero-risultati
