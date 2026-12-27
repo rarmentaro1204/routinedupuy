@@ -1043,3 +1043,7 @@
   - Nessun candidato verificato (pattern strutturale noto, confermato anche a Tuzla nonostante tessuto industriale locale - TE Tuzla, miniere)
   - Scartati: AM-Pneumatik d.o.o. (Tuzla, core business automazione/pneumatica aria compressa, nessun riscontro dust collection), Borplastika Eko d.o.o. (Tuzla, trattamento acque reflue, coerenza con scarto precedente), Airco B d.o.o. (coerenza, solo HVAC generico), Elektro Vukojevic (rivenditore elettrico generico), Unior Tehna/Proficentar.ba (utensileria generica con aspiratori portatili, non impiantistica fissa)
   - File Excel generato solo con intestazione (nessuna riga dati) per convenzione zero-risultati
+- 2026-12-27 03:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | Componentistica / Ventilazione industriale | grezzi: 9 | verificati: 3 | scartati: 6
+  - Verificati (tutti fuori cantone, riserva regionale Banja Luka/Sarajevo): Airco B d.o.o. (riconfermato, fit forte Systemair), OC IMP Klima d.o.o. (riconfermato con riserva), Elektro-Vukojevic S.P. (riconfermato con riserva)
+  - Scartati: AM-Pneumatik (coerenza, settore non pertinente), Borplastika Eko (Tuzla, profilo inaffidabile, nessun riscontro ventilazione), PC Prime/PIK Shop (Tuzla, cliente finale/retail elettronica), ELVO d.o.o. (Zenica, fuori cantone + nessuna conferma prodotto), INALelectric (Tuzla, nessun riscontro verificabile su gamma prodotti), Klimaoprema d.o.o. filiale Bosnia (sede/contatti BiH non confermati pubblicamente, solo dietro paywall EMIS)
+  - 0 verificati su 3 (0%) direttamente dentro il cantone esatto di Tuzlanski
