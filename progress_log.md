@@ -1104,3 +1104,7 @@
   - Verificati: nessuno (0/3)
   - Scartati: Bibus d.o.o. (Dvorovi/Bijeljina - pertinenza confermata, partner Filtration Group, ma distanza eccessiva ~250-270km, coerente con criterio già applicato a Secut Hygiene nell'entry 744), Prox d.o.o. (Sarajevo - nessuna specializzazione in depolverazione industriale confermata, solo aspirapolvere hobbistici), Proficentar.ba/Unior Tehna (Sarajevo - core business utensileria, aspiratori solo accessori da banco lavoro, non depolverazione industriale)
   - Confermato pattern strutturale: zero distributori B2B Depolverazione idonei anche in questo cantone (coerente con tutti i cantoni BiH processati finora per questo settore). File Excel solo intestazione.
+- 2026-12-27 16:26 UTC | Bosnia Erzegovina | Bosansko-podrinjski Kanton | Impiantistica aspirazione industriale | grezzi: 1 | verificati: 1 | scartati: 0
+  - Verificati: SEM Soluzioni d.o.o. (Sarajevo Centar, fuori cantone ma regione allargata vicina ~70-90km - coerente, verdetto storico positivo riconfermato, già verificata nel Cantone Zeničko-dobojski come prima azienda del progetto con offerta aspirazione-specifica)
+  - Scartati: nessuno (unico candidato fornito)
+  - Nessun candidato trovato dentro il cantone (atteso, cantone piccolo/rurale); unico risultato regionale ma a distanza ragionevole, diversamente dal pattern di distanza eccessiva visto nelle entry precedenti (744-745) per candidati più lontani
