@@ -1108,3 +1108,7 @@
   - Verificati: SEM Soluzioni d.o.o. (Sarajevo Centar, fuori cantone ma regione allargata vicina ~70-90km - coerente, verdetto storico positivo riconfermato, già verificata nel Cantone Zeničko-dobojski come prima azienda del progetto con offerta aspirazione-specifica)
   - Scartati: nessuno (unico candidato fornito)
   - Nessun candidato trovato dentro il cantone (atteso, cantone piccolo/rurale); unico risultato regionale ma a distanza ragionevole, diversamente dal pattern di distanza eccessiva visto nelle entry precedenti (744-745) per candidati più lontani
+- 2026-12-27 17:26 UTC | Bosnia Erzegovina | Bosansko-podrinjski Kanton | Componentistica / Ventilazione industriale | grezzi: 2 | verificati: 1 | scartati: 5 (incl. 4 già pre-scartati dal ricercatore per distanza/fuori target)
+  - Verificati: OC IMP Klima d.o.o. (Sarajevo, fuori cantone/regione allargata, con riserva - core business soluzioni complete HVAC, verdetto storico confermato)
+  - Scartati: HVAClab d.o.o. (nessuna fonte ufficiale conferma attività distributore B2B, probabile studio progettazione/consulenza), Airco B d.o.o./AirVent/Steelsoft/Alatnica Brčko (tutti scartati per distanza eccessiva o fuori BiH, già esclusi in fase di ricerca)
+  - Confermato pattern: zero candidati dentro il cantone per il 4° settore consecutivo
