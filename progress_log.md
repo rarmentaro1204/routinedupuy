@@ -1116,3 +1116,7 @@
   - Verificati: nessuno (0/3)
   - Scartati: ElektroEnergetik-Ex/EE_Ex (Banja Luka, conferma ATEX esplicita ma distanza ~188-220km da Goražde eccessiva per questo cantone, coerenza con scarto Bibus nell'entry 745), SOS Electronic (nessuna conferma ATEX/Ex esplicita in pagina BiH, sede fisica locale non confermata), Tipteh d.o.o. (sede solo Slovenia, nessuna presenza commerciale diretta confermata in BiH)
   - Confermato pattern: zero candidati idonei per il 5° settore consecutivo in questo cantone (nessuno dentro raggio regionale ~70-90km accettato finora)
+- 2026-12-27 19:26 UTC | Bosnia Erzegovina | Bosansko-podrinjski Kanton | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 4 | scartati: 0 (+ 5 scartati a monte dal ricercatore per distanza/non pertinenza)
+  - Verificati: Unior Tehna d.o.o./Proficentar.ba, Prox d.o.o., Centar Alata d.o.o., Proving d.o.o. (tutti Sarajevo/Istočno Sarajevo, fuori cantone ma regione allargata ~75-85km - verdetti storici positivi riconfermati)
+  - Scartati a monte: ALATI SN (Brčko, distanza eccessiva), Agrosdoo (Goražde, attività marginale non B2B), PIK Shop/thevuk997 (Foča, non B2B), ERGO Gradiška (distanza eccessiva), OKAC d.o.o. (Goražde, non pertinente merceologicamente)
+  - Miglior risultato finora per questo cantone (4 verificati su 6 settori processati); nessun candidato dentro il cantone stesso, confermando l'assenza strutturale di distributori locali
