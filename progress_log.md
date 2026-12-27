@@ -1034,3 +1034,8 @@
   - Verificati (2 fuori cantone, riserva regionale Sarajevo): Prox d.o.o. (riconfermato), Unior Tehna/Proficentar.ba (riconfermato)
   - Scartati: Glas-Komerc d.o.o. (Gradacac, assortimento edilizia/fai-da-te, nessuna macchina professionale per pulizia industriale - nota: era verificato positivo per Metalworking in altro cantone, qui fit diverso non regge), PC Prime/PIK SHOP (Tuzla, cliente finale/rivenditore elettrodomestici al dettaglio), AM-Pneumatik (Tuzla, specialista pneumatica/automazione SMC, nessuna offerta cleaning)
   - 1 verificato su 3 (33%) direttamente dentro il cantone esatto di Tuzlanski - primo risultato diretto trovato gia' al primo settore di questo nuovo cantone
+- 2026-12-27 01:00 UTC | Bosnia Erzegovina | Tuzlanski Kanton | Depolverazione / Trattamento aria | grezzi: 8 | verificati: 4 | scartati: 4
+  - Verificato (1 dentro il cantone, con riserva): AM-Pneumatik d.o.o. (Tuzla, distributore SMC, filtri/essiccatori aria compressa, ma non depolverazione industriale in senso stretto)
+  - Verificati (3 fuori cantone, riserva regionale): Airco B d.o.o. (riconfermato, Systemair), Ponjevic d.o.o. (riconfermato, Atlas Copco), Atlas Air d.o.o. (Sarajevo, nuovo, distributore Atlas Copco Compressor Technique Federazione BiH)
+  - Scartati: Remex d.o.o. (Tuzla, oggi concessionaria auto, filtri storici per macchine non per trattamento aria), Borplastika Eko d.o.o. (Tuzla, trattamento acque reflue non aria), Jasmin M (riconfermato scarto, solo Power Technique)
+  - 1 verificato su 4 (25%, con riserva) direttamente dentro il cantone esatto di Tuzlanski
