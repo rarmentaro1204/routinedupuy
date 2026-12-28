@@ -1158,3 +1158,7 @@
   - Verificati: Kamer Commerce d.o.o. (Sarajevo/Vogošća, fuori cantone ~130km - distributore multi-brand Kärcher/Nilfisk/Fimap/Delfin/Master, confermato via fetch diretto, candidato più solido), Unior Tehna/Proficentar.ba, Prox d.o.o., Centar Alata d.o.o. (tutti Sarajevo, verdetti storici positivi riconfermati)
   - Scartati: ERES d.o.o. (Ljubuški, nessun sito/contatto aziendale verificabile), Geo Spektar/Proalat.ba (Široki Brijeg, fuori target - utensili generici non cleaning specifico), Air Tools d.o.o. (distanza eccessiva da Tuzlanski Kanton), Secut Hygiene (distanza eccessiva da Banja Luka), ATACO d.o.o. Mostar (distributore FMCG, non pertinente)
   - Nessun candidato dentro il cantone nonostante città maggiore (Mostar); copertura interamente da Sarajevo regione allargata
+- 2026-12-28 05:26 UTC | Bosnia Erzegovina | Hercegovačko-neretvanski Kanton | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 1 | scartati: 3
+  - Verificati: SEM Soluzioni d.o.o. (Sarajevo, fuori cantone/regione allargata ~130km - verdetto storico positivo riconfermato)
+  - Scartati: Jasmin M d.o.o. (Sarajevo, distributore Atlas Copco Power Technique ma nessuna linea filtrazione/depolverazione, fuori target), Airco B d.o.o. (Banja Luka ~280km, HVAC generico + distanza eccessiva), Bibus d.o.o. (Bijeljina ~300+km, distanza eccessiva - la maggiore mai registrata nel progetto)
+  - Confermato pattern strutturale del settore: zero candidati dentro il cantone, coerente con il resto del progetto
