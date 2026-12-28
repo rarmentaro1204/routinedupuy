@@ -1221,3 +1221,7 @@
   - Verificati: SEM Soluzioni d.o.o. (Sarajevo-Centar, DENTRO cantone, verifica piena senza riserve)
   - Scartati: Unior Tehna/Proficentar.ba e Centar Alata d.o.o. (aspiratori generici, non depolverazione dedicata), OC IMP Klima d.o.o. (HVAC completo, non dust collection), Atlas Air d.o.o. e Ponjević d.o.o. (aria compressa/compressori, non depolverazione; Ponjević sede reale Banja Luka non Sarajevo), Neptun BH Team d.o.o. (retail generalista)
   - Pattern confermato: anche nella capitale, zero candidati aggiuntivi specializzati in depolverazione industriale oltre al già noto SEM Soluzioni
+- 2026-12-28 20:26 UTC | Bosnia Erzegovina | Kanton Sarajevo | Impiantistica aspirazione industriale | grezzi: 5 | verificati: 1 | scartati: 4
+  - Verificati: SEM Soluzioni d.o.o. (Sarajevo-Centar, DENTRO cantone, verifica piena senza riserve)
+  - Scartati: Airco B d.o.o. (HVAC/Systemair generico, non dust collection), OC IMP Klima d.o.o. (HVAC completo), Proficentar.ba (aspiratori generici da banco, non impianti centralizzati), Prox d.o.o. (attrezzature giardinaggio, fuori target)
+  - Nota: nemmeno la capitale, con economia molto più ampia, ha prodotto distributori aggiuntivi specializzati in questo settore di nicchia - conferma del pattern strutturale visto in tutta la Bosnia
