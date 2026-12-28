@@ -1199,3 +1199,7 @@
   - Verificati: Vokel d.o.o. (Posušje, DENTRO cantone - wholesaler storico dal 1989, 290 dipendenti/13 filiali BiH, categoria ventilazione confermata via fetch diretto - candidato forte e genuino)
   - Scartati: Servis Jelić d.o.o. (Široki Brijeg, refrigerazione/Daikin, fuori target), Alfatherm d.o.o. (Mostar, fuori cantone + HVAC residenziale), Šarmont (Ljubuški, partner Bosch solo HVAC residenziale), Tehnologija Hlađenja d.o.o. (Ljubuški, scarso riscontro + fuori target), Airco B d.o.o. (Banja Luka, distanza eccessiva, coerenza entry precedenti)
   - Ottimo risultato: primo distributore genuino e robusto trovato per questo settore specifico in questo cantone; confermato che "ROTEX" non è ricomparso in questa ricerca
+- 2026-12-28 15:26 UTC | Bosnia Erzegovina | Zapadnohercegovački Kanton | ATEX Equipment/Services | grezzi: 5 | verificati: 0 | scartati: 5
+  - Verificati: nessuno (0/5)
+  - Scartati: ElektroEnergetik-Ex (Banja Luka ~250-300km, conferma ATEX esplicita ma distanza eccessiva), Vokel d.o.o. (Posušje, già verificata positiva per Componentistica/Ventilazione ma nessuna conferma ATEX specifica), Chemo Commerce d.o.o. (nessuna conferma ATEX nonostante distributore Atlas Copco), PERO d.o.o. (Mostar, nessuna conferma ATEX), ELVO d.o.o. (Zenica, materiali elettrici generici)
+  - Confermato: "ROTEX" non è ricomparso in questa ricerca (terza verifica consecutiva senza il candidato sospetto)
