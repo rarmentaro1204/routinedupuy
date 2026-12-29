@@ -1242,3 +1242,7 @@
   - Scartati: AutoKinetic d.o.o. (fuori target categoria - ricambi auto/moto, non lavorazione metalli); Messer BH Gas d.o.o. (sede legale Petrovo/Republika Srpska, impianto Zenica - fuori cantone, distinta da Messer Tehnoplin)
   - Pre-filtrati dal ricercatore (non in tabella verifica): Teximp/HFO Teximp (confermato Zenica, non Sarajevo), Centar Alata e Ponjević (già esclusi), MMD Prom (Brčko), Rotometal Alati (Samobor/Croazia), Alat/Alternativa d.o.o. (produttori conto terzi, clienti finali), SEM Soluzioni (fuori perimetro settore)
   - *** MILESTONE: completato 7/7 settori Kanton Sarajevo *** Prossima area: Kanton 10, a partire da Cleaning
+- 2026-12-29 01:26 UTC | Bosnia Erzegovina | Kanton 10 | Cleaning | grezzi: 7 | verificati: 2 | scartati: 5
+  - Verificati (regione allargata, ~70km): Geo Spektar/Proalat.ba, Chemo Commerce d.o.o. (entrambi Siroki Brijeg, Zapadnohercegovacki Kanton) - nessun distributore locale trovato in Kanton 10 dopo ricerca approfondita (registri bloccati da 403)
+  - Scartati: Entel.ba (elettronica consumo, fuori target), 3M d.o.o. Livno (dati insufficienti), Colic d.o.o. (infissi PVC, fuori target), Tehnomaterijal d.o.o. (fuori BiH, Croazia), Kamer Commerce d.o.o. (Vogosca/Sarajevo ~230km, eccesso distanza rispetto a opzioni piu vicine)
+  - Nota: inizio nuova cantone Kanton 10 (Livanjski kanton, capitale Livno) - piccolo e rurale, confina con Zapadnohercegovacki Kanton e Croazia
