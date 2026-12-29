@@ -1315,3 +1315,7 @@
   - Verificato: MMD Prom d.o.o. (saldatura + abrasivi/taglio metalli)
   - Scartati: Alati SN (troppo generico/fai-da-te per metalworking specifico), DEAAM Shop/DM-Hebo (retail generalista, pertinenza insufficiente)
   - *** MILESTONE DOPPIA: completato 7/7 settori Distrikt Brcko E COMPLETATA L'INTERA BOSNIA ED ERZEGOVINA (tutti i cantoni della Federazione + Republika Srpska + Distrikt Brcko) *** Prossimo paese: Bulgaria, a partire da Blagoevgrad/Depolverazione
+- 2026-12-29 22:26 UTC | Bulgaria | Blagoevgrad | Depolverazione / Trattamento aria | grezzi: 9 | verificati: 6 | scartati: 3
+  - Verificati: Voinishki OOD, Deita EOOD, Kerkliin OOD (tutti partner Karcher con presenza Blagoevgrad, ma solo aspiratori portatili) + regione allargata Zefir Ltd (Sevlievo), Uniset Trading EOOD (Plovdiv), Felder Group Bulgaria (nazionale online) per impianti fissi depolverazione
+  - Scartati: Klima Vent Proekt EOOD (oggetto sociale generico, no HVAC industriale confermato), Earvent/Airvent Ltd (dati insufficienti), Prestige 95 DM (nessun riscontro verificabile oltre LinkedIn)
+  - *** INIZIO NUOVO PAESE: BULGARIA *** (dopo completamento intera Bosnia Erzegovina). Prima ricerca, nessun contesto storico. Nessuna azienda con impianti fissi di depolverazione ha sede propria confermata a Blagoevgrad - coperta solo da partner Karcher (aspiratori portatili) + riferimenti nazionali
