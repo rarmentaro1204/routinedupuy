@@ -1260,3 +1260,6 @@
   - Verificati: nessuno
   - Scartati: F.L.Wind d.o.o. (operatore eolico, no ATEX), Elektro Oprema d.o.o. e Industrooprema d.o.o. (errata geolocalizzazione, in realta Croazia), ElektroEnergetik-Ex (Banja Luka, eccesso distanza ~170-220km, coerente con scarti precedenti - non e prodotto di nicchia insostituibile come SEM Soluzioni)
   - Nota: conferma pattern strutturale gia osservato a Kanton Sarajevo - BiH strutturalmente priva di distribuzione ATEX locale diffusa, anche in capitale
+- 2026-12-29 06:26 UTC | Bosnia Erzegovina | Kanton 10 | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
+  - Verificati (regione allargata, ~70km): Geo Spektar/Proalat.ba, Chemo Commerce d.o.o. (entrambi Siroki Brijeg, Zapadnohercegovacki Kanton) - nessun distributore locale confermato in Kanton 10
+  - Scartati: 3M d.o.o. Livno (categoria merceologica non verificabile), TEHNOagm (macchine agricole, fuori target), Vokel d.o.o. (nessuna linea utensileria, core business idraulica/HVAC), Colic d.o.o. (infissi PVC), PPT d.o.o. (pellet/segati), LivnoCommerce j.d.o.o. (in realta Croazia), MMD Prom (Brcko, fuori zona)
