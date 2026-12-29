@@ -1305,3 +1305,6 @@
 - 2026-12-29 18:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Componentistica / Ventilazione industriale | grezzi: 5 | verificati: 2 | scartati: 6
   - Verificati: Alatnica Brcko (con riserva, coerente), Airco B/Aircob (regione allargata ~100-130km, unico distributore Systemair in BiH, nessuna alternativa piu vicina)
   - Scartati: Frigo Elektro Brcko (materiale elettrico, ventilazione marginale), MMD Prom (no fit ventilazione), Best Shop d.o.o. (retail generico), ITBox, PIK SHOP, DANPROMDOO, EMTelektro
+- 2026-12-29 19:26 UTC | Bosnia Erzegovina | Distrikt Brcko | ATEX Equipment/Services | grezzi: 4 | verificati: 1 | scartati: 3
+  - Verificato (regione allargata ~150-182km): ElektroEnergetik-Ex (Banja Luka) - unico distributore ATEX noto in BiH, incluso come riferimento nazionale (secondo caso ATEX positivo del progetto dopo Republika Srpska)
+  - Scartati: Grubin Export-Import d.o.o. (abbigliamento/DPI, no ATEX), Alatnica Brcko (ventilazione, no ATEX), DANPROM d.o.o. (cosmetica auto, no ATEX)
