@@ -1282,3 +1282,6 @@
   - Verificati: Airco B d.o.o./Aircob (Banja Luka, distributore ufficiale Systemair - PRIMO verificato solido in RS dopo due settori a zero), Elektro-Vukojevic s.p. (Banja Luka, ventilatori/filtri), Termo Klima d.o.o. (Laktasi, impianti HVAC, no contatti reperiti)
   - Scartati: MONTING BL d.o.o. (materiali edili, no fit categoria), Ponjevic d.o.o. (aria compressa), BIBUS doo (vacuum handling)
   - Nota: inversione di tendenza dopo due run consecutive a zero per aspirazione/depolverazione - il mercato RS HA player strutturati per ventilazione/HVAC generica (Airco B/Systemair confermato)
+- 2026-12-29 12:26 UTC | Bosnia Erzegovina | Republika Srpska | ATEX Equipment/Services | grezzi: 1 | verificati: 1 | scartati: 5
+  - Verificato: ElektroEnergetik-Ex/EE_Ex (Banja Luka) - PRIMO RISULTATO ATEX POSITIVO IN TUTTO IL PROGETTO, dopo decine di run a zero nella Federazione (incl. Kanton Sarajevo 13 candidati testati). Era sempre stato scartato per "fuori entita" quando il target era nella Federazione - ora che RS e' il target, confermato dentro target con fetch diretto sito + profilo OLX
+  - Scartati: Vukojevic Milorad s.p., AM-Elektrik, Elnos BL, PIMS Elektro Oprema (partner Schneider generici, no evidenza ATEX), SOS Electronic (nessuna sede locale RS)
