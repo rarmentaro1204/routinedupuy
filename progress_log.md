@@ -1249,3 +1249,6 @@
 - 2026-12-29 02:26 UTC | Bosnia Erzegovina | Kanton 10 | Depolverazione / Trattamento aria | grezzi: 2 | verificati: 1 | scartati: 1
   - Verificato (regione allargata eccezionale, ~230km): SEM Soluzioni d.o.o. (Sarajevo) - unica opzione nota nell'intero progetto per questo settore specifico (filtri aspirazione segatura); nessuna alternativa piu vicina trovata dopo 14+ query mirate in Kanton 10, Zapadnohercegovacki Kanton e Mostar - incluso con riserva esplicita sulla distanza, non essendoci ridondanza da evitare
   - Scartato: PPT d.o.o. (Tomislavgrad) - produttore pellet/segati, cliente finale non distributore
+- 2026-12-29 03:26 UTC | Bosnia Erzegovina | Kanton 10 | Impiantistica aspirazione industriale | grezzi: 4 | verificati: 1 | scartati: 3
+  - Verificato (regione allargata, ~230km, coerente con entry 780): SEM Soluzioni d.o.o. (Sarajevo) - unica opzione nota per questo settore in Kanton 10
+  - Scartati: Airco B d.o.o. (Banja Luka, >250km, HVAC non aspirazione), El Frigo d.o.o. (Trebinje, area servizio incompatibile), "Gold PIK" (dati insufficienti)
