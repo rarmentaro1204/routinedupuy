@@ -1274,3 +1274,7 @@
   - Verificati: nessuno
   - Scartati: Airco B/Aircob (HVAC civile/commerciale Systemair, no dust collection), Ponjevic d.o.o. (aria compressa/vuoto Atlas Copco, no depolverazione), Elektro-Vukojevic (ventilatori/filtri HVAC generici, no aspirazione polveri), BIBUS doo (filtrazione idraulica/processo, non polveri ambiente), ERGO e Bio-Maks (aspiratori hobbistici piccola taglia, non impiantistica industriale)
   - Nota: nessun distributore "puro" di impianti aspirazione segatura/polveri comparabile a SEM Soluzioni (Federazione, fuori target qui) trovato in RS
+- 2026-12-29 10:26 UTC | Bosnia Erzegovina | Republika Srpska | Impiantistica aspirazione industriale | grezzi: 6 | verificati: 0 | scartati: 6
+  - Verificati: nessuno
+  - Scartati: BIBUS doo (vacuum handling pneumatico, non captazione polveri), Air Balance Services (agenzia USA testing HVAC, nessuna sede reale RS), Alatnica Brcko (HoReCa, fuori RS), Elektro-Vukojevic e Airco B/Aircob (HVAC civile generico, gia scartati in run precedente), nessun distributore Nederman/Donaldson/Camfil confermato in RS
+  - Nota: secondo risultato zero consecutivo per settori aspirazione/depolverazione in Republika Srpska - mercato RS sembra privo di player B2B dedicati per questa nicchia, coperto solo da HVAC civile generico
