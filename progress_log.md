@@ -1278,3 +1278,7 @@
   - Verificati: nessuno
   - Scartati: BIBUS doo (vacuum handling pneumatico, non captazione polveri), Air Balance Services (agenzia USA testing HVAC, nessuna sede reale RS), Alatnica Brcko (HoReCa, fuori RS), Elektro-Vukojevic e Airco B/Aircob (HVAC civile generico, gia scartati in run precedente), nessun distributore Nederman/Donaldson/Camfil confermato in RS
   - Nota: secondo risultato zero consecutivo per settori aspirazione/depolverazione in Republika Srpska - mercato RS sembra privo di player B2B dedicati per questa nicchia, coperto solo da HVAC civile generico
+- 2026-12-29 11:26 UTC | Bosnia Erzegovina | Republika Srpska | Componentistica / Ventilazione industriale | grezzi: 6 | verificati: 3 | scartati: 3
+  - Verificati: Airco B d.o.o./Aircob (Banja Luka, distributore ufficiale Systemair - PRIMO verificato solido in RS dopo due settori a zero), Elektro-Vukojevic s.p. (Banja Luka, ventilatori/filtri), Termo Klima d.o.o. (Laktasi, impianti HVAC, no contatti reperiti)
+  - Scartati: MONTING BL d.o.o. (materiali edili, no fit categoria), Ponjevic d.o.o. (aria compressa), BIBUS doo (vacuum handling)
+  - Nota: inversione di tendenza dopo due run consecutive a zero per aspirazione/depolverazione - il mercato RS HA player strutturati per ventilazione/HVAC generica (Airco B/Systemair confermato)
