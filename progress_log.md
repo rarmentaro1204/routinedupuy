@@ -1263,3 +1263,6 @@
 - 2026-12-29 06:26 UTC | Bosnia Erzegovina | Kanton 10 | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
   - Verificati (regione allargata, ~70km): Geo Spektar/Proalat.ba, Chemo Commerce d.o.o. (entrambi Siroki Brijeg, Zapadnohercegovacki Kanton) - nessun distributore locale confermato in Kanton 10
   - Scartati: 3M d.o.o. Livno (categoria merceologica non verificabile), TEHNOagm (macchine agricole, fuori target), Vokel d.o.o. (nessuna linea utensileria, core business idraulica/HVAC), Colic d.o.o. (infissi PVC), PPT d.o.o. (pellet/segati), LivnoCommerce j.d.o.o. (in realta Croazia), MMD Prom (Brcko, fuori zona)
+- 2026-12-29 07:26 UTC | Bosnia Erzegovina | Kanton 10 | Metalworking / Lavorazioni Metalliche | grezzi: 2 | verificati: 2 | scartati: 0
+  - Verificati (regione allargata, ~70km, coerenti con entry 784): Geo Spektar/Proalat.ba, Chemo Commerce d.o.o. (entrambi Siroki Brijeg) - nessun nuovo distributore locale trovato a Livno/Tomislavgrad
+  - *** MILESTONE: completato 7/7 settori Kanton 10 (Livanjski kanton) *** Cantone piccolo/rurale: coperto quasi interamente da regione allargata (Zapadnohercegovacki Kanton, Siroki Brijeg ~70km) salvo 2 distributori genuinamente in-cantone a Tomislavgrad (BOSSGAS-PLIN, MAM-TERM, settore Componentistica/Ventilazione). Prossima area: Republika Srpska, a partire da Cleaning
