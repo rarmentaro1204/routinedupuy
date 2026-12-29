@@ -1311,3 +1311,7 @@
 - 2026-12-29 20:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 3 | scartati: 1
   - Verificati: MMD Prom d.o.o. (bulloneria/abrasivi/saldatura/utensili manuali), Alati SN (utensili batteria/elettrici/officina), DEAAM Shop/DM-Hebo d.o.o. (con riserva - rivenditore generalista, utensili categoria secondaria)
   - Scartato: Grubin Export-Import d.o.o. (minerario/metalli e DPI, no fit utensileria)
+- 2026-12-29 21:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Metalworking / Lavorazioni Metalliche | grezzi: 3 | verificati: 1 | scartati: 2
+  - Verificato: MMD Prom d.o.o. (saldatura + abrasivi/taglio metalli)
+  - Scartati: Alati SN (troppo generico/fai-da-te per metalworking specifico), DEAAM Shop/DM-Hebo (retail generalista, pertinenza insufficiente)
+  - *** MILESTONE DOPPIA: completato 7/7 settori Distrikt Brcko E COMPLETATA L'INTERA BOSNIA ED ERZEGOVINA (tutti i cantoni della Federazione + Republika Srpska + Distrikt Brcko) *** Prossimo paese: Bulgaria, a partire da Blagoevgrad/Depolverazione
