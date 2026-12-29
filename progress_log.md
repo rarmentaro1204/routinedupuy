@@ -1256,3 +1256,7 @@
   - Verificati: BOSSGAS-PLIN d.o.o. e MAM-TERM d.o.o. (PRIMI FIND IN-CANTONE a Tomislavgrad, dopo 2 run precedenti senza copertura locale!) + regione allargata Vokel d.o.o., VAS DOM, Servis Jelic d.o.o., Tehnologija Hladjenja/ColdMaster (Zapadnohercegovacki Kanton, ~70-95km)
   - Scartati: PLINOSERVIS KELAVA, SARMONT, ALFATHERM (solo centri assistenza Bosch, non rivenditori), Termmos d.o.o. (profilo retail non verificabile come distributore)
   - Nota: primo risultato positivo in-cantone per Kanton 10 dopo due run (Depolverazione, Impiantistica aspirazione) completamente vuote di copertura locale
+- 2026-12-29 05:26 UTC | Bosnia Erzegovina | Kanton 10 | ATEX Equipment/Services | grezzi: 4 | verificati: 0 | scartati: 4
+  - Verificati: nessuno
+  - Scartati: F.L.Wind d.o.o. (operatore eolico, no ATEX), Elektro Oprema d.o.o. e Industrooprema d.o.o. (errata geolocalizzazione, in realta Croazia), ElektroEnergetik-Ex (Banja Luka, eccesso distanza ~170-220km, coerente con scarti precedenti - non e prodotto di nicchia insostituibile come SEM Soluzioni)
+  - Nota: conferma pattern strutturale gia osservato a Kanton Sarajevo - BiH strutturalmente priva di distribuzione ATEX locale diffusa, anche in capitale
