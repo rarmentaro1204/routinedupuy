@@ -1302,3 +1302,6 @@
 - 2026-12-29 17:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Impiantistica aspirazione industriale | grezzi: 2 | verificati: 1 | scartati: 1
   - Verificato (con riserva, coerente con entry 794): Alatnica Brcko - impianti aspirazione polveri/trucioli officine
   - Scartato: EMTelektro inzenjering d.o.o. (automazione/pompe, no fit)
+- 2026-12-29 18:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Componentistica / Ventilazione industriale | grezzi: 5 | verificati: 2 | scartati: 6
+  - Verificati: Alatnica Brcko (con riserva, coerente), Airco B/Aircob (regione allargata ~100-130km, unico distributore Systemair in BiH, nessuna alternativa piu vicina)
+  - Scartati: Frigo Elektro Brcko (materiale elettrico, ventilazione marginale), MMD Prom (no fit ventilazione), Best Shop d.o.o. (retail generico), ITBox, PIK SHOP, DANPROMDOO, EMTelektro
