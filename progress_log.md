@@ -1299,3 +1299,6 @@
 - 2026-12-29 16:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Depolverazione / Trattamento aria | grezzi: 2 | verificati: 1 | scartati: 1
   - Verificato (con riserva, dati anagrafici incompleti): Alatnica Brcko - aspirazione polveri/trucioli officine, confermato via annuncio OLX pubblico
   - Scartato: EMTelektro inzenjering d.o.o. (automazione/pompe, no fit categoria depolverazione)
+- 2026-12-29 17:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Impiantistica aspirazione industriale | grezzi: 2 | verificati: 1 | scartati: 1
+  - Verificato (con riserva, coerente con entry 794): Alatnica Brcko - impianti aspirazione polveri/trucioli officine
+  - Scartato: EMTelektro inzenjering d.o.o. (automazione/pompe, no fit)
