@@ -1246,3 +1246,6 @@
   - Verificati (regione allargata, ~70km): Geo Spektar/Proalat.ba, Chemo Commerce d.o.o. (entrambi Siroki Brijeg, Zapadnohercegovacki Kanton) - nessun distributore locale trovato in Kanton 10 dopo ricerca approfondita (registri bloccati da 403)
   - Scartati: Entel.ba (elettronica consumo, fuori target), 3M d.o.o. Livno (dati insufficienti), Colic d.o.o. (infissi PVC, fuori target), Tehnomaterijal d.o.o. (fuori BiH, Croazia), Kamer Commerce d.o.o. (Vogosca/Sarajevo ~230km, eccesso distanza rispetto a opzioni piu vicine)
   - Nota: inizio nuova cantone Kanton 10 (Livanjski kanton, capitale Livno) - piccolo e rurale, confina con Zapadnohercegovacki Kanton e Croazia
+- 2026-12-29 02:26 UTC | Bosnia Erzegovina | Kanton 10 | Depolverazione / Trattamento aria | grezzi: 2 | verificati: 1 | scartati: 1
+  - Verificato (regione allargata eccezionale, ~230km): SEM Soluzioni d.o.o. (Sarajevo) - unica opzione nota nell'intero progetto per questo settore specifico (filtri aspirazione segatura); nessuna alternativa piu vicina trovata dopo 14+ query mirate in Kanton 10, Zapadnohercegovacki Kanton e Mostar - incluso con riserva esplicita sulla distanza, non essendoci ridondanza da evitare
+  - Scartato: PPT d.o.o. (Tomislavgrad) - produttore pellet/segati, cliente finale non distributore
