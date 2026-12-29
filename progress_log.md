@@ -1292,3 +1292,7 @@
   - Verificati: Kompanija Milojevic GILJE-GAS (Bijeljina, gas saldatura dal 1996), Centar Alata d.o.o. (Istocno Sarajevo), ERGO (Gradiska, Telwin/Lincoln Electric/Fronius), Ponjevic d.o.o. (Banja Luka, Atlas Copco)
   - Scartati: MMD Prom d.o.o. (Brcko District, fuori RS), masineialati.ba (localizzazione non verificabile), ManoCNC d.o.o. (laser hobbistico legno/acrilico, non metalli industriali)
   - *** MILESTONE: completato 7/7 settori Republika Srpska *** Area molto grande con pattern misto: zero risultati per aspirazione/depolverazione (2 settori), ma buona copertura per ventilazione/ATEX/utensilerie/metalworking (4 settori), inclusa la risoluzione del PRIMO caso ATEX positivo del progetto (ElektroEnergetik-Ex) e del cambio status di Centar Alata (ora confermato dentro target). Prossima area: Distrikt Brcko
+- 2026-12-29 15:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Cleaning | grezzi: 3 | verificati: 0 | scartati: 3
+  - Verificati: nessuno
+  - Scartati: MMD Prom d.o.o. (ferramenta/utensileria/saldatura, no cleaning), Alati SN (utensileria/giardinaggio, no cleaning), Alatnica Brcko (ventilazione/aspirazione cucine, no cleaning)
+  - Nota: inizio nuova area Distrikt Brcko (terza entita BiH, piccola e autonoma). MMD Prom e Alatnica Brcko ora dentro target (prima scartati per "fuori entita" in run RS), ma non pertinenti a questo settore specifico. Nessun rivenditore Karcher/Nilfisk/Fimap/Comac/Lavor/IPC locale confermato
