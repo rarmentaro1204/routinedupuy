@@ -1252,3 +1252,7 @@
 - 2026-12-29 03:26 UTC | Bosnia Erzegovina | Kanton 10 | Impiantistica aspirazione industriale | grezzi: 4 | verificati: 1 | scartati: 3
   - Verificato (regione allargata, ~230km, coerente con entry 780): SEM Soluzioni d.o.o. (Sarajevo) - unica opzione nota per questo settore in Kanton 10
   - Scartati: Airco B d.o.o. (Banja Luka, >250km, HVAC non aspirazione), El Frigo d.o.o. (Trebinje, area servizio incompatibile), "Gold PIK" (dati insufficienti)
+- 2026-12-29 04:26 UTC | Bosnia Erzegovina | Kanton 10 | Componentistica / Ventilazione industriale | grezzi: 10 | verificati: 6 | scartati: 4
+  - Verificati: BOSSGAS-PLIN d.o.o. e MAM-TERM d.o.o. (PRIMI FIND IN-CANTONE a Tomislavgrad, dopo 2 run precedenti senza copertura locale!) + regione allargata Vokel d.o.o., VAS DOM, Servis Jelic d.o.o., Tehnologija Hladjenja/ColdMaster (Zapadnohercegovacki Kanton, ~70-95km)
+  - Scartati: PLINOSERVIS KELAVA, SARMONT, ALFATHERM (solo centri assistenza Bosch, non rivenditori), Termmos d.o.o. (profilo retail non verificabile come distributore)
+  - Nota: primo risultato positivo in-cantone per Kanton 10 dopo due run (Depolverazione, Impiantistica aspirazione) completamente vuote di copertura locale
