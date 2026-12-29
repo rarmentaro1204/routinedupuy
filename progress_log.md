@@ -1296,3 +1296,6 @@
   - Verificati: nessuno
   - Scartati: MMD Prom d.o.o. (ferramenta/utensileria/saldatura, no cleaning), Alati SN (utensileria/giardinaggio, no cleaning), Alatnica Brcko (ventilazione/aspirazione cucine, no cleaning)
   - Nota: inizio nuova area Distrikt Brcko (terza entita BiH, piccola e autonoma). MMD Prom e Alatnica Brcko ora dentro target (prima scartati per "fuori entita" in run RS), ma non pertinenti a questo settore specifico. Nessun rivenditore Karcher/Nilfisk/Fimap/Comac/Lavor/IPC locale confermato
+- 2026-12-29 16:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Depolverazione / Trattamento aria | grezzi: 2 | verificati: 1 | scartati: 1
+  - Verificato (con riserva, dati anagrafici incompleti): Alatnica Brcko - aspirazione polveri/trucioli officine, confermato via annuncio OLX pubblico
+  - Scartato: EMTelektro inzenjering d.o.o. (automazione/pompe, no fit categoria depolverazione)
