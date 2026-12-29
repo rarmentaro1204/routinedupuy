@@ -1308,3 +1308,6 @@
 - 2026-12-29 19:26 UTC | Bosnia Erzegovina | Distrikt Brcko | ATEX Equipment/Services | grezzi: 4 | verificati: 1 | scartati: 3
   - Verificato (regione allargata ~150-182km): ElektroEnergetik-Ex (Banja Luka) - unico distributore ATEX noto in BiH, incluso come riferimento nazionale (secondo caso ATEX positivo del progetto dopo Republika Srpska)
   - Scartati: Grubin Export-Import d.o.o. (abbigliamento/DPI, no ATEX), Alatnica Brcko (ventilazione, no ATEX), DANPROM d.o.o. (cosmetica auto, no ATEX)
+- 2026-12-29 20:26 UTC | Bosnia Erzegovina | Distrikt Brcko | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 3 | scartati: 1
+  - Verificati: MMD Prom d.o.o. (bulloneria/abrasivi/saldatura/utensili manuali), Alati SN (utensili batteria/elettrici/officina), DEAAM Shop/DM-Hebo d.o.o. (con riserva - rivenditore generalista, utensili categoria secondaria)
+  - Scartato: Grubin Export-Import d.o.o. (minerario/metalli e DPI, no fit utensileria)
