@@ -1386,3 +1386,6 @@
   - Verificato (regione allargata, provincia confinante): Kammarton Bulgaria filiale Blagoevgrad
   - Scartati: Prestige 95 DM OOD (localizzazione non verificabile), Kostadin i Kalin-Klima OOD e Komfort Klima ET (HVAC generico, fuori target), ESMA METAL EOOD e MEGAMETAL EOOD (carpenteria metallica, clienti finali)
   - Nota: inizio nuova provincia Kyustendil
+- 2026-12-30 17:26 UTC | Bulgaria | Kyustendil | Utensilerie e Macchine Utensili | grezzi: 6 | verificati: 1 | scartati: 5
+  - Verificato (con riserva): Avtokomers 93 OOD/AC-93 (Dupnitsa + filiale Kyustendil) - distributore ricambi auto con reparto utensileria officina KS Tools/HAZET
+  - Scartati: EM-POLI LTD, MEGAMETAL EOOD (produttori, clienti finali), Metalstroy Stoyanov i Georgiev OOD (fuori provincia), Eltrade Building Komers EOOD (demolizioni, fuori target), Eltron OOD (fuori provincia)
