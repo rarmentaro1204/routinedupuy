@@ -1330,3 +1330,6 @@
   - Verificati: Karcher Center Burgas (canale diretto produttore, non partner indipendente - aspiratori industriali), Uniset Trading EOOD (regione allargata Plovdiv - sistemi aspirazione/depolverazione)
   - Scartati: Damvent (HVAC comfort, no dust collection), Prestige 95 DM OOD (localizzazione non confermata), Profi Clima (installatore/manutentore, no distributore), "Burgas" AD (inattiva), Toplotehnika-Burgas OOD (pertinenza non confermata)
   - Nota: inizio nuova provincia Burgas (porto/industria pesante Mar Nero); nessun distributore locale indipendente di impianti fissi depolverazione trovato nonostante industria pesante locale (raffineria/cantieristica) - probabile approvvigionamento diretto via EPC/produttori internazionali
+- 2026-12-30 02:26 UTC | Bulgaria | Burgas | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 3 | scartati: 2
+  - Verificati: PAM EOOD (ferramenta industriale/elettroutensili, alta pertinenza), Masterhaus Burgas e Masterhaus Aytos (con riserva - catena retail fai-da-te)
+  - Scartati: Tilikum (distributore STIHL giardinaggio, fuori settore utensileria), Industrial Import-Export Savov EOOD (nessun riscontro verificabile)
