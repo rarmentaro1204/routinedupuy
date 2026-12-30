@@ -1353,3 +1353,6 @@
   - Verificato: Zefir EOOD (Sevlievo) - PRIMO caso in cui questa azienda e' in-provincia (precedentemente era solo riferimento nazionale a distanza per Blagoevgrad/Burgas)
   - Scartati: Ventilatsia i Klimatizatsia OOD, DAS Engineering Ltd (entrambi HVAC generico, no pertinenza esplicita depolverazione industriale)
   - Nota: inizio nuova provincia Gabrovo (storico centro industriale/meccanico "Manchester bulgara")
+- 2026-12-30 08:26 UTC | Bulgaria | Gabrovo | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
+  - Verificati: Instrument Komers EOOD (utensili taglio metallo, confermato via documento gara pubblica), Moni Gabrovo OOD (stesso indirizzo di Instrument Komers - da verificare collegamento, solo dati registro)
+  - Scartati: Instrument EOOD (produttore, cliente finale), Gabolt OOD (dati insufficienti), Technomat-Stefan Mihaylov ET e Eldorod-Evgeni Dobrev ET (oggetto sociale generico), 1001stoki.bg (retail/consumer)
