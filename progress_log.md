@@ -1326,3 +1326,7 @@
   - Verificato: Voinishki OOD (saldatura/plasma/abrasivi, oltre a utensileria gia confermata)
   - Scartati: TOP-TOOLS LTD (no evidenza specifica settore), Metal-Express OOD (ferramenta edile, confermato scarto), Balkanmetal OOD (dati insufficienti)
   - *** MILESTONE: completato ciclo 3/3 settori Blagoevgrad *** Prossima area: Burgas, a partire da Depolverazione
+- 2026-12-30 01:26 UTC | Bulgaria | Burgas | Depolverazione / Trattamento aria | grezzi: 8 | verificati: 2 | scartati: 5
+  - Verificati: Karcher Center Burgas (canale diretto produttore, non partner indipendente - aspiratori industriali), Uniset Trading EOOD (regione allargata Plovdiv - sistemi aspirazione/depolverazione)
+  - Scartati: Damvent (HVAC comfort, no dust collection), Prestige 95 DM OOD (localizzazione non confermata), Profi Clima (installatore/manutentore, no distributore), "Burgas" AD (inattiva), Toplotehnika-Burgas OOD (pertinenza non confermata)
+  - Nota: inizio nuova provincia Burgas (porto/industria pesante Mar Nero); nessun distributore locale indipendente di impianti fissi depolverazione trovato nonostante industria pesante locale (raffineria/cantieristica) - probabile approvvigionamento diretto via EPC/produttori internazionali
