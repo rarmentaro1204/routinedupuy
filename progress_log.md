@@ -1322,3 +1322,7 @@
 - 2026-12-29 23:26 UTC | Bulgaria | Blagoevgrad | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
   - Verificati: Voinishki OOD (Blagoevgrad, utensili/elettroutensili professionali), TOP-TOOLS LTD (Petrich, ferro/utensili/macchine - esistenza confermata, nessun contatto reperibile)
   - Scartati: Metal-Express OOD (ferramenta edile NACE 4674, no utensileria), GD Bizhuta EOOD (oggetto sociale generico/gioielleria), Zhelyazkov GR EOOD (dati insufficienti), Hariz-Geya ET (piccolo negozio retail ferramenta/vernici), Mr.Bricolage Blagoevgrad (grande catena DIY retail/consumer, non B2B target)
+- 2026-12-30 00:26 UTC | Bulgaria | Blagoevgrad | Metalworking / Lavorazioni Metalliche | grezzi: 4 | verificati: 1 | scartati: 3
+  - Verificato: Voinishki OOD (saldatura/plasma/abrasivi, oltre a utensileria gia confermata)
+  - Scartati: TOP-TOOLS LTD (no evidenza specifica settore), Metal-Express OOD (ferramenta edile, confermato scarto), Balkanmetal OOD (dati insufficienti)
+  - *** MILESTONE: completato ciclo 3/3 settori Blagoevgrad *** Prossima area: Burgas, a partire da Depolverazione
