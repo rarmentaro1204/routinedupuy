@@ -1375,3 +1375,6 @@
   - Verificati (regione allargata, nessun distributore locale trovato): Kammarton Bulgaria filiali Smolyan e Haskovo (province confinanti), Zefir Ltd (Sevlievo, ~250km, principale player nazionale del settore)
   - Scartati: TOPLO/Valentin Gogev ET (HVAC residenziale, fuori target), Termoteh (nessun riscontro verificabile)
   - Nota: inizio nuova provincia Kardzhali (storico centro minerario/metallurgico, ex Gorubso) - nessun distributore locale nonostante tradizione industriale
+- 2026-12-30 14:26 UTC | Bulgaria | Kardzhali | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
+  - Verificati (regione allargata, coerente con entry 815): Kammarton Bulgaria filiali Smolyan e Haskovo (province confinanti)
+  - Scartati: ELSIT 58, Elektro-Zenit, Holsale end Riteyl EOOD (deregistrata IVA), Top Mood OOD, K-Kolyu Genchev ET (tutti oggetto sociale generico/non pertinente)
