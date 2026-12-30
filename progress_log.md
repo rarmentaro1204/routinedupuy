@@ -1398,3 +1398,6 @@
   - Verificato: Zefir EOOD (Sevlievo, regione allargata ~30-35km) - leader nazionale depolverazione/aspirazione
   - Scartati: Termklima EOOD (HVAC civile, fuori target), Unisett Trading EOOD (fuori provincia), Prestige 95 DM OOD (sede non confermabile), Kärcher Bulgaria (nessuna sede propria)
   - Nuova provincia bulgara: Lovech (1/3 settori)
+- 2026-12-30 20:26 UTC | Bulgaria | Lovech | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 7
+  - Verificato: Kammarton Bulgaria filiale Troyan (IN PROVINCIA) - catalogo conferma utensileria manuale/elettrica/pneumatica
+  - Scartati: ARMA MAB OOD (nessun riscontro registro, pertinenza dubbia), IV-KOMERS OOD (esistenza confermata ma nessun contatto verificabile, attivita' generica ferramenta edile), BAHOV EOOD (retail), M.I P. Petkov-Lovech (oggetto generico), Teximp SA/Instrument Komers (fuori provincia), Mr.Bricolage/Praktiker/Masterhaus (nessuna sede locale, retail B2C)
