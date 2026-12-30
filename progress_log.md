@@ -1382,3 +1382,7 @@
   - Verificati (regione allargata, coerente con entry 815-816): Kammarton Bulgaria filiali Smolyan e Haskovo
   - Scartati: ERHIM-MET EOOD (rottami metallici), METAL-D EOOD (produttore ricambi, cliente finale), Nadezhda-94 OOD (produttore infissi, cliente finale), Inplast LTD (plastica/PVC, fuori settore), Gorubso-Kardzhali AD (azienda mineraria attiva, cliente finale)
   - *** MILESTONE: completato ciclo 3/3 settori Kardzhali - ZERO distributori con sede propria trovati in tutti e 3 i settori *** Copertura assicurata interamente da regione allargata (Kammarton Smolyan/Haskovo). Prossima area: Kyustendil, a partire da Depolverazione
+- 2026-12-30 16:26 UTC | Bulgaria | Kyustendil | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 1 | scartati: 4
+  - Verificato (regione allargata, provincia confinante): Kammarton Bulgaria filiale Blagoevgrad
+  - Scartati: Prestige 95 DM OOD (localizzazione non verificabile), Kostadin i Kalin-Klima OOD e Komfort Klima ET (HVAC generico, fuori target), ESMA METAL EOOD e MEGAMETAL EOOD (carpenteria metallica, clienti finali)
+  - Nota: inizio nuova provincia Kyustendil
