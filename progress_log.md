@@ -1393,3 +1393,8 @@
   - Nessun verificato: Avtokomers 93/AC-93 scartato per QUESTO settore (reparto utensili è per autofficina, non lavorazioni metalliche industriali - resta valido solo per Utensilerie generico, entry 819)
   - Scartati: EM-POLI EOOD, NESTANDART OOD, EKOFORSIS-METALNI KONSTRUKTSII EOOD (clienti finali, produttori strutture metalliche)
   - MILESTONE: completato 3/3 settori Kyustendil (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-30 19:26 UTC | Bulgaria | Lovech | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 2 | scartati: 3
+  - Verificato con riserva: Kammarton Bulgaria filiale Troyan (IN PROVINCIA) - linea aspirazione fumi saldatura confermata
+  - Verificato: Zefir EOOD (Sevlievo, regione allargata ~30-35km) - leader nazionale depolverazione/aspirazione
+  - Scartati: Termklima EOOD (HVAC civile, fuori target), Unisett Trading EOOD (fuori provincia), Prestige 95 DM OOD (sede non confermabile), Kärcher Bulgaria (nessuna sede propria)
+  - Nuova provincia bulgara: Lovech (1/3 settori)
