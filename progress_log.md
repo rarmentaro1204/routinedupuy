@@ -1409,3 +1409,6 @@
   - Verificato: Kammarton Bulgaria filiale Vratsa (regione allargata, nessuna filiale diretta a Montana/Lom)
   - Scartati: ZAI JSC (solo abrasivi, no depolverazione), Sofi-Klima/Montana Term/Montana-Inzhenering/Global Klima (oggetti sociali generici o fuori target, nessun contatto verificabile), Uniset Trading EOOD (Plovdiv, eccesso di distanza)
   - Nuova provincia bulgara: Montana (1/3 settori)
+- 2026-12-30 23:26 UTC | Bulgaria | Montana | Utensilerie e Macchine Utensili | grezzi: 8 | verificati: 1 | scartati: 7
+  - Verificato: Kammarton Bulgaria filiale Vratsa (regione allargata, coerente con Depolverazione entry 824)
+  - Scartati: MONTFOOD/MONTGRUP/STILKOMPLEKT EOOD (nessun contatto verificabile o fuori target), MONTANA-INZHENERING OOD (in liquidazione), Makita/Euromaster-Raider/Würth Bulgaria (solo sede Sofia, nessuna copertura locale), ZAI JSC (produttore, non distributore), altri gia' scartati (Agrotehnika/Agrotron/Palemontech/Praktiker-MrBricolage)
