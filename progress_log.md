@@ -1341,3 +1341,7 @@
   - Verificati: nessuno
   - Scartati: Klimaton EOOD (HVAC civile generico, no aspirazione industriale), Dimleff OOD (ufficio operativo in realta a Varna, fuori target settore), Klimati OOD (oggetto sociale generico non pertinente), Zefir Ltd/Uniset Trading/Karclean-Kerkliin (nessuna sede locale Dobrich, solo copertura nazionale dichiarata - non qualificabili come distributori locali), Toplotehnika/Hidronika (cancellate registro), Elica Processing (Silistra, fuori provincia)
   - Nota: inizio nuova provincia Dobrich (area agricola - granaio di Bulgaria), nessun distributore locale B2B trovato per questo settore
+- 2026-12-30 05:26 UTC | Bulgaria | Dobrich | Utensilerie e Macchine Utensili | grezzi: 6 | verificati: 0 | scartati: 6
+  - Verificati: nessuno
+  - Scartati: SS&E International AD (oggetto sociale generico/non pertinente), Gospodinovi Stroymarket OOD (materiali edili/sanitari, no utensileria), Stroymarket EOOD (materiali edili generico), Stoykomplekt Kavarna EOOD (impresa costruzioni, cliente finale edile), Agrokontakt-Georgievi EOOD (azienda agricola, cliente finale), Kambera EOOD (dati insufficienti)
+  - Nota: secondo settore consecutivo a zero per Dobrich (dopo Depolverazione) - area a profilo agricolo/edile senza distributori B2B di utensileria industriale identificabili online
