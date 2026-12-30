@@ -1360,3 +1360,7 @@
   - Verificati: Instrument Komers EOOD, Kammarton Bulgaria-filiale Gabrovo (distributore nazionale saldatura ESAB/utensili/abrasivi, confermato fetch diretto), Moni Gabrovo OOD (stesso stabile Instrument Komers, no contatti)
   - Scartati: IMM-Instrument OOD, Tools Trade EOOD (entrambi nessun riscontro verificabile/societa' poco attiva)
   - *** MILESTONE: completato ciclo 3/3 settori Gabrovo *** Provincia con buona copertura grazie a tradizione storica metalmeccanica, inclusa scoperta del distributore nazionale Kammarton Bulgaria (16 filiali in Bulgaria). Prossima area: Haskovo, a partire da Depolverazione
+- 2026-12-30 10:26 UTC | Bulgaria | Haskovo | Depolverazione / Trattamento aria | grezzi: 7 | verificati: 0 | scartati: 7
+  - Verificati: nessuno
+  - Scartati: Kammarton Bulgaria "filiale Haskovo" (NOTA QUALITA': il ricercatore aveva riportato un indirizzo/telefono per una presunta filiale Haskovo, ma la verifica con fetch diretto sul sito ufficiale NON ha confermato alcuna filiale a Haskovo - solo Sofia/Burgas/Varna/Stara Zagora; inoltre fit di categoria solo marginale - catch anti-hallucination corretto), EGE HVAC Engineering EOOD (azienda troppo recente, 2 mesi, nessun riscontro operativo), Karcher Professional/Rodina-Haskovo/Skay Mont/Uniset Trading/Prestige 95 DM (fuori target/cliente finale/fuori provincia)
+  - Nota: inizio nuova provincia Haskovo (include polo chimico-industriale Dimitrovgrad - Neochim/Himko); nessun distributore locale trovato nonostante industria pesante locale
