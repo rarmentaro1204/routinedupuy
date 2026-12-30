@@ -1364,3 +1364,6 @@
   - Verificati: nessuno
   - Scartati: Kammarton Bulgaria "filiale Haskovo" (NOTA QUALITA': il ricercatore aveva riportato un indirizzo/telefono per una presunta filiale Haskovo, ma la verifica con fetch diretto sul sito ufficiale NON ha confermato alcuna filiale a Haskovo - solo Sofia/Burgas/Varna/Stara Zagora; inoltre fit di categoria solo marginale - catch anti-hallucination corretto), EGE HVAC Engineering EOOD (azienda troppo recente, 2 mesi, nessun riscontro operativo), Karcher Professional/Rodina-Haskovo/Skay Mont/Uniset Trading/Prestige 95 DM (fuori target/cliente finale/fuori provincia)
   - Nota: inizio nuova provincia Haskovo (include polo chimico-industriale Dimitrovgrad - Neochim/Himko); nessun distributore locale trovato nonostante industria pesante locale
+- 2026-12-30 11:26 UTC | Bulgaria | Haskovo | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 2 | scartati: 2
+  - Verificati: Nedev EOOD (con riserva, fit marginale - core ferramenta/edilizia), Mr.Bricolage Haskovo (con riserva, 13esimo punto vendita Bulgaria confermato, no contatti locali)
+  - Scartati: "Welding Beast" (dati insufficienti, solo profilo alo.bg), "Citymol" (identita' non verificabile, incoerenza tra fonte e nome)
