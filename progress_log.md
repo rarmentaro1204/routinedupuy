@@ -1349,3 +1349,7 @@
   - Verificati: nessuno
   - Scartati: Metalpro 81 EOOD (Sofia), Arma MAB OOD (Lovech), Air Liquide/IB Trans (Stara Zagora) - tutti fuori provincia; TOMAR OOD (Dobrich, ma officina lavorazione metalli - cliente finale, non distributore)
   - *** MILESTONE: completato ciclo 3/3 settori Dobrich - CICLO INTERO A ZERO (0 verificati su tutti e 3 i settori: Depolverazione, Utensilerie, Metalworking) *** Provincia a profilo agricolo con tessuto industriale B2B assente/non indicizzato online. Prossima area: Gabrovo, a partire da Depolverazione
+- 2026-12-30 07:26 UTC | Bulgaria | Gabrovo | Depolverazione / Trattamento aria | grezzi: 3 | verificati: 1 | scartati: 2
+  - Verificato: Zefir EOOD (Sevlievo) - PRIMO caso in cui questa azienda e' in-provincia (precedentemente era solo riferimento nazionale a distanza per Blagoevgrad/Burgas)
+  - Scartati: Ventilatsia i Klimatizatsia OOD, DAS Engineering Ltd (entrambi HVAC generico, no pertinenza esplicita depolverazione industriale)
+  - Nota: inizio nuova provincia Gabrovo (storico centro industriale/meccanico "Manchester bulgara")
