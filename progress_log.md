@@ -1371,3 +1371,7 @@
   - Verificati: nessuno
   - Scartati: Welding Beast, Vion OOD (profili OLX/alo.bg, nessuna ragione sociale verificabile), Sklad za zavarachna tehnika (annunci privati), Nedev EOOD (fit marginale), Neochim/Himko Dimitrovgrad (cliente finale), Karmet Bulgaria Ltd (Plovdiv, fuori provincia)
   - *** MILESTONE: completato ciclo 3/3 settori Haskovo *** Provincia con copertura debole nonostante polo chimico-industriale Dimitrovgrad. Prossima area: Kardzhali, a partire da Depolverazione
+- 2026-12-30 13:26 UTC | Bulgaria | Kardzhali | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 3 | scartati: 2
+  - Verificati (regione allargata, nessun distributore locale trovato): Kammarton Bulgaria filiali Smolyan e Haskovo (province confinanti), Zefir Ltd (Sevlievo, ~250km, principale player nazionale del settore)
+  - Scartati: TOPLO/Valentin Gogev ET (HVAC residenziale, fuori target), Termoteh (nessun riscontro verificabile)
+  - Nota: inizio nuova provincia Kardzhali (storico centro minerario/metallurgico, ex Gorubso) - nessun distributore locale nonostante tradizione industriale
