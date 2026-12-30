@@ -1337,3 +1337,7 @@
   - Verificato: PAM EOOD (fit parziale - elettrodi saldatura + minuteria)
   - Scartato: Tilikum Ltd (STIHL giardinaggio, fuori target)
   - *** MILESTONE: completato ciclo 3/3 settori Burgas *** Risultati scarsi per questo settore nonostante industria pesante locale (raffineria/cantieristica) - grandi distributori nazionali gas/saldatura (Kammarton, REDCO, SOL Bulgaria, Air Liquide) hanno tutti sede Sofia/Stara Zagora senza filiale Burgas confermata. Prossima area: Dobrich, a partire da Depolverazione
+- 2026-12-30 04:26 UTC | Bulgaria | Dobrich | Depolverazione / Trattamento aria | grezzi: 9 | verificati: 0 | scartati: 9
+  - Verificati: nessuno
+  - Scartati: Klimaton EOOD (HVAC civile generico, no aspirazione industriale), Dimleff OOD (ufficio operativo in realta a Varna, fuori target settore), Klimati OOD (oggetto sociale generico non pertinente), Zefir Ltd/Uniset Trading/Karclean-Kerkliin (nessuna sede locale Dobrich, solo copertura nazionale dichiarata - non qualificabili come distributori locali), Toplotehnika/Hidronika (cancellate registro), Elica Processing (Silistra, fuori provincia)
+  - Nota: inizio nuova provincia Dobrich (area agricola - granaio di Bulgaria), nessun distributore locale B2B trovato per questo settore
