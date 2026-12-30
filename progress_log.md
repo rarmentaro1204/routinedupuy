@@ -1389,3 +1389,7 @@
 - 2026-12-30 17:26 UTC | Bulgaria | Kyustendil | Utensilerie e Macchine Utensili | grezzi: 6 | verificati: 1 | scartati: 5
   - Verificato (con riserva): Avtokomers 93 OOD/AC-93 (Dupnitsa + filiale Kyustendil) - distributore ricambi auto con reparto utensileria officina KS Tools/HAZET
   - Scartati: EM-POLI LTD, MEGAMETAL EOOD (produttori, clienti finali), Metalstroy Stoyanov i Georgiev OOD (fuori provincia), Eltrade Building Komers EOOD (demolizioni, fuori target), Eltron OOD (fuori provincia)
+- 2026-12-30 18:26 UTC | Bulgaria | Kyustendil | Metalworking / Lavorazioni Metalliche | grezzi: 4 | verificati: 0 | scartati: 4
+  - Nessun verificato: Avtokomers 93/AC-93 scartato per QUESTO settore (reparto utensili è per autofficina, non lavorazioni metalliche industriali - resta valido solo per Utensilerie generico, entry 819)
+  - Scartati: EM-POLI EOOD, NESTANDART OOD, EKOFORSIS-METALNI KONSTRUKTSII EOOD (clienti finali, produttori strutture metalliche)
+  - MILESTONE: completato 3/3 settori Kyustendil (Depolverazione, Utensilerie, Metalworking)
