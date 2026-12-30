@@ -1367,3 +1367,7 @@
 - 2026-12-30 11:26 UTC | Bulgaria | Haskovo | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 2 | scartati: 2
   - Verificati: Nedev EOOD (con riserva, fit marginale - core ferramenta/edilizia), Mr.Bricolage Haskovo (con riserva, 13esimo punto vendita Bulgaria confermato, no contatti locali)
   - Scartati: "Welding Beast" (dati insufficienti, solo profilo alo.bg), "Citymol" (identita' non verificabile, incoerenza tra fonte e nome)
+- 2026-12-30 12:26 UTC | Bulgaria | Haskovo | Metalworking / Lavorazioni Metalliche | grezzi: 4 | verificati: 0 | scartati: 4
+  - Verificati: nessuno
+  - Scartati: Welding Beast, Vion OOD (profili OLX/alo.bg, nessuna ragione sociale verificabile), Sklad za zavarachna tehnika (annunci privati), Nedev EOOD (fit marginale), Neochim/Himko Dimitrovgrad (cliente finale), Karmet Bulgaria Ltd (Plovdiv, fuori provincia)
+  - *** MILESTONE: completato ciclo 3/3 settori Haskovo *** Provincia con copertura debole nonostante polo chimico-industriale Dimitrovgrad. Prossima area: Kardzhali, a partire da Depolverazione
