@@ -1401,3 +1401,7 @@
 - 2026-12-30 20:26 UTC | Bulgaria | Lovech | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 7
   - Verificato: Kammarton Bulgaria filiale Troyan (IN PROVINCIA) - catalogo conferma utensileria manuale/elettrica/pneumatica
   - Scartati: ARMA MAB OOD (nessun riscontro registro, pertinenza dubbia), IV-KOMERS OOD (esistenza confermata ma nessun contatto verificabile, attivita' generica ferramenta edile), BAHOV EOOD (retail), M.I P. Petkov-Lovech (oggetto generico), Teximp SA/Instrument Komers (fuori provincia), Mr.Bricolage/Praktiker/Masterhaus (nessuna sede locale, retail B2C)
+- 2026-12-30 21:26 UTC | Bulgaria | Lovech | Metalworking / Lavorazioni Metalliche | grezzi: 2 | verificati: 1 | scartati: 11
+  - Verificato: Kammarton Bulgaria filiale Troyan (IN PROVINCIA) - categoria dedicata Metalloobrabotvane confermata
+  - Scartati: ARMA MAB OOD (nessun riscontro registro, coerente con scarto entry 822), Instrument Komers (fuori provincia), Metal Trading OOD, Veneta Balabanova ET, Stomana-Petko Radionov ET, Tromak OOD (clienti finali/trading), ProMetal BG EOOD, Würth Bulgaria, Mavikom, Protool, Euromaster Import-Export, Technotrade (nessuna filiale in provincia)
+  - MILESTONE: completato 3/3 settori Lovech (Depolverazione, Utensilerie, Metalworking)
