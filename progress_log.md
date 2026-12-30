@@ -1345,3 +1345,7 @@
   - Verificati: nessuno
   - Scartati: SS&E International AD (oggetto sociale generico/non pertinente), Gospodinovi Stroymarket OOD (materiali edili/sanitari, no utensileria), Stroymarket EOOD (materiali edili generico), Stoykomplekt Kavarna EOOD (impresa costruzioni, cliente finale edile), Agrokontakt-Georgievi EOOD (azienda agricola, cliente finale), Kambera EOOD (dati insufficienti)
   - Nota: secondo settore consecutivo a zero per Dobrich (dopo Depolverazione) - area a profilo agricolo/edile senza distributori B2B di utensileria industriale identificabili online
+- 2026-12-30 06:26 UTC | Bulgaria | Dobrich | Metalworking / Lavorazioni Metalliche | grezzi: 4 | verificati: 0 | scartati: 4
+  - Verificati: nessuno
+  - Scartati: Metalpro 81 EOOD (Sofia), Arma MAB OOD (Lovech), Air Liquide/IB Trans (Stara Zagora) - tutti fuori provincia; TOMAR OOD (Dobrich, ma officina lavorazione metalli - cliente finale, non distributore)
+  - *** MILESTONE: completato ciclo 3/3 settori Dobrich - CICLO INTERO A ZERO (0 verificati su tutti e 3 i settori: Depolverazione, Utensilerie, Metalworking) *** Provincia a profilo agricolo con tessuto industriale B2B assente/non indicizzato online. Prossima area: Gabrovo, a partire da Depolverazione
