@@ -1378,3 +1378,7 @@
 - 2026-12-30 14:26 UTC | Bulgaria | Kardzhali | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
   - Verificati (regione allargata, coerente con entry 815): Kammarton Bulgaria filiali Smolyan e Haskovo (province confinanti)
   - Scartati: ELSIT 58, Elektro-Zenit, Holsale end Riteyl EOOD (deregistrata IVA), Top Mood OOD, K-Kolyu Genchev ET (tutti oggetto sociale generico/non pertinente)
+- 2026-12-30 15:26 UTC | Bulgaria | Kardzhali | Metalworking / Lavorazioni Metalliche | grezzi: 6 | verificati: 2 | scartati: 4
+  - Verificati (regione allargata, coerente con entry 815-816): Kammarton Bulgaria filiali Smolyan e Haskovo
+  - Scartati: ERHIM-MET EOOD (rottami metallici), METAL-D EOOD (produttore ricambi, cliente finale), Nadezhda-94 OOD (produttore infissi, cliente finale), Inplast LTD (plastica/PVC, fuori settore), Gorubso-Kardzhali AD (azienda mineraria attiva, cliente finale)
+  - *** MILESTONE: completato ciclo 3/3 settori Kardzhali - ZERO distributori con sede propria trovati in tutti e 3 i settori *** Copertura assicurata interamente da regione allargata (Kammarton Smolyan/Haskovo). Prossima area: Kyustendil, a partire da Depolverazione
