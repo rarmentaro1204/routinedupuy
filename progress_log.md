@@ -1405,3 +1405,7 @@
   - Verificato: Kammarton Bulgaria filiale Troyan (IN PROVINCIA) - categoria dedicata Metalloobrabotvane confermata
   - Scartati: ARMA MAB OOD (nessun riscontro registro, coerente con scarto entry 822), Instrument Komers (fuori provincia), Metal Trading OOD, Veneta Balabanova ET, Stomana-Petko Radionov ET, Tromak OOD (clienti finali/trading), ProMetal BG EOOD, Würth Bulgaria, Mavikom, Protool, Euromaster Import-Export, Technotrade (nessuna filiale in provincia)
   - MILESTONE: completato 3/3 settori Lovech (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-30 22:26 UTC | Bulgaria | Montana | Depolverazione / Trattamento aria | grezzi: 7 | verificati: 1 | scartati: 6
+  - Verificato: Kammarton Bulgaria filiale Vratsa (regione allargata, nessuna filiale diretta a Montana/Lom)
+  - Scartati: ZAI JSC (solo abrasivi, no depolverazione), Sofi-Klima/Montana Term/Montana-Inzhenering/Global Klima (oggetti sociali generici o fuori target, nessun contatto verificabile), Uniset Trading EOOD (Plovdiv, eccesso di distanza)
+  - Nuova provincia bulgara: Montana (1/3 settori)
