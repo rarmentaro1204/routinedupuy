@@ -1333,3 +1333,7 @@
 - 2026-12-30 02:26 UTC | Bulgaria | Burgas | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 3 | scartati: 2
   - Verificati: PAM EOOD (ferramenta industriale/elettroutensili, alta pertinenza), Masterhaus Burgas e Masterhaus Aytos (con riserva - catena retail fai-da-te)
   - Scartati: Tilikum (distributore STIHL giardinaggio, fuori settore utensileria), Industrial Import-Export Savov EOOD (nessun riscontro verificabile)
+- 2026-12-30 03:26 UTC | Bulgaria | Burgas | Metalworking / Lavorazioni Metalliche | grezzi: 2 | verificati: 1 | scartati: 1
+  - Verificato: PAM EOOD (fit parziale - elettrodi saldatura + minuteria)
+  - Scartato: Tilikum Ltd (STIHL giardinaggio, fuori target)
+  - *** MILESTONE: completato ciclo 3/3 settori Burgas *** Risultati scarsi per questo settore nonostante industria pesante locale (raffineria/cantieristica) - grandi distributori nazionali gas/saldatura (Kammarton, REDCO, SOL Bulgaria, Air Liquide) hanno tutti sede Sofia/Stara Zagora senza filiale Burgas confermata. Prossima area: Dobrich, a partire da Depolverazione
