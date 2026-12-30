@@ -1356,3 +1356,7 @@
 - 2026-12-30 08:26 UTC | Bulgaria | Gabrovo | Utensilerie e Macchine Utensili | grezzi: 7 | verificati: 2 | scartati: 5
   - Verificati: Instrument Komers EOOD (utensili taglio metallo, confermato via documento gara pubblica), Moni Gabrovo OOD (stesso indirizzo di Instrument Komers - da verificare collegamento, solo dati registro)
   - Scartati: Instrument EOOD (produttore, cliente finale), Gabolt OOD (dati insufficienti), Technomat-Stefan Mihaylov ET e Eldorod-Evgeni Dobrev ET (oggetto sociale generico), 1001stoki.bg (retail/consumer)
+- 2026-12-30 09:26 UTC | Bulgaria | Gabrovo | Metalworking / Lavorazioni Metalliche | grezzi: 5 | verificati: 3 | scartati: 2
+  - Verificati: Instrument Komers EOOD, Kammarton Bulgaria-filiale Gabrovo (distributore nazionale saldatura ESAB/utensili/abrasivi, confermato fetch diretto), Moni Gabrovo OOD (stesso stabile Instrument Komers, no contatti)
+  - Scartati: IMM-Instrument OOD, Tools Trade EOOD (entrambi nessun riscontro verificabile/societa' poco attiva)
+  - *** MILESTONE: completato ciclo 3/3 settori Gabrovo *** Provincia con buona copertura grazie a tradizione storica metalmeccanica, inclusa scoperta del distributore nazionale Kammarton Bulgaria (16 filiali in Bulgaria). Prossima area: Haskovo, a partire da Depolverazione
