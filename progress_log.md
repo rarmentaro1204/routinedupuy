@@ -1448,3 +1448,6 @@
   - Verificato: Kammarton Bulgaria filiale Pleven (IN PROVINCIA) - distributore ufficiale Plymovent (aspirazione fumi saldatura, sistema AeroGuard)
   - Scartati: Klimsyst EOOD (HVAC civile/commerciale, nessuna evidenza depolverazione industriale, coerente con scarti HVAC in altre province), Klima-Inzhenering EOOD (installatore/contractor, no contatti), Si-Klima 25 OOD (nessun contatto verificabile), Unisett Trading (fuori provincia), Prestige 95 DM (localizzazione non verificabile), Izotservis-Pleven (isolamento, fuori target), Montazhi Pleven (nessuna info)
   - Nuova provincia bulgara: Pleven (1/3 settori)
+- 2026-12-31 08:26 UTC | Bulgaria | Pleven | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 7
+  - Verificato: Kammarton Bulgaria filiale Pleven (IN PROVINCIA, stessa filiale entry 833) - sezione Instrumenti confermata
+  - Scartati: Praktiker Pleven (catena DIY B2C, nessun canale B2B), Teotehnokom/TeShop (piccolo e-commerce retail, nessun contatto verificabile), Kärcher Center Pleven (fuori target), Balkancar Pleven (carrelli elevatori), officine saldatura/montaggio conto terzi (clienti finali)
