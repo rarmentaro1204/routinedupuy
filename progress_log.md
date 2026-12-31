@@ -1455,3 +1455,8 @@
   - Verificato: Kammarton Bulgaria filiale Pleven (IN PROVINCIA, stessa filiale entry 833/834) - categoria Metalloobrabotvane confermata
   - Scartati: MashMetalTrade Ltd (nessun contatto diretto verificabile, solo profilo marketplace, coerente con scarti di candidati pertinenti ma senza contatti in run precedenti), Mashex EOOD (NACE estrazione/costruzioni, fuori target), Metal Group Elite/Metal 07/Tehnologiya na metalite/Knezim (clienti finali), Euromarket Group/Metalpro 81/Mount Press/IT Bulgaria/Kraft Bulgaria/Vida-Vint (fuori provincia), Praktiker (retail)
   - MILESTONE: completato 3/3 settori Pleven (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-31 10:26 UTC | Bulgaria | Plovdiv | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 2 | scartati: 11
+  - Verificato: Kammarton Bulgaria filiale Plovdiv (IN PROVINCIA, confermata gia' come regione allargata in entry precedenti Pazardzhik)
+  - Verificato: Unisett Trading EOOD (IN PROVINCIA) - ventilazione industriale/ATEX, confermato via business.bg (sito proprio anti-bot)
+  - Scartati: Tempex Ltd (HVAC civile), Klimatehnika EOOD (azienda dormiente, fatturato 5000 BGN), Prestige 95 DM (localizzazione non verificabile), IR Kuling/Klima Salyushans/Klimeks (climatizzazione civile), Nederman/Donaldson Torit/Termovent (nessun rappresentante locale), Kärcher/Bosch Professional/Felder-Hammer (generici)
+  - Nuova provincia bulgara: Plovdiv (1/3 settori)
