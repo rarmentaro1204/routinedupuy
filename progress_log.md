@@ -1416,3 +1416,8 @@
   - Verificato: Kammarton Bulgaria filiale Vratsa (regione allargata, categoria Metalloobrabotvane confermata)
   - Scartati: ZAI JSC e ABRAZIV KOMERS AD (produttori, non distributori), PALEMONTECH EOOD (produttore container/pallet metallici, cliente finale), MONTANA-INZHENERING OOD (in liquidazione, coerente con entry 824/825)
   - MILESTONE: completato 3/3 settori Montana (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-31 01:26 UTC | Bulgaria | Pazardzhik | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 2 | scartati: 7(gruppo)
+  - Verificato: Unisett Trading EOOD (Plovdiv, regione allargata ~30km) - ventilazione industriale/ATEX/depolverazione
+  - Verificato con riserva: Kammarton Bulgaria filiale Plovdiv (regione allargata ~30km) - nuova filiale confermata via WebFetch, pertinenza specifica depolverazione non confermata nel catalogo
+  - Scartati: Prestige 95 DM OOD (nessun contatto verificabile), Evroklima EOOD (oggetto sociale generico), Zefir EOOD (250km, eccesso distanza vista disponibilita' candidati piu' vicini), Interklima/Klimatici Spasov/E-5/Izoterm Stil (HVAC residenziale), FAIAR e metalmeccaniche (clienti finali)
+  - Nuova provincia bulgara: Pazardzhik (1/3 settori)
