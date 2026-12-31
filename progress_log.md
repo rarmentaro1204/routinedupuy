@@ -1471,3 +1471,7 @@
   - Verificato: Karmet Bulgaria Ltd (NUOVO - macchine lavorazione lamiera: presse piegatrici, cesoie, punzonatrici, taglio laser, anche usate rigenerate)
   - Scartati: TEMAK/Nalbantov Engineering/ABRAX/PTM cutting tools (nessun contatto verificabile), ISCAR Bulgaria/Teximp (fuori zona), TEMPEX/Vasi Casting/HID-TEK (fuori target o cliente finale)
   - MILESTONE: completato 3/3 settori Plovdiv (Depolverazione, Utensilerie, Metalworking) - provincia con risultati complessivamente forti, 2 settori su 3 con risultati notevoli (6 e 5 verificati)
+- 2026-12-31 13:26 UTC | Bulgaria | Razgrad | Depolverazione / Trattamento aria | grezzi: 11 | verificati: 2 | scartati: 9
+  - Verificato: Kammarton Bulgaria filiale Ruse e filiale Novi Pazar (entrambe regione allargata ~55-60km, nessuna filiale diretta a Razgrad)
+  - Scartati: Ventilacii-VP EOOD (nessun contatto verificabile), Unisett Trading (200km, eccesso distanza), Prestige 95 DM (localizzazione non verificabile), Cani 92/Klima-Grup/Klima Stil (nessun riscontro), Termoinzhenering/OK Klima/Klimat-Yanko Yankov (HVAC civile), Biovet/Amylum/Monbat (clienti finali)
+  - Nuova provincia bulgara: Razgrad (1/3 settori), area a bassa densita' di distributori dedicati
