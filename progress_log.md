@@ -1460,3 +1460,9 @@
   - Verificato: Unisett Trading EOOD (IN PROVINCIA) - ventilazione industriale/ATEX, confermato via business.bg (sito proprio anti-bot)
   - Scartati: Tempex Ltd (HVAC civile), Klimatehnika EOOD (azienda dormiente, fatturato 5000 BGN), Prestige 95 DM (localizzazione non verificabile), IR Kuling/Klima Salyushans/Klimeks (climatizzazione civile), Nederman/Donaldson Torit/Termovent (nessun rappresentante locale), Kärcher/Bosch Professional/Felder-Hammer (generici)
   - Nuova provincia bulgara: Plovdiv (1/3 settori)
+- 2026-12-31 11:26 UTC | Bulgaria | Plovdiv | Utensilerie e Macchine Utensili | grezzi: 11 | verificati: 6 | scartati: 13
+  - Verificato: Kammarton Bulgaria filiale Plovdiv, Soltec EOOD/Hoffmann Group (entrambi gia' confermati, ora IN provincia)
+  - Verificato: Botusharov 7 EOOD (utensili taglio metallo), Sodibul EOOD (macchine CNC taglio metalli)
+  - Verificato con riserva: Desko 2019 EOOD (ferramenta/fissaggi, discrepanza sito web da verificare), Nobella Ltd (macchine taglio pietra/marmo, settore lapideo piu' che metalworking)
+  - Scartati: HID-TEK Ltd (automazione/idraulica, fuori target), ABRAX Ltd/TEMAK/Nalbantov Engineering (nessun contatto verificabile), altri gia' scartati (Toni Fil Trade/Mechatronics/Intercar/Biomashinostroene/Tempex/PTM/Makita-Würth-Hilti-Metabo generico)
+  - RISULTATO FORTE: 6 verificati, il piu' alto numero di candidati per singolo settore finora nel progetto Bulgaria
