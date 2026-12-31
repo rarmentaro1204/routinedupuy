@@ -1425,3 +1425,10 @@
   - Verificato: Kammarton Bulgaria filiale Plovdiv (regione allargata, coerente con Depolverazione entry 827)
   - Verificato: Soltec EOOD, rappresentante Hoffmann Group Bulgaria (Plovdiv, regione allargata) - doppia fonte indipendente
   - Scartati: POIBAR e DOLITO (nessun contatto verificabile), Vesidon OOD (ricambi macchine edili/agricole, fuori target), Praktiker (retail B2C), altri gia' scartati (Tecnomarket/Metal Komers/Factor Trade/Masterhaus/Mr.Bricolage/ToolsBox/Hilti-Metabo-Würth generico/PROinstrument)
+- 2026-12-31 03:26 UTC | Bulgaria | Pazardzhik | Metalworking / Lavorazioni Metalliche | grezzi: 8 | verificati: 4 | scartati: 4
+  - Verificato: Kammarton Bulgaria filiale Plovdiv (regione allargata, distributore ufficiale ESAB)
+  - Verificato: Soltec EOOD/Hoffmann Group filiale Plovdiv (regione allargata, machining technology confermata)
+  - Verificato con riserva: ESAB EOOD (sede legale propria in Pazardzhik, nessun contatto operativo diretto verificabile)
+  - Verificato: Poibar - negozio tecnica saldatura (IN PROVINCIA, operativo da 20+ anni, contatti confermati via WebFetch)
+  - Scartati: VALEM Ltd (officina CNC, cliente finale), Metal Komers (rottame), ZAI JSC (fuori provincia), ECTRON (nessun riscontro operativo)
+  - MILESTONE: completato 3/3 settori Pazardzhik (Depolverazione, Utensilerie, Metalworking)
