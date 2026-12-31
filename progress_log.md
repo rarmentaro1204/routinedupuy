@@ -1437,3 +1437,6 @@
   - Verificato: Kammarton Bulgaria sede Sofia (regione allargata ~30km, nessuna filiale propria a Pernik)
   - Scartati: Stomana Engineering S.A. e Sigma-IS S.A. (nessun contatto verificabile, natura captive vs B2B esterno non chiarita - gruppo Viohalco/stabilimento Stomana Industry), STEP SA OOD (pertinenza non verificabile), Stomana Industry (cliente finale acciaieria), Uniset/Zefir/Clima Distribution (fuori provincia), Prestige 95 DM OOD (localizzazione non determinata), Kärcher Bulgaria (produttore)
   - Nuova provincia bulgara: Pernik (1/3 settori)
+- 2026-12-31 05:26 UTC | Bulgaria | Pernik | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 1 | scartati: 9
+  - Verificato: Kammarton Bulgaria sede Sofia (regione allargata, coerente con Depolverazione entry 830)
+  - Scartati: Mashini-Targovia i Serviz EOOD (NACE intonaci, dati anagrafici inaffidabili), Ferromeks EOOD (cancellata dal registro 2014), Mount Press EOOD (saldatura, fuori target, no contatti), altri gia' scartati (Scalmashina/Stroymaniya/Avtometal/Kaliya/Pelamin/Bobias/Kamini Hefest/Trak Ves Treyd/Masterhaus/Factor Trade/Bosch-Makita-Würth-Hilti-Metabo generico)
