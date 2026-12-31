@@ -1482,3 +1482,7 @@
   - Verificato: Kammarton Bulgaria filiale Ruse e filiale Novi Pazar (regione allargata, coerente con Depolverazione entry 839 e Utensilerie entry 840) - categoria Metalworking confermata (DENER/TECOI/abrasivi 3M)
   - Scartati: Mashinoimpex EOOD (sede Silistra, non Razgrad), Elektroresurs EOOD/Elins Master EOOD (settore elettrico, non metalworking), Biosa/Agri Food Solutions (fuori settore), Terem Holding/Eltrak Bulgaria (nessuna presenza locale), Arma Mab OOD (sede Lovech)
   - MILESTONE: completato 3/3 settori Razgrad (Depolverazione, Utensilerie, Metalworking) - provincia a bassa densita' di distributori dedicati, coperta solo da regione allargata Kammarton
+- 2026-12-31 16:26 UTC | Bulgaria | Ruse | Depolverazione / Trattamento aria | grezzi: 6 | verificati: 1 | scartati: 11
+  - Verificato: Kammarton Bulgaria filiale Ruse (IN PROVINCIA, era regione allargata per Razgrad)
+  - Scartati: Ventilacii-VP EOOD (nessun contatto, coerente con scarto Razgrad), Gaztek Engineering (WebFetch conferma solo gas/riscaldamento, no aspirazione industriale), Klima Control/Alma Vent/Termoimpuls Engineering (nessun contatto o troppo generici), Prestige 95 DM/Zefir/Unisett (fuori provincia), Clima 777/Vogelbusch/Panayotov/aziende estere (fuori target)
+  - Nuova provincia bulgara: Ruse (1/3 settori)
