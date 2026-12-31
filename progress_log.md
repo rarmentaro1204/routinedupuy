@@ -1412,3 +1412,7 @@
 - 2026-12-30 23:26 UTC | Bulgaria | Montana | Utensilerie e Macchine Utensili | grezzi: 8 | verificati: 1 | scartati: 7
   - Verificato: Kammarton Bulgaria filiale Vratsa (regione allargata, coerente con Depolverazione entry 824)
   - Scartati: MONTFOOD/MONTGRUP/STILKOMPLEKT EOOD (nessun contatto verificabile o fuori target), MONTANA-INZHENERING OOD (in liquidazione), Makita/Euromaster-Raider/Würth Bulgaria (solo sede Sofia, nessuna copertura locale), ZAI JSC (produttore, non distributore), altri gia' scartati (Agrotehnika/Agrotron/Palemontech/Praktiker-MrBricolage)
+- 2026-12-31 00:26 UTC | Bulgaria | Montana | Metalworking / Lavorazioni Metalliche | grezzi: 4 | verificati: 1 | scartati: 4
+  - Verificato: Kammarton Bulgaria filiale Vratsa (regione allargata, categoria Metalloobrabotvane confermata)
+  - Scartati: ZAI JSC e ABRAZIV KOMERS AD (produttori, non distributori), PALEMONTECH EOOD (produttore container/pallet metallici, cliente finale), MONTANA-INZHENERING OOD (in liquidazione, coerente con entry 824/825)
+  - MILESTONE: completato 3/3 settori Montana (Depolverazione, Utensilerie, Metalworking)
