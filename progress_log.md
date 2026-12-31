@@ -1496,3 +1496,7 @@
   - Verificato con riserva: Inmaacro Bulgaria EOOD (macchine utensili precisione INDEX/TRAUB/LIEBHERR, esattamente il settore target, solo email disponibile)
   - Scartati: Fixed Ltd (nessuna categoria abrasivi/metalworking a catalogo), Ceratizit Bulgaria (sede Gabrovo), Sandvik Coromant/Kennametal (nessun rappresentante locale), Instrument Komers (sede Gabrovo)
   - MILESTONE: completato 3/3 settori Ruse (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-31 19:26 UTC | Bulgaria | Shumen | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 1 | scartati: 7
+  - Verificato con riserva: Kammarton Bulgaria filiale Novi Pazar (IN PROVINCIA, era regione allargata per Razgrad) - pertinenza merceologica solo parziale (aspirazione fumi saldatura, non depolverazione industriale completa), contatti non riconfermati indipendentemente
+  - Scartati: Termo+ OOD/SD-Industri OOD (HVAC civile generico), Consultant Ets/Sateks OOD (nessun riscontro), Unisett Trading (fuori provincia), Prestige 95 DM (localizzazione non confermata), Kärcher Bulgaria (nessun rappresentante locale)
+  - Nuova provincia bulgara: Shumen (1/3 settori)
