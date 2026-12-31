@@ -1451,3 +1451,7 @@
 - 2026-12-31 08:26 UTC | Bulgaria | Pleven | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 7
   - Verificato: Kammarton Bulgaria filiale Pleven (IN PROVINCIA, stessa filiale entry 833) - sezione Instrumenti confermata
   - Scartati: Praktiker Pleven (catena DIY B2C, nessun canale B2B), Teotehnokom/TeShop (piccolo e-commerce retail, nessun contatto verificabile), Kärcher Center Pleven (fuori target), Balkancar Pleven (carrelli elevatori), officine saldatura/montaggio conto terzi (clienti finali)
+- 2026-12-31 09:26 UTC | Bulgaria | Pleven | Metalworking / Lavorazioni Metalliche | grezzi: 3 | verificati: 1 | scartati: 11
+  - Verificato: Kammarton Bulgaria filiale Pleven (IN PROVINCIA, stessa filiale entry 833/834) - categoria Metalloobrabotvane confermata
+  - Scartati: MashMetalTrade Ltd (nessun contatto diretto verificabile, solo profilo marketplace, coerente con scarti di candidati pertinenti ma senza contatti in run precedenti), Mashex EOOD (NACE estrazione/costruzioni, fuori target), Metal Group Elite/Metal 07/Tehnologiya na metalite/Knezim (clienti finali), Euromarket Group/Metalpro 81/Mount Press/IT Bulgaria/Kraft Bulgaria/Vida-Vint (fuori provincia), Praktiker (retail)
+  - MILESTONE: completato 3/3 settori Pleven (Depolverazione, Utensilerie, Metalworking)
