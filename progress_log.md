@@ -1432,3 +1432,8 @@
   - Verificato: Poibar - negozio tecnica saldatura (IN PROVINCIA, operativo da 20+ anni, contatti confermati via WebFetch)
   - Scartati: VALEM Ltd (officina CNC, cliente finale), Metal Komers (rottame), ZAI JSC (fuori provincia), ECTRON (nessun riscontro operativo)
   - MILESTONE: completato 3/3 settori Pazardzhik (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-31 04:26 UTC | Bulgaria | Pernik | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 2 | scartati: 7
+  - Verificato con riserva: Vento-K OOD (IN PROVINCIA) - ventilazione industriale/civile, non depolverazione in senso stretto
+  - Verificato: Kammarton Bulgaria sede Sofia (regione allargata ~30km, nessuna filiale propria a Pernik)
+  - Scartati: Stomana Engineering S.A. e Sigma-IS S.A. (nessun contatto verificabile, natura captive vs B2B esterno non chiarita - gruppo Viohalco/stabilimento Stomana Industry), STEP SA OOD (pertinenza non verificabile), Stomana Industry (cliente finale acciaieria), Uniset/Zefir/Clima Distribution (fuori provincia), Prestige 95 DM OOD (localizzazione non determinata), Kärcher Bulgaria (produttore)
+  - Nuova provincia bulgara: Pernik (1/3 settori)
