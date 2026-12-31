@@ -1511,3 +1511,6 @@
   - Verificato: Kammarton Bulgaria filiale Ruse (regione allargata ~120km, unico riferimento ragionevole)
   - Scartati: Mashinoimpex EOOD (nessuna pertinenza specifica a depolverazione, nessun contatto verificabile), Prestige 95 DM OOD (localizzazione non verificabile), Unisett Trading/Zefir EOOD (eccesso distanza >200km), Ekoal/Elica Processing/ZMM Stomana/Agrokom-Silistra (fuori target o clienti finali)
   - Nuova provincia bulgara: Silistra (1/3 settori), area a bassissima densita' industriale
+- 2026-12-31 23:26 UTC | Bulgaria | Silistra | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 1 | scartati: 6
+  - Verificato: Kammarton Bulgaria filiale Ruse (regione allargata, coerente con Depolverazione entry 848)
+  - Scartati: Mashinoimpex EOOD (nessun contatto verificabile dopo 3 tentativi), ZMM Stomana AD/Siloma AD (produttori con marchio proprio, non distributori, coerente con scarti ZAI JSC/Stomana Engineering/Palemontech), Pasat-Metal (cliente finale), Technomarket (fuori settore), catene DIY (nessuna presenza locale)
