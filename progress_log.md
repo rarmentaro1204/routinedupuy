@@ -1478,3 +1478,7 @@
 - 2026-12-31 14:26 UTC | Bulgaria | Razgrad | Utensilerie e Macchine Utensili | grezzi: 2 | verificati: 2 | scartati: 9
   - Verificato: Kammarton Bulgaria filiale Ruse e filiale Novi Pazar (regione allargata, coerente con Depolverazione entry 839)
   - Scartati: Stroitel-99/Masterbild (imprese edili), PSIT-Razgrad (IT), Topmetal (officina, cliente finale), Tehnokonsult-RR (generico), Euromaster Import Export/Masterhaus/Mr.Bricolage/Praktiker/OBI/Bosch-Makita-Hilti-Metabo-Würth (nessuna presenza locale a Razgrad)
+- 2026-12-31 15:26 UTC | Bulgaria | Razgrad | Metalworking / Lavorazioni Metalliche | grezzi: 7 | verificati: 2 | scartati: 8
+  - Verificato: Kammarton Bulgaria filiale Ruse e filiale Novi Pazar (regione allargata, coerente con Depolverazione entry 839 e Utensilerie entry 840) - categoria Metalworking confermata (DENER/TECOI/abrasivi 3M)
+  - Scartati: Mashinoimpex EOOD (sede Silistra, non Razgrad), Elektroresurs EOOD/Elins Master EOOD (settore elettrico, non metalworking), Biosa/Agri Food Solutions (fuori settore), Terem Holding/Eltrak Bulgaria (nessuna presenza locale), Arma Mab OOD (sede Lovech)
+  - MILESTONE: completato 3/3 settori Razgrad (Depolverazione, Utensilerie, Metalworking) - provincia a bassa densita' di distributori dedicati, coperta solo da regione allargata Kammarton
