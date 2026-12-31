@@ -1507,3 +1507,7 @@
   - Verificato: Kammarton Bulgaria filiale Novi Pazar (categoria Metalloobrabotvane confermata via WebFetch)
   - Scartati: LD GmbH filiale Shumen (filiale reale confermata ma catalogo pneumatica/idraulica non include taglio/molatura/abrasivi, fuori target per questo settore specifico), Madara-Term/SP/ZKV/Avtomost (clienti finali), Radulov M/Mteh/Minmash/SD-Industri (fuori target), CSM/Intera (Russia), Hoffmann Group/Teximp (fuori provincia)
   - MILESTONE: completato 3/3 settori Shumen (Depolverazione, Utensilerie, Metalworking)
+- 2026-12-31 22:26 UTC | Bulgaria | Silistra | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 1 | scartati: 7
+  - Verificato: Kammarton Bulgaria filiale Ruse (regione allargata ~120km, unico riferimento ragionevole)
+  - Scartati: Mashinoimpex EOOD (nessuna pertinenza specifica a depolverazione, nessun contatto verificabile), Prestige 95 DM OOD (localizzazione non verificabile), Unisett Trading/Zefir EOOD (eccesso distanza >200km), Ekoal/Elica Processing/ZMM Stomana/Agrokom-Silistra (fuori target o clienti finali)
+  - Nuova provincia bulgara: Silistra (1/3 settori), area a bassissima densita' industriale
