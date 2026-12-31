@@ -1466,3 +1466,8 @@
   - Verificato con riserva: Desko 2019 EOOD (ferramenta/fissaggi, discrepanza sito web da verificare), Nobella Ltd (macchine taglio pietra/marmo, settore lapideo piu' che metalworking)
   - Scartati: HID-TEK Ltd (automazione/idraulica, fuori target), ABRAX Ltd/TEMAK/Nalbantov Engineering (nessun contatto verificabile), altri gia' scartati (Toni Fil Trade/Mechatronics/Intercar/Biomashinostroene/Tempex/PTM/Makita-Würth-Hilti-Metabo generico)
   - RISULTATO FORTE: 6 verificati, il piu' alto numero di candidati per singolo settore finora nel progetto Bulgaria
+- 2026-12-31 12:26 UTC | Bulgaria | Plovdiv | Metalworking / Lavorazioni Metalliche | grezzi: 10 | verificati: 5 | scartati: 9
+  - Verificato: Kammarton/Soltec/Botusharov 7/Sodibul (gia' confermati in run precedenti)
+  - Verificato: Karmet Bulgaria Ltd (NUOVO - macchine lavorazione lamiera: presse piegatrici, cesoie, punzonatrici, taglio laser, anche usate rigenerate)
+  - Scartati: TEMAK/Nalbantov Engineering/ABRAX/PTM cutting tools (nessun contatto verificabile), ISCAR Bulgaria/Teximp (fuori zona), TEMPEX/Vasi Casting/HID-TEK (fuori target o cliente finale)
+  - MILESTONE: completato 3/3 settori Plovdiv (Depolverazione, Utensilerie, Metalworking) - provincia con risultati complessivamente forti, 2 settori su 3 con risultati notevoli (6 e 5 verificati)
