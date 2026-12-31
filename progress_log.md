@@ -1500,3 +1500,6 @@
   - Verificato con riserva: Kammarton Bulgaria filiale Novi Pazar (IN PROVINCIA, era regione allargata per Razgrad) - pertinenza merceologica solo parziale (aspirazione fumi saldatura, non depolverazione industriale completa), contatti non riconfermati indipendentemente
   - Scartati: Termo+ OOD/SD-Industri OOD (HVAC civile generico), Consultant Ets/Sateks OOD (nessun riscontro), Unisett Trading (fuori provincia), Prestige 95 DM (localizzazione non confermata), Kärcher Bulgaria (nessun rappresentante locale)
   - Nuova provincia bulgara: Shumen (1/3 settori)
+- 2026-12-31 20:26 UTC | Bulgaria | Shumen | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 10
+  - Verificato: Kammarton Bulgaria filiale Novi Pazar (pertinenza piena confermata via WebFetch, diversamente dalla riserva su Depolverazione entry 845)
+  - Scartati: Stroyresurs OOD (ferramenta retail, nessun B2B confermato), Evro Tools OOD (probabile societa' dormiente, sede appartamento privato), Technoinzhenering/Technoresurs/Karimi/Primex/Gospodinovi Stroymarket (fuori target), Bosch/Makita/Würth/Hilti/Metabo (nessuna presenza locale)
