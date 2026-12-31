@@ -1475,3 +1475,6 @@
   - Verificato: Kammarton Bulgaria filiale Ruse e filiale Novi Pazar (entrambe regione allargata ~55-60km, nessuna filiale diretta a Razgrad)
   - Scartati: Ventilacii-VP EOOD (nessun contatto verificabile), Unisett Trading (200km, eccesso distanza), Prestige 95 DM (localizzazione non verificabile), Cani 92/Klima-Grup/Klima Stil (nessun riscontro), Termoinzhenering/OK Klima/Klimat-Yanko Yankov (HVAC civile), Biovet/Amylum/Monbat (clienti finali)
   - Nuova provincia bulgara: Razgrad (1/3 settori), area a bassa densita' di distributori dedicati
+- 2026-12-31 14:26 UTC | Bulgaria | Razgrad | Utensilerie e Macchine Utensili | grezzi: 2 | verificati: 2 | scartati: 9
+  - Verificato: Kammarton Bulgaria filiale Ruse e filiale Novi Pazar (regione allargata, coerente con Depolverazione entry 839)
+  - Scartati: Stroitel-99/Masterbild (imprese edili), PSIT-Razgrad (IT), Topmetal (officina, cliente finale), Tehnokonsult-RR (generico), Euromaster Import Export/Masterhaus/Mr.Bricolage/Praktiker/OBI/Bosch-Makita-Hilti-Metabo-Würth (nessuna presenza locale a Razgrad)
