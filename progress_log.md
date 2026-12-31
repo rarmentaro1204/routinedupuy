@@ -1503,3 +1503,7 @@
 - 2026-12-31 20:26 UTC | Bulgaria | Shumen | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 10
   - Verificato: Kammarton Bulgaria filiale Novi Pazar (pertinenza piena confermata via WebFetch, diversamente dalla riserva su Depolverazione entry 845)
   - Scartati: Stroyresurs OOD (ferramenta retail, nessun B2B confermato), Evro Tools OOD (probabile societa' dormiente, sede appartamento privato), Technoinzhenering/Technoresurs/Karimi/Primex/Gospodinovi Stroymarket (fuori target), Bosch/Makita/Würth/Hilti/Metabo (nessuna presenza locale)
+- 2026-12-31 21:26 UTC | Bulgaria | Shumen | Metalworking / Lavorazioni Metalliche | grezzi: 2 | verificati: 1 | scartati: 9
+  - Verificato: Kammarton Bulgaria filiale Novi Pazar (categoria Metalloobrabotvane confermata via WebFetch)
+  - Scartati: LD GmbH filiale Shumen (filiale reale confermata ma catalogo pneumatica/idraulica non include taglio/molatura/abrasivi, fuori target per questo settore specifico), Madara-Term/SP/ZKV/Avtomost (clienti finali), Radulov M/Mteh/Minmash/SD-Industri (fuori target), CSM/Intera (Russia), Hoffmann Group/Teximp (fuori provincia)
+  - MILESTONE: completato 3/3 settori Shumen (Depolverazione, Utensilerie, Metalworking)
