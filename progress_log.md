@@ -1421,3 +1421,7 @@
   - Verificato con riserva: Kammarton Bulgaria filiale Plovdiv (regione allargata ~30km) - nuova filiale confermata via WebFetch, pertinenza specifica depolverazione non confermata nel catalogo
   - Scartati: Prestige 95 DM OOD (nessun contatto verificabile), Evroklima EOOD (oggetto sociale generico), Zefir EOOD (250km, eccesso distanza vista disponibilita' candidati piu' vicini), Interklima/Klimatici Spasov/E-5/Izoterm Stil (HVAC residenziale), FAIAR e metalmeccaniche (clienti finali)
   - Nuova provincia bulgara: Pazardzhik (1/3 settori)
+- 2026-12-31 02:26 UTC | Bulgaria | Pazardzhik | Utensilerie e Macchine Utensili | grezzi: 6 | verificati: 2 | scartati: 4(+gruppo)
+  - Verificato: Kammarton Bulgaria filiale Plovdiv (regione allargata, coerente con Depolverazione entry 827)
+  - Verificato: Soltec EOOD, rappresentante Hoffmann Group Bulgaria (Plovdiv, regione allargata) - doppia fonte indipendente
+  - Scartati: POIBAR e DOLITO (nessun contatto verificabile), Vesidon OOD (ricambi macchine edili/agricole, fuori target), Praktiker (retail B2C), altri gia' scartati (Tecnomarket/Metal Komers/Factor Trade/Masterhaus/Mr.Bricolage/ToolsBox/Hilti-Metabo-Würth generico/PROinstrument)
