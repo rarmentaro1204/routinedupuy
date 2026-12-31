@@ -1444,3 +1444,7 @@
   - Verificato: Kammarton Bulgaria sede Sofia (regione allargata, coerente con Depolverazione entry 830 e Utensilerie entry 831)
   - Scartati: Mashini-Targovia i Servis EOOD (NACE intonaci, coerente con scarto entry 831), Stomana Engineering/Sigma-IS (produttori siderurgici captive, non distributori, coerente con scarto entry 830), Würth Bulgaria/Machtech-ABRAX (nessuna filiale Pernik), Hristo Pachnikov-Perfekt/Ofis Serviz/Ziten Klas-98/Scalmashina (non pertinenti o radiate)
   - MILESTONE: completato 3/3 settori Pernik (Depolverazione, Utensilerie, Metalworking) - provincia a bassa densita' di distributori dedicati, coperta solo da regione allargata
+- 2026-12-31 07:26 UTC | Bulgaria | Pleven | Depolverazione / Trattamento aria | grezzi: 5 | verificati: 1 | scartati: 6
+  - Verificato: Kammarton Bulgaria filiale Pleven (IN PROVINCIA) - distributore ufficiale Plymovent (aspirazione fumi saldatura, sistema AeroGuard)
+  - Scartati: Klimsyst EOOD (HVAC civile/commerciale, nessuna evidenza depolverazione industriale, coerente con scarti HVAC in altre province), Klima-Inzhenering EOOD (installatore/contractor, no contatti), Si-Klima 25 OOD (nessun contatto verificabile), Unisett Trading (fuori provincia), Prestige 95 DM (localizzazione non verificabile), Izotservis-Pleven (isolamento, fuori target), Montazhi Pleven (nessuna info)
+  - Nuova provincia bulgara: Pleven (1/3 settori)
