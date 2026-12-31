@@ -1486,3 +1486,8 @@
   - Verificato: Kammarton Bulgaria filiale Ruse (IN PROVINCIA, era regione allargata per Razgrad)
   - Scartati: Ventilacii-VP EOOD (nessun contatto, coerente con scarto Razgrad), Gaztek Engineering (WebFetch conferma solo gas/riscaldamento, no aspirazione industriale), Klima Control/Alma Vent/Termoimpuls Engineering (nessun contatto o troppo generici), Prestige 95 DM/Zefir/Unisett (fuori provincia), Clima 777/Vogelbusch/Panayotov/aziende estere (fuori target)
   - Nuova provincia bulgara: Ruse (1/3 settori)
+- 2026-12-31 17:26 UTC | Bulgaria | Ruse | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 3 | scartati: 6
+  - Verificato: Kammarton Bulgaria filiale Ruse (sezione Инструменти confermata)
+  - Verificato: Fixed Ltd (fissaggi, elettroutensili, macchine giardino) - WebFetch diretto confermato
+  - Verificato con riserva: Inmaacro Bulgaria EOOD (filiale INMAACRO Romania, macchine utensili precisione, presenza confermata da RCCI Ruse, solo email disponibile)
+  - Scartati: Kärcher Center Ruse (pulizia/depolverazione, fuori target Utensilerie), Stroykomplekt-Ruse OOD (genericita'/nessun contatto), Husqvarna Ruse EOOD (sito produttivo R&D), Inteko Instruments (elettronica, non utensili), Bosch/Makita/Würth/Hilti/Metabo (nessuna filiale locale), Mr.Bricolage/Praktiker (nessun punto vendita)
