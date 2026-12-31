@@ -1491,3 +1491,8 @@
   - Verificato: Fixed Ltd (fissaggi, elettroutensili, macchine giardino) - WebFetch diretto confermato
   - Verificato con riserva: Inmaacro Bulgaria EOOD (filiale INMAACRO Romania, macchine utensili precisione, presenza confermata da RCCI Ruse, solo email disponibile)
   - Scartati: Kärcher Center Ruse (pulizia/depolverazione, fuori target Utensilerie), Stroykomplekt-Ruse OOD (genericita'/nessun contatto), Husqvarna Ruse EOOD (sito produttivo R&D), Inteko Instruments (elettronica, non utensili), Bosch/Makita/Würth/Hilti/Metabo (nessuna filiale locale), Mr.Bricolage/Praktiker (nessun punto vendita)
+- 2026-12-31 18:26 UTC | Bulgaria | Ruse | Metalworking / Lavorazioni Metalliche | grezzi: 3 | verificati: 2 | scartati: 5
+  - Verificato: Kammarton Bulgaria filiale Ruse (categoria Metalloobrabotvane confermata)
+  - Verificato con riserva: Inmaacro Bulgaria EOOD (macchine utensili precisione INDEX/TRAUB/LIEBHERR, esattamente il settore target, solo email disponibile)
+  - Scartati: Fixed Ltd (nessuna categoria abrasivi/metalworking a catalogo), Ceratizit Bulgaria (sede Gabrovo), Sandvik Coromant/Kennametal (nessun rappresentante locale), Instrument Komers (sede Gabrovo)
+  - MILESTONE: completato 3/3 settori Ruse (Depolverazione, Utensilerie, Metalworking)
