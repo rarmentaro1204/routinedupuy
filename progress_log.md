@@ -1534,3 +1534,6 @@
   - Verificato: Kammarton Bulgaria filiale Smolyan (IN PROVINCIA) - distributore ufficiale Plymovent
   - Scartati: Termal Sistems EOOD (HVAC civile, nessun contatto verificabile), Rodopi Term (generico), Prestige 95 DM (localizzazione non confermata), Unisett Trading (fuori provincia), Kärcher/Nederman/QleanAir/Simatek/SovPlym/ATON Service (nessuna presenza locale)
   - Nuova provincia bulgara: Smolyan (1/3 settori)
+- 2027-01-01 05:26 UTC | Bulgaria | Smolyan | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 1 | scartati: 9
+  - Verificato: Kammarton Bulgaria filiale Smolyan (sezione Инструменти confermata)
+  - Scartati: ZMM-Smolyan AD/ZMM-Instrument OOD/ZMM-Zlatograd AD (produttori, non distributori, coerente con scarti ZAI/Stomana Engineering/Palemontech/ZMM-Sliven/ZMM-Nova Zagora/ZMM-Pobeda in run precedenti), Kafelov EOOD (micro-officina/cliente finale, nessun contatto), Makita/Würth (solo Sofia), Praktiker/Mr.Bricolage (nessun punto vendita), ABRAX (Plovdiv), Komteh-Treyd/Nikovenddinamiks (fuori settore)
