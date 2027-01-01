@@ -1551,3 +1551,11 @@
 - 2027-01-01 09:26 UTC | Bulgaria | Sofia Province | Metalworking / Lavorazioni Metalliche | grezzi: 0 | verificati: 0 | scartati: 0
   - TERZO RISULTATO ZERO CONSECUTIVO: nessun distributore trovato nonostante profilo industriale pesante (complesso minerario Aurubis/Elatsite Pirdop-Zlatitsa, meccanica Botevgrad). Scarti preventivi: Kammarton (solo Sofia citta'), Logos-Botevgrad (materiali edili, fuori settore), Titan Machinery (macchine agricole, fisicamente Sofia citta'), ABRAX/Masterhaus/Teximp/Instrument Komers (fuori provincia)
   - MILESTONE: completato 3/3 settori Sofia Province - PRIMA PROVINCIA DELL'INTERO PROGETTO BULGARIA CON RISULTATO ZERO ASSOLUTO su tutti e 3 i settori. Conclusione: le aziende della zona si riforniscono da distributori con sede a Sofia citta' o altre citta' maggiori, senza mantenere presenza locale rintracciabile
+- 2027-01-01 10:26 UTC | Bulgaria | Sofia City | Depolverazione / Trattamento aria | grezzi: 9 | verificati: 5 | scartati: 9
+  - Verificato: Kammarton Bulgaria sede centrale (indirizzo corretto Veselin Hanchev 2, non Iliensko shose come da fonti secondarie)
+  - Verificato: Rhea MP Industry AD (Premium Partner Filtration Group, email non confermata)
+  - Verificato: Blast Engineering OOD (sabbiatura/aspirazione polveri, email corretta diversa da quella iniziale)
+  - Verificato: Airlux (moduli filtranti Kemper, aspirazione fumi saldatura)
+  - Verificato: Kärcher Bulgaria EOOD (filiale produttore, incluso con flag esplicito)
+  - Scartati: Prestige 95 DM OOD/Unister Ltd/Binzel Bulgaria (nessun contatto verificabile), Vikiwat (sede Plovdiv non Sofia), Aton Service/Unisett Trading/Instal-Filter-Fil-Tek-Dantherm/Donaldson Torit-Nederman (esteri o fuori citta')
+  - Nuova area: Sofia City (capitale stessa, distinta da Sofia Province) - 1/3 settori, risultato forte come atteso essendo il principale centro economico bulgaro
