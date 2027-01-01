@@ -1544,3 +1544,7 @@
 - 2027-01-01 07:26 UTC | Bulgaria | Sofia Province | Depolverazione / Trattamento aria | grezzi: 7 | verificati: 0 | scartati: 7
   - RISULTATO ZERO: nessun candidato verificato. Kammarton conferma (via WebFetch lista ufficiale 16 filiali) di NON avere alcuna filiale nei comuni della provincia di Sofia (solo Sofia citta', esclusa dal target). Klimat Kontrol/AirTherm Pro (HVAC civile, nessun contatto), Prestige 95 DM/Unister (pertinenza forte ma localizzazione non verificabile), Rhea MP Industry/Blast Engineering (sede comune Sofia citta', fuori target provincia)
   - Nuova provincia bulgara: Sofia Province (distinta da Sofia citta') - 1/3 settori, provincia periferica priva di riferimento regionale diretto (nemmeno Kammarton ha filiale qui)
+- 2027-01-01 08:26 UTC | Bulgaria | Sofia Province | Utensilerie e Macchine Utensili | grezzi: 0 | verificati: 0 | scartati: 0
+  - SECONDO RISULTATO ZERO CONSECUTIVO: ricerca estesa (20+ query, tutti i 14 comuni, dealer locator Bosch/Makita/Würth/Hilti/Metabo, catene DIY, poli industriali Aurubis/Botevgrad) non ha prodotto ALCUN candidato. Nessun dato inventato - lista vuota
+  - Scartati preventivamente dal ricercatore: Samel-90/Samel-21 (Samokov, produttori elettronica/infissi, clienti finali)
+  - Provincia confermata come area strutturalmente priva di distributori B2B con visibilita' online, coerente con assenza di filiale Kammarton (entry 857)
