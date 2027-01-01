@@ -1514,3 +1514,7 @@
 - 2026-12-31 23:26 UTC | Bulgaria | Silistra | Utensilerie e Macchine Utensili | grezzi: 4 | verificati: 1 | scartati: 6
   - Verificato: Kammarton Bulgaria filiale Ruse (regione allargata, coerente con Depolverazione entry 848)
   - Scartati: Mashinoimpex EOOD (nessun contatto verificabile dopo 3 tentativi), ZMM Stomana AD/Siloma AD (produttori con marchio proprio, non distributori, coerente con scarti ZAI JSC/Stomana Engineering/Palemontech), Pasat-Metal (cliente finale), Technomarket (fuori settore), catene DIY (nessuna presenza locale)
+- 2027-01-01 00:26 UTC | Bulgaria | Silistra | Metalworking / Lavorazioni Metalliche | grezzi: 2 | verificati: 1 | scartati: 14
+  - Verificato: Kammarton Bulgaria filiale Ruse (regione allargata, coerente con Depolverazione entry 848 e Utensilerie entry 849)
+  - Scartati: Mashinoimpex EOOD (nessun contatto verificabile dopo 3 tentativi successivi - scarto definitivo), ZMM Stomana/Siloma (produttori, non distributori), Gyungor-Agromashina/Silmet/Siltex/Timpex/Silinzhenering/Kardzhenmakina (fuori target), Hidrokom (cancellata), Lauf/Dovery 2004 (officine conto terzi, clienti finali), Dimo Dimitrov (ferramenta dettaglio), Metalpro 81/Mount Press (fuori provincia)
+  - MILESTONE: completato 3/3 settori Silistra (Depolverazione, Utensilerie, Metalworking) - provincia a bassissima densita' industriale, coperta interamente da Kammarton Ruse regione allargata
