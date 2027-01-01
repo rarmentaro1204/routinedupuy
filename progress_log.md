@@ -1537,3 +1537,7 @@
 - 2027-01-01 05:26 UTC | Bulgaria | Smolyan | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 1 | scartati: 9
   - Verificato: Kammarton Bulgaria filiale Smolyan (sezione Инструменти confermata)
   - Scartati: ZMM-Smolyan AD/ZMM-Instrument OOD/ZMM-Zlatograd AD (produttori, non distributori, coerente con scarti ZAI/Stomana Engineering/Palemontech/ZMM-Sliven/ZMM-Nova Zagora/ZMM-Pobeda in run precedenti), Kafelov EOOD (micro-officina/cliente finale, nessun contatto), Makita/Würth (solo Sofia), Praktiker/Mr.Bricolage (nessun punto vendita), ABRAX (Plovdiv), Komteh-Treyd/Nikovenddinamiks (fuori settore)
+- 2027-01-01 06:26 UTC | Bulgaria | Smolyan | Metalworking / Lavorazioni Metalliche | grezzi: 7 | verificati: 1 | scartati: 11
+  - Verificato: Kammarton Bulgaria filiale Smolyan (IN PROVINCIA, categoria Metalloobrabotvane confermata, stessa filiale entry 854/855)
+  - Scartati: ZMM-Smolyan/ZMM-Instrument/ZMM-Zlatograd (produttori, coerente scarto entry 855), Kafelov EOOD (micro-officina/produttore, no contatti), Rudmetal-Tehnomash OOD (gruppo minerario, non distribuzione), Blasting-Coating-Welding OOD/Blastex Pro (servizi conto terzi, dati contraddittori), Karmet/Metalpro 81/Mount Press/ABRAX/LD GmbH/Eltronic/Instrument Komers (fuori provincia)
+  - MILESTONE: completato 3/3 settori Smolyan (Depolverazione, Utensilerie, Metalworking) - provincia montana a bassissima densita' industriale, coperta interamente da Kammarton filiale locale
