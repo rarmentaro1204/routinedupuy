@@ -1525,3 +1525,8 @@
 - 2027-01-01 02:26 UTC | Bulgaria | Sliven | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 9
   - Verificato: Kammarton Bulgaria filiale Sliven (sezione Инструменти confermata, no categoria macchine utensili separata - quella e' sotto Metalloobrabotvane)
   - Scartati: "03" EOOD (ragione sociale/EIK non verificabile, natura B2C marketplace), Masterhaus (nessun canale B2B dedicato, coerente con scarti altre catene DIY), ZMM-Sliven/ZMM-Nova Zagora (produttori, clienti finali), Strug-Slavcho Dimitrov (officina, cliente finale), Agropartners/Izotserviz/Tersnab-Spektar-TMK/Raykov Automation (fuori target)
+- 2027-01-01 03:26 UTC | Bulgaria | Sliven | Metalworking / Lavorazioni Metalliche | grezzi: 2 | verificati: 2 | scartati: 11
+  - Verificato: Kammarton Bulgaria filiale Sliven (categoria Metalloobrabotvane confermata)
+  - Verificato: Lena Agromashini EOOD (NUOVO - importatore diretto Germania/Polonia: lame bimetalliche, segatrici nastro CNC Pegas, ricambi torni/fresatrici - email non confermata, dominio discrepante)
+  - Scartati: ZMM-Sliven/ZMM-Nova Zagora/ZMM-Pobeda (produttori, clienti finali), Mashining Treid/Mashel (evidenza insufficiente), Stefan Radev ET (manutenzione, non distributore), Metalpro 81/Mount Press/Karmet Bulgaria/Abrax/Instrument Komers (fuori provincia)
+  - MILESTONE: completato 3/3 settori Sliven (Depolverazione, Utensilerie, Metalworking)
