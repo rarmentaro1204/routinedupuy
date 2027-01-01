@@ -1530,3 +1530,7 @@
   - Verificato: Lena Agromashini EOOD (NUOVO - importatore diretto Germania/Polonia: lame bimetalliche, segatrici nastro CNC Pegas, ricambi torni/fresatrici - email non confermata, dominio discrepante)
   - Scartati: ZMM-Sliven/ZMM-Nova Zagora/ZMM-Pobeda (produttori, clienti finali), Mashining Treid/Mashel (evidenza insufficiente), Stefan Radev ET (manutenzione, non distributore), Metalpro 81/Mount Press/Karmet Bulgaria/Abrax/Instrument Komers (fuori provincia)
   - MILESTONE: completato 3/3 settori Sliven (Depolverazione, Utensilerie, Metalworking)
+- 2027-01-01 04:26 UTC | Bulgaria | Smolyan | Depolverazione / Trattamento aria | grezzi: 3 | verificati: 1 | scartati: 9
+  - Verificato: Kammarton Bulgaria filiale Smolyan (IN PROVINCIA) - distributore ufficiale Plymovent
+  - Scartati: Termal Sistems EOOD (HVAC civile, nessun contatto verificabile), Rodopi Term (generico), Prestige 95 DM (localizzazione non confermata), Unisett Trading (fuori provincia), Kärcher/Nederman/QleanAir/Simatek/SovPlym/ATON Service (nessuna presenza locale)
+  - Nuova provincia bulgara: Smolyan (1/3 settori)
