@@ -1518,3 +1518,7 @@
   - Verificato: Kammarton Bulgaria filiale Ruse (regione allargata, coerente con Depolverazione entry 848 e Utensilerie entry 849)
   - Scartati: Mashinoimpex EOOD (nessun contatto verificabile dopo 3 tentativi successivi - scarto definitivo), ZMM Stomana/Siloma (produttori, non distributori), Gyungor-Agromashina/Silmet/Siltex/Timpex/Silinzhenering/Kardzhenmakina (fuori target), Hidrokom (cancellata), Lauf/Dovery 2004 (officine conto terzi, clienti finali), Dimo Dimitrov (ferramenta dettaglio), Metalpro 81/Mount Press (fuori provincia)
   - MILESTONE: completato 3/3 settori Silistra (Depolverazione, Utensilerie, Metalworking) - provincia a bassissima densita' industriale, coperta interamente da Kammarton Ruse regione allargata
+- 2027-01-01 01:26 UTC | Bulgaria | Sliven | Depolverazione / Trattamento aria | grezzi: 10 | verificati: 1 | scartati: 16
+  - Verificato: Kammarton Bulgaria filiale Sliven (IN PROVINCIA) - distributore ufficiale Plymovent
+  - Scartati: GID Klima/Pestim Energia/Utilitis/Anabel HV-Klima/Savulen/Termokom Kim/Voks/Aleksandyr Klima (tutti HVAC civile/commerciale, nessuna pertinenza industriale), Klimaproekt (dimensioni minime), ZMM-Sliven AD (cliente finale), Unisett/Zefir (fuori provincia), Prestige 95 DM (localizzazione non confermata), SV Klimat (dati insufficienti), Sliven Klima (neocostituita)
+  - Nuova provincia bulgara: Sliven (1/3 settori)
