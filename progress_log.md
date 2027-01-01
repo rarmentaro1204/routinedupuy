@@ -1522,3 +1522,6 @@
   - Verificato: Kammarton Bulgaria filiale Sliven (IN PROVINCIA) - distributore ufficiale Plymovent
   - Scartati: GID Klima/Pestim Energia/Utilitis/Anabel HV-Klima/Savulen/Termokom Kim/Voks/Aleksandyr Klima (tutti HVAC civile/commerciale, nessuna pertinenza industriale), Klimaproekt (dimensioni minime), ZMM-Sliven AD (cliente finale), Unisett/Zefir (fuori provincia), Prestige 95 DM (localizzazione non confermata), SV Klimat (dati insufficienti), Sliven Klima (neocostituita)
   - Nuova provincia bulgara: Sliven (1/3 settori)
+- 2027-01-01 02:26 UTC | Bulgaria | Sliven | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 1 | scartati: 9
+  - Verificato: Kammarton Bulgaria filiale Sliven (sezione Инструменти confermata, no categoria macchine utensili separata - quella e' sotto Metalloobrabotvane)
+  - Scartati: "03" EOOD (ragione sociale/EIK non verificabile, natura B2C marketplace), Masterhaus (nessun canale B2B dedicato, coerente con scarti altre catene DIY), ZMM-Sliven/ZMM-Nova Zagora (produttori, clienti finali), Strug-Slavcho Dimitrov (officina, cliente finale), Agropartners/Izotserviz/Tersnab-Spektar-TMK/Raykov Automation (fuori target)
