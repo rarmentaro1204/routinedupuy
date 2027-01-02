@@ -1630,3 +1630,6 @@
   - Verificati: Kammarton Bulgaria filiale Vratsa (distributore ESAB per saldatura/taglio).
   - Scartati: Vida-Vint OOD (pertinenza insufficiente per Metalworking, resta assegnata al settore Utensilerie), Euromarket BRD/Profiweld/REDCO Ltd/Metalpro 81 EOOD/Mount Press EOOD/HFO Teximp Bulgaria (tutti sede Sofia, già coperti nella run Sofia City, nessuna presenza propria a Vratsa), Velbor EOOD (cliente finale), Ferrum Trade OOD (nessun riscontro), LD GmbH (nessuna presenza locale a Vratsa).
   - MILESTONE: completato il ciclo 3/3 settori per la provincia di Vratsa (1, 2 e 1 verificati rispettivamente; provincia a bassa densità, coperta quasi interamente dalla filiale locale Kammarton).
+- 2027-01-02 07:00 UTC | Bulgaria | Yambol | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 2 | scartati: 2
+  - Verificati: Kammarton Bulgaria filiale Sliven (regione allargata ~30km, primario), filiale Burgas (~90km, secondario).
+  - Scartati: Unisett Trading EOOD (eccesso di distanza/ridondanza rispetto a Kammarton Sliven; nota: telefono in brief non confermato sul sito, corretto è 032 386 636), Prestige 95 DM EOOD (scarto sistematico consolidato).
