@@ -1655,3 +1655,7 @@
 - 2027-01-02 14:00 UTC | Turchia | Adıyaman | Utensilerie e Macchine Utensili | grezzi: 9 | verificati: 1 | scartati: 8
   - Verificati: Miraç Teknik Hırdavat (Gaziantep, regione allargata ~185km - nessun candidato diretto ad Adıyaman, confermato distributore multi-marca via WebFetch diretto).
   - Scartati: 37 aziende directory Firmasec Makine Adıyaman (HVAC/ascensori/fuori target), Aydın Makina/Büyükel Ticaret/MNC Makina/İnmakel Makina/Mavi Makina/Teknik Büro Makinaları/Fly-Mak (nessun riscontro come distributori B2B), Einhell Şanlıurfa Bayi (nessun contatto), varie aziende generiche hırdavat Gaziantep/Şanlıurfa/Malatya (pertinenza non confermata).
+- 2027-01-02 15:00 UTC | Turchia | Adıyaman | Metalworking / Lavorazioni Metalliche | grezzi: 13 | verificati: 1 | scartati: 12
+  - Verificati: Miraç Teknik Hırdavat (dati riusati dalla run Utensilerie, regione allargata Gaziantep).
+  - Scartati: Yıldız Kaynak Makina, Işık Kaynak Makinaları, Lale Kaynak (tutti nessun contatto verificabile), ÖMS Özdemir Metal (cliente finale), Durmaz Çelik/DUWELD (produttore mono-prodotto), varie "Lazer Sac Kesim" (clienti finali), Ertunç Makina (sede Kocaeli, fuori regione), aziende hırdavat generiche Gaziantep (pertinenza non confermata).
+  - MILESTONE: completato il ciclo 3/3 settori per la provincia di Adıyaman (0, 1 e 1 verificati rispettivamente - provincia quasi interamente a zero, coperta solo da un singolo distributore regionale a Gaziantep, ~185km).
