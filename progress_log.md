@@ -1616,3 +1616,7 @@
 - 2027-01-02 02:00 UTC | Bulgaria | Vidin | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 2 | scartati: 5
   - Verificati: Kammarton Bulgaria filiale Vratsa (regione allargata), LD GmbH (rappresentante regionale Vidin confermato via WebFetch - a differenza della run Depolverazione dove era stato scartato).
   - Scartati: Kompas-Sever Ltd (materiali edili, pertinenza merceologica insufficiente), Metalik Vidin EOOD (lavorazione meccanica, cliente finale), Prestige 95 DM OOD (scarto sistematico), Machinoimpeks EOOD (sede Silistra), Vida-Vint OOD (nessun riscontro).
+- 2027-01-02 03:00 UTC | Bulgaria | Vidin | Metalworking / Lavorazioni Metalliche | grezzi: 7 | verificati: 3 | scartati: 5
+  - Verificati: Kammarton Bulgaria filiale Vratsa, LD GmbH rappresentante Vidin, Vida-Vint OOD (Vratsa, fissaggi/utensili/chimica industriale - EIK confermato, risolve discrepanza con run precedente).
+  - Scartati: Arma Mab OOD (nessun contatto verificabile + eccesso di distanza ~150km), Metalik Vidin EOOD (cliente finale), Prestige 95 DM OOD (scarto sistematico), Vida Metals Recycling (riciclo rottami, non distributore), Bultech EOOD (localizzazione non confermabile).
+  - MILESTONE: completato il ciclo 3/3 settori per la provincia di Vidin (provincia periferica di confine, priva quasi totalmente di distributori diretti propri: 1, 2 e 3 verificati rispettivamente, coperta principalmente tramite rete regionale Vratsa/Kammarton e LD GmbH).
