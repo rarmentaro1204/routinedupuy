@@ -1652,3 +1652,6 @@
 - 2027-01-02 13:00 UTC | Turchia | Adıyaman | Depolverazione / Trattamento aria | grezzi: 20 | verificati: 0 | scartati: 20
   - Risultato zero: nessun distributore B2B verificabile né ad Adıyaman né in regione allargata (Gaziantep, Malatya, Şanlıurfa, Kahramanmaraş). Candidati scartati tutti HVAC/refrigerazione civile-commerciale senza evidenza industriale (15 aziende "Soğutma/Isıtma"), o distributori nazionali fuori regione (MDSJ/DUCON Istanbul, Serdar Mat/Toz-Mak e Sistek Ankara, R Kompresor Makina Izmir), o localizzazione non confermata (FIL-TEK Makina).
   - Copertura ancora più scarsa di Adana, come previsto per una provincia piccola/periferica del sud-est turco.
+- 2027-01-02 14:00 UTC | Turchia | Adıyaman | Utensilerie e Macchine Utensili | grezzi: 9 | verificati: 1 | scartati: 8
+  - Verificati: Miraç Teknik Hırdavat (Gaziantep, regione allargata ~185km - nessun candidato diretto ad Adıyaman, confermato distributore multi-marca via WebFetch diretto).
+  - Scartati: 37 aziende directory Firmasec Makine Adıyaman (HVAC/ascensori/fuori target), Aydın Makina/Büyükel Ticaret/MNC Makina/İnmakel Makina/Mavi Makina/Teknik Büro Makinaları/Fly-Mak (nessun riscontro come distributori B2B), Einhell Şanlıurfa Bayi (nessun contatto), varie aziende generiche hırdavat Gaziantep/Şanlıurfa/Malatya (pertinenza non confermata).
