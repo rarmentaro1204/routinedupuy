@@ -1623,3 +1623,6 @@
 - 2027-01-02 04:00 UTC | Bulgaria | Vratsa | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 1 | scartati: 7
   - Verificati: Kammarton Bulgaria filiale Vratsa (pertinenza specifica confermata, aspirazione fumi saldatura).
   - Scartati: LD GmbH (solo sede Sofia, pertinenza merceologica debole), Velbor EOOD (attività generica, nessun contatto), Vida-Vint OOD (fuori perimetro merceologico), Prestige 95 DM Ltd (scarto sistematico), Zefir EOOD (sede Sevlievo), Unister Ltd (sede Sofia, nessun contatto), Unisett Trading (sede Plovdiv).
+- 2027-01-02 05:00 UTC | Bulgaria | Vratsa | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 2 | scartati: 3
+  - Verificati: Kammarton Bulgaria filiale Vratsa (riconfermata), Vida-Vint OOD (pertinenza confermata tramite attività dichiarata "инструменти", discrepanza sede legale/operativa non risolta, consigliata verifica manuale su brra.bg).
+  - Scartati: Velbor EOOD (officina/lavorazione metalli, cliente finale), Ferrum Trade OOD (nessun riscontro di esistenza), LD GmbH (nessuna presenza confermata a Vratsa).
