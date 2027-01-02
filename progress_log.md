@@ -1626,3 +1626,7 @@
 - 2027-01-02 05:00 UTC | Bulgaria | Vratsa | Utensilerie e Macchine Utensili | grezzi: 5 | verificati: 2 | scartati: 3
   - Verificati: Kammarton Bulgaria filiale Vratsa (riconfermata), Vida-Vint OOD (pertinenza confermata tramite attività dichiarata "инструменти", discrepanza sede legale/operativa non risolta, consigliata verifica manuale su brra.bg).
   - Scartati: Velbor EOOD (officina/lavorazione metalli, cliente finale), Ferrum Trade OOD (nessun riscontro di esistenza), LD GmbH (nessuna presenza confermata a Vratsa).
+- 2027-01-02 06:00 UTC | Bulgaria | Vratsa | Metalworking / Lavorazioni Metalliche | grezzi: 10 | verificati: 1 | scartati: 9
+  - Verificati: Kammarton Bulgaria filiale Vratsa (distributore ESAB per saldatura/taglio).
+  - Scartati: Vida-Vint OOD (pertinenza insufficiente per Metalworking, resta assegnata al settore Utensilerie), Euromarket BRD/Profiweld/REDCO Ltd/Metalpro 81 EOOD/Mount Press EOOD/HFO Teximp Bulgaria (tutti sede Sofia, già coperti nella run Sofia City, nessuna presenza propria a Vratsa), Velbor EOOD (cliente finale), Ferrum Trade OOD (nessun riscontro), LD GmbH (nessuna presenza locale a Vratsa).
+  - MILESTONE: completato il ciclo 3/3 settori per la provincia di Vratsa (1, 2 e 1 verificati rispettivamente; provincia a bassa densità, coperta quasi interamente dalla filiale locale Kammarton).
