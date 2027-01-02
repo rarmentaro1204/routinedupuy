@@ -1620,3 +1620,6 @@
   - Verificati: Kammarton Bulgaria filiale Vratsa, LD GmbH rappresentante Vidin, Vida-Vint OOD (Vratsa, fissaggi/utensili/chimica industriale - EIK confermato, risolve discrepanza con run precedente).
   - Scartati: Arma Mab OOD (nessun contatto verificabile + eccesso di distanza ~150km), Metalik Vidin EOOD (cliente finale), Prestige 95 DM OOD (scarto sistematico), Vida Metals Recycling (riciclo rottami, non distributore), Bultech EOOD (localizzazione non confermabile).
   - MILESTONE: completato il ciclo 3/3 settori per la provincia di Vidin (provincia periferica di confine, priva quasi totalmente di distributori diretti propri: 1, 2 e 3 verificati rispettivamente, coperta principalmente tramite rete regionale Vratsa/Kammarton e LD GmbH).
+- 2027-01-02 04:00 UTC | Bulgaria | Vratsa | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 1 | scartati: 7
+  - Verificati: Kammarton Bulgaria filiale Vratsa (pertinenza specifica confermata, aspirazione fumi saldatura).
+  - Scartati: LD GmbH (solo sede Sofia, pertinenza merceologica debole), Velbor EOOD (attività generica, nessun contatto), Vida-Vint OOD (fuori perimetro merceologico), Prestige 95 DM Ltd (scarto sistematico), Zefir EOOD (sede Sevlievo), Unister Ltd (sede Sofia, nessun contatto), Unisett Trading (sede Plovdiv).
