@@ -1633,3 +1633,6 @@
 - 2027-01-02 07:00 UTC | Bulgaria | Yambol | Depolverazione / Trattamento aria | grezzi: 4 | verificati: 2 | scartati: 2
   - Verificati: Kammarton Bulgaria filiale Sliven (regione allargata ~30km, primario), filiale Burgas (~90km, secondario).
   - Scartati: Unisett Trading EOOD (eccesso di distanza/ridondanza rispetto a Kammarton Sliven; nota: telefono in brief non confermato sul sito, corretto è 032 386 636), Prestige 95 DM EOOD (scarto sistematico consolidato).
+- 2027-01-02 08:00 UTC | Bulgaria | Yambol | Utensilerie e Macchine Utensili | grezzi: 6 | verificati: 2 | scartati: 4
+  - Verificati: Kammarton Bulgaria filiale Sliven (regione allargata, primario), filiale Burgas (secondario).
+  - Scartati: Инструмент-96 ЕООД (negozio DIY retail-only), ЕЛКО ООД (attività generica, nessun contatto), Soltec EOOD (sede Plovdiv, eccesso di distanza), ZMM/VMP Sliven (produttore storico, non distributore).
