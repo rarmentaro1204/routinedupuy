@@ -1613,3 +1613,6 @@
   - Verificati: Kammarton Bulgaria filiale Vratsa (regione allargata, ~60km, nessun candidato diretto a Vidin).
   - Scartati: LD GmbH (rappresentante Vidin non verificabile da fonte primaria, pertinenza merceologica non confermata), Prestige 95 DM OOD (scarto sistematico), Turbo-C Ltd (pompe, fuori target), Klimat-2007 EOOD e Klimat-90 ET (HVAC civile/riscaldamento), Ventekh EOOD (probabile HVAC civile), Unisett Trading (sede Plovdiv, eccesso di distanza), Kärcher Bulgaria (nessun Kärcher Center locale a Vidin).
   - Nota: provincia periferica e di confine con scarsissima copertura online; unico riferimento possibile è la rete regionale Kammarton.
+- 2027-01-02 02:00 UTC | Bulgaria | Vidin | Utensilerie e Macchine Utensili | grezzi: 3 | verificati: 2 | scartati: 5
+  - Verificati: Kammarton Bulgaria filiale Vratsa (regione allargata), LD GmbH (rappresentante regionale Vidin confermato via WebFetch - a differenza della run Depolverazione dove era stato scartato).
+  - Scartati: Kompas-Sever Ltd (materiali edili, pertinenza merceologica insufficiente), Metalik Vidin EOOD (lavorazione meccanica, cliente finale), Prestige 95 DM OOD (scarto sistematico), Machinoimpeks EOOD (sede Silistra), Vida-Vint OOD (nessun riscontro).
